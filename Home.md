@@ -1,1 +1,3 @@
 # Welcome to the JCypher wiki
+JCypher is a  'Native Java DSL (Domain Specific Language)' for the Cypher Language.
+* "The Cypher Language is a declarative graph query language that allows for expressive and efficient querying and updating of the graph store." - An excerpt from the Neo4J Manual on the Cypher Language. The graph store holds a 'Property Graph' on which Cypher Expressions are designed to work. (For more informations on the Cypher Language please have a look at the Neo4J Manual).
