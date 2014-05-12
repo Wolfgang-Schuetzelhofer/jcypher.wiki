@@ -11,6 +11,6 @@
  <tr>
   <td style="text-align: left">[Previous](/Wolfgang-Schuetzelhofer/jcypher/wiki)</td>
   <td style="text-align: right"></td>
-  <td style="text-align: right">Next</td>
+  <td style="text-align: right">[Next](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2-Expressions)</td>
  </tr>
 </table>
