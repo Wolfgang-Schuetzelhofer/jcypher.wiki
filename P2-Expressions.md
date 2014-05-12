@@ -24,3 +24,7 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>Serve to express and evaluate predicates (evaluating a predicate results in a boolean value).
 <br/>* Example:
 <br/>`...valueOf(n.property("firstName")).EQUALS("charlie").AND()...`
+* **Collection Expressions**
+<br/>Return collections of elements and allow to 'filter', 'extract', or otherwise manipulate the results.
+<br/>* Example:
+<br/>`EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())` --- returns a collection containing the "age" properties of all nodes of path 'p'
