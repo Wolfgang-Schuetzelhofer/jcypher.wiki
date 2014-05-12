@@ -18,5 +18,9 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
-<br/>* Examples:
-<br/>
+<br/>* Example:
+<br/>`...node(director).property("name").value("Oliver Stone").relation().node(movie);` --- can be used to match or create portions of a graph.
+* **Predicate Expressions**
+<br/>Serve to express and evaluate predicates (evaluating a predicate results in a boolean value).
+<br/>* Example:
+<br/>`...valueOf(n.property("firstName")).EQUALS("charlie").AND()...`
