@@ -6,7 +6,10 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations).
 <br/>And there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
 <br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
-* Samples:
-<br/>Nodes are represented be class `JcNode`. If we have an node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
+* Some examples:
+<br/>Nodes are represented be class `JcNode`. If we have a node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
 <br/>`n.stringProperty("name").length();` --- which accesses the node's property "name" as a string and calculates its length.
-<br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`)
+<br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes (a, b) with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
+<br/>`a.numberProperty("amount").plus(b.numberProperty("amount"));` --- calculates the sum of the "amount" properties of two nodes (a, b).
+<br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");`
+<br/>`r.startNode();` --- answers the start node of the relation.
