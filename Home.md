@@ -4,5 +4,5 @@
 
 
 **Content**<br/>
-[Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/Introduction)<br/>
-[Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/Expressions)
+* [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/Introduction)
+* [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/Expressions)
