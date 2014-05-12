@@ -13,3 +13,5 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>`a.numberProperty("amount").plus(b.numberProperty("amount"));` --- calculates the sum of the "amount" properties of two nodes (a, b).
 <br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");`
 <br/>`r.startNode();` --- answers the start node of the relation.
+
+**1 - Layer1 Expressions**
