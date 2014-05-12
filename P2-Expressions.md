@@ -14,7 +14,7 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");`
 <br/>`r.startNode();` --- answers the start node of the relation.
 
-**1 - Layer1 Expressions**
-<br/>Expressions at layer 1 use values and value expressions as arguments in order to formulate higher order expressions. We have several types of layer 1 expressions targeted at querying or updating different aspects of the graph.
+**1 - Graph Expressions**
+<br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. It means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
-<br/>formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
+<br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
