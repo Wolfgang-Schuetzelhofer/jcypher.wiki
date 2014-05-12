@@ -6,3 +6,4 @@
  * You don't need a special parser for the DSL.
  * You don't need a special language editor.
  * You can create an AST (Abstract Syntax Tree) on the fly.
+ * Any Java IDE supports formulating the expressions by e.g. providing completion proposals out of the box.
