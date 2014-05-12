@@ -6,7 +6,7 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations).
 <br/>And there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
 <br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
-* Some examples:
+* Examples:
 <br/>Nodes are represented be class `JcNode`. If we have a node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
 <br/>`n.stringProperty("name").length();` --- which accesses the node's property "name" as a string and calculates its length.
 <br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes (a, b) with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
@@ -15,6 +15,8 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>`r.startNode();` --- answers the start node of the relation.
 
 **1 - Graph Expressions**
-<br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. It means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
+<br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
+<br/>* Examples:
+<br/>
