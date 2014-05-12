@@ -3,3 +3,4 @@
 **JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
 
 [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/Introduction)
+[Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/Expressions)
