@@ -15,3 +15,4 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>`r.startNode();` --- answers the start node of the relation.
 
 **1 - Layer1 Expressions**
+<br/>Expressions at layer 1 use values and value expressions as arguments in order to formulate higher order expressions. We have several types of layer 1 expressions targeted at querying or updating different aspects of the graph.
