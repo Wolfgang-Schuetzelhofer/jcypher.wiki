@@ -7,3 +7,10 @@
  * You don't need a special language editor.
  * You can create an AST (Abstract Syntax Tree) on the fly.
  * Any Java IDE supports formulating the expressions by e.g. providing completion proposals out of the box.
+<table style="width: 100%">
+ <tr>
+  <td style="text-align: left">Previous</td>
+  <td style="text-align: right"></td>
+  <td style="text-align: right">Next</td>
+ </tr>
+</table>
