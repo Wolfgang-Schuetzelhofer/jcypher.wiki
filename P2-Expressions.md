@@ -59,6 +59,9 @@ In JCypher clauses are created by means of factory classes. There exists one fac
 The supported clauses are:
 * **START** - defines starting points. A starting point is a relation or a node where a pattern is anchored. You can either introduce starting points by id, or by index lookups. START is optional.
 * **MATCH** - allows you to specify the patterns that will be searched for in the database.
+* **WHERE** - is not a clause in it’s own right. Rather, it’s part of MATCH, START or WITH.
+<br/>In the case of WITH and START, WHERE simply filters the results.
+<br/>For MATCH on the other hand, WHERE adds constraints to the patterns described. It should not be seen as a filter after the matching is finished.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
