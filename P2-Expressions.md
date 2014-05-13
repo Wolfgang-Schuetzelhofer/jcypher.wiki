@@ -62,6 +62,8 @@ The supported clauses are:
 * **WHERE** - is not a clause in it’s own right. Rather, it’s part of MATCH, START or WITH.
 <br/>In the case of WITH and START, WHERE simply filters the results.
 <br/>For MATCH on the other hand, WHERE adds constraints to the patterns described. It should not be seen as a filter after the matching is finished.
+* **CREATE** - creates graph elements (nodes and relations).
+* **CREATE_UNIQUE** - is in the middle of MATCH and CREATE. It will match what it can, and create what is missing.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
