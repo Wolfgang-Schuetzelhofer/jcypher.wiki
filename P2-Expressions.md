@@ -29,8 +29,12 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>* Example:
 <br/>`EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())` --- returns a collection containing the "age" properties of all nodes of path 'p'
 * **Result Expressions**
-<br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent query parts respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally some expressions are provided which serve to filter and order the result in case it is a collection.
+<br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent query parts respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally, some expressions are provided which serve to filter and order the result in case it is a collection.
 <br/>* Examples:
 <br/>`...value(n.property("name")).AS(personName)` --- evaluates the "name" property of node 'n' and assigns it to 'personName' (a `JcString`).
 <br/>`...value(p.nodes()).AS(allPersons).ORDER_BY("age")` --- returns all nodes of path 'p', orders the result by property "age" (ascending) and assigns it to 'allPersons' (a `JcCollection`).
 * **Index Expressions**
+<br/>Serve to create or drop indexes on node labels and to give hints on using indexes when querying a graph.
+<br/>* Examples:
+<br/>`CREATE_INDEX.onLabel("Person").forProperty("name");`
+<br/>`USING.INDEX("Person").on(n.property("name"));`
