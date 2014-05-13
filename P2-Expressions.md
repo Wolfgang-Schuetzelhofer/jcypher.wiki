@@ -28,8 +28,16 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>Return collections of elements and allow to 'filter', 'extract', or otherwise manipulate the results.
 <br/>* Example:
 <br/>`EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())` --- returns a collection containing the "age" properties of all nodes of path 'p'
+* **Aggregate Expressions**
+<br/>Work on collections and calculate aggregated values.
+<br/>* Example:
+<br/>`...aggregate().stdev(n.property("age"))` --- calculates the standard deviation for the "age" property over a collection of nodes (n must have previously in this query been matched to represent a collection of nodes).
+* **Modification Expressions**
+<br/>Serve to modify node or relation properties and node labels.
+<br/>* Example:
+<br/>`DO.SET(n.property("surname")).to("Taylor");`
 * **Result Expressions**
-<br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent query parts respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally, some expressions are provided which serve to filter and order the result in case it is a collection.
+<br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent parts of the query respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally, some expressions are provided which serve to filter and order the result in case it is a collection.
 <br/>* Examples:
 <br/>`...value(n.property("name")).AS(personName)` --- evaluates the "name" property of node 'n' and assigns it to 'personName' (a `JcString`).
 <br/>`...value(p.nodes()).AS(allPersons).ORDER_BY("age")` --- returns all nodes of path 'p', orders the result by property "age" (ascending) and assigns it to 'allPersons' (a `JcCollection`).
@@ -38,3 +46,6 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>* Examples:
 <br/>`CREATE_INDEX.onLabel("Person").forProperty("name");`
 <br/>`USING.INDEX("Person").on(n.property("name"));`
+
+Expressions of Layer 1 are often combined. For example a collection expression can use (contain) a predicate expression in order to filter elements which hold true for that predicate. Or a predicate expression can contain a pattern expression, testing if a matching pattern exists in the graph.
+<div/>**Layer 2 - Clauses**
