@@ -52,7 +52,7 @@ Expressions of Layer 1 are often combined. For example a collection expression c
 <br/>Clauses are used to group 'Graph Expressions' (Layer 1 expressions), thus giving certain semantics to these expressions in the context of a query. The same graph expression or combination of graph expressions has different semantics in different clauses.
 <br/>* Example:
 <br/>`MATCH.node(movie).label("Movie") ` --- finds all nodes with label "Movie".
-<br/>`CREATE.node(movie).label("Movie")` --- creates one node with label "Movie". (note: In both cases the results are assigned to a JcNode element 'movie' (which can also represent a collection of nodes as returned by the match clause) in order to be returned from the query or to be used in subsequent parts of the query).
+<br/>`CREATE.node(movie).label("Movie")` --- creates one node with label "Movie". (note: In both cases the results are assigned to a `JcNode` element 'movie' (which can also represent a collection of nodes as returned by the match clause) in order to be returned from the query or to be used in subsequent parts of the query).
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
