@@ -1,7 +1,7 @@
 ### Expressions
 Expressions of the JCypher language are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the JCypher language, underpinned with short examples.
-<div/>**0 - Value Expressions**
+<div/>**Layer 0 - Value Expressions**
 <br/>Values are elements of the 'Property Graph'.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations).
 <br/>And there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
@@ -14,7 +14,7 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");`
 <br/>`r.startNode();` --- answers the start node of the relation.
 
-**1 - Graph Expressions**
+**Layer 1 - Graph Expressions**
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
@@ -32,4 +32,5 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent query parts respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally some expressions are provided which serve to filter and order the result in case it is a collection.
 <br/>* Examples:
 <br/>`...value(n.property("name")).AS(personName)` --- evaluates the "name" property of node 'n' and assigns it to 'personName' (a `JcString`).
-<br/>`...value(p.nodes()).AS(allPersons).ORDER_BY("age")` --- returns all nodes of path 'p', orders the result by property "age" (ascending) and assigns it to 'allPersons' (a `JcCollection`)
+<br/>`...value(p.nodes()).AS(allPersons).ORDER_BY("age")` --- returns all nodes of path 'p', orders the result by property "age" (ascending) and assigns it to 'allPersons' (a `JcCollection`).
+* **Index Expressions**
