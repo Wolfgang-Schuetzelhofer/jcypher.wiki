@@ -57,7 +57,8 @@ Expressions of Layer 1 are often combined. For example a collection expression c
 In JCypher clauses are created by means of factory classes. There exists one factory class for each type of clause. The particular factory class is named after the clause, so that e.g. a class `MATCH` serves as the factory class for MATCH clauses. You can find all factory classes for clauses in the package: `iot.jcypher.factories.clause`.
 
 The supported clauses are:
-* **START** - defines starting points. A starting point is a relation or a node where a pattern is anchored. You can either introduce starting points by id, or by index lookups.
+* **START** - defines starting points. A starting point is a relation or a node where a pattern is anchored. You can either introduce starting points by id, or by index lookups. START is optional.
+* **MATCH** - allows you to specify the patterns that will be searched for in the database.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
