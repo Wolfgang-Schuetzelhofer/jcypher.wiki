@@ -49,3 +49,5 @@ Expressions of the JCypher language are logically organized in 4 layers.
 
 Expressions of Layer 1 are often combined. For example a collection expression can use (contain) a predicate expression in order to filter elements which hold true for that predicate. Or a predicate expression can contain a pattern expression, testing if a matching pattern exists in the graph.
 <div/>**Layer 2 - Clauses**
+
+***
