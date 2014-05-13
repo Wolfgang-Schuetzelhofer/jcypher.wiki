@@ -1,5 +1,5 @@
 ### Expressions
-Expressions of the JCypher language are organized in 4 layers.
+Expressions of the JCypher language are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the JCypher language, underpinned with short examples.
 <div/>**0 - Value Expressions**
 <br/>Values are elements of the 'Property Graph'.
@@ -28,3 +28,8 @@ Expressions of the JCypher language are organized in 4 layers.
 <br/>Return collections of elements and allow to 'filter', 'extract', or otherwise manipulate the results.
 <br/>* Example:
 <br/>`EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())` --- returns a collection containing the "age" properties of all nodes of path 'p'
+* **Result Expressions**
+<br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent query parts respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally some expressions are provided which serve to filter and order the result in case it is a collection.
+<br/>* Examples:
+<br/>`...value(n.property("name")).AS(personName)` --- evaluates the "name" property of node 'n' and assigns it to 'personName' (a `JcString`).
+<br/>`...value(p.nodes()).AS(allPersons).ORDER_BY("age")` --- returns all nodes of path 'p', orders the result by property "age" (ascending) and assigns it to 'allPersons' (a `JcCollection`)
