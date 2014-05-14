@@ -79,6 +79,9 @@ The supported clauses are:
 * **DROP_INDEX** - drop an index on all nodes that have a certain label.
 * **USING** - give an index hint to force using a specific starting point.
 * **NATIVE** - provide the ability to write plain <b>CYPHER</b> expressions which are not implemented in JCypher yet.
+
+**Layer 3 - Query**
+<br/>A Query resides at the topmost expression layer. A Query, an instance of class `JcQuery` in JCypher, is a container for an ordered list (an array) of Clauses. It represents a unit of work which is performed against a graph database.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
