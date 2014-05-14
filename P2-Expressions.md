@@ -59,11 +59,17 @@ In JCypher clauses are created by means of factory classes. There exists one fac
 The supported clauses are:
 * **START** - defines starting points. A starting point is a relation or a node where a pattern is anchored. You can either introduce starting points by id, or by index lookups. START is optional.
 * **MATCH** - allows you to specify the patterns that will be searched for in the database.
-* **WHERE** - is not a clause in it’s own right. Rather, it’s part of MATCH, START or WITH.
+* **OPTIONAL_MATCH** - matches patterns against a graph database, just like MATCH does. The difference is that if no matches are found, OPTIONAL MATCH will use NULLs for missing parts of the pattern. Either the whole pattern is matched, or nothing is matched.
+* **WHERE** - is not a clause in it’s own right. Rather, it’s part of MATCH, OPTIONAL_MATCH, START or WITH.
 <br/>In the case of WITH and START, WHERE simply filters the results.
-<br/>For MATCH on the other hand, WHERE adds constraints to the patterns described. It should not be seen as a filter after the matching is finished.
+<br/>For MATCH and OPTIONAL_MATCH on the other hand, WHERE adds constraints to the patterns described. It should not be seen as a filter after the matching is finished.
 * **CREATE** - creates graph elements (nodes and relations).
 * **CREATE_UNIQUE** - is in the middle of MATCH and CREATE. It will match what it can, and create what is missing.
+* **DO** - lets you modify elements of the graph. DO comes in 3 different flavors.
+<br/>* **DO.SET(...)** - update labels on nodes and properties on nodes and relations.
+<br/>* **DO.REMOVE(...)** - remove labels from nodes and properties from nodes and relations.
+<br/>* **DO.DELETE(...)** - delete graph elements (nodes and relations).
+* **FOR_EACH** - 
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
