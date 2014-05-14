@@ -86,6 +86,6 @@ The supported clauses are:
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
   <td></td>
-  <td></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure">Next</a></td>
  </tr>
 </table>
