@@ -1,7 +1,8 @@
 ## Introduction
 **JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
 * "The Cypher Language is a declarative graph query language that allows for expressive and efficient querying and updating of the graph store." -> an excerpt from the Neo4J Manual on the Cypher Language. The graph store holds a 'Property Graph' upon which Cypher Expressions are designed. (For more information on the Cypher Language please have a look at the Neo4J Manual).
-* A 'Native Java DSL' basically is a fluent Java API, which allows to concatenate method calls in order to build complex language expressions. An example: `MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie);` is a JCypher Expression which maps to the Cypher Expression: `MATCH (director{name:'Oliver Stone'})--(movie)`. Such a 'Native Java DSL' has a couple of advantages:
+* A 'Native Java DSL' basically is a fluent Java API, which allows to concatenate method calls in order to build complex language expressions. An example: `MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie);` is a JCypher Expression which maps to the Cypher Expression: `MATCH (director{name:'Oliver Stone'})--(movie)`.
+<br/>Such a 'Native Java DSL' has a couple of advantages:
  * It seamlessly integrates with Java.
  * You don't need a special parser for the DSL.
  * You don't need a special language editor.
