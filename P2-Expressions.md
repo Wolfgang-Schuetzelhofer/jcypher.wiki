@@ -77,6 +77,8 @@ The supported clauses are:
 * **UNION** - combine results from multiple queries.
 * **CREATE_INDEX** - create an index on a property for all nodes that have a certain label.
 * **DROP_INDEX** - drop an index on all nodes that have a certain label.
+* **USING** - give an index hint to force using a specific starting point.
+* **NATIVE** - provide the ability to write plain <b>CYPHER</b> expressions which are not implemented in JCypher yet.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
