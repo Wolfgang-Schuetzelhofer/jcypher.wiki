@@ -11,7 +11,7 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>`n.stringProperty("name").length();` --- which accesses the node's property "name" as a string and calculates its length.
 <br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes (a, b) with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
 <br/>`a.numberProperty("amount").plus(b.numberProperty("amount"));` --- calculates the sum of the "amount" properties of two nodes (a, b).
-<br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");`
+<br/>Given that 'r' is a 'Relation', represented by class `JcRelation`. `JcRelation r = new JcRelation("r");` then
 <br/>`r.startNode();` --- answers the start node of the relation.
 
 **Layer 1 - Graph Expressions**
