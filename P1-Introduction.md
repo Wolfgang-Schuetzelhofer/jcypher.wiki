@@ -9,11 +9,10 @@
  * Any Java IDE supports formulating the expressions by e.g. providing completion proposals out of the box.
 
 ***
-
 <table style="width: 100%">
  <tr>
-  <td>[Previous](/Wolfgang-Schuetzelhofer/jcypher/wiki)</td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki">Previous</a></td>
   <td></td>
-  <td>[Next](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2-Expressions)</td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2-Expressions">Next</a></td>
  </tr>
 </table>
