@@ -69,7 +69,9 @@ The supported clauses are:
 <br/>* **DO.SET(...)** - update labels on nodes and properties on nodes and relations.
 <br/>* **DO.REMOVE(...)** - remove labels from nodes and properties from nodes and relations.
 <br/>* **DO.DELETE(...)** - delete graph elements (nodes and relations).
-* **FOR_EACH** - 
+* **FOR_EACH** - allows to update elements in a collection ( a path, or a collection created by aggregation).
+<br/>* Example:
+<br/>`FOR_EACH.element(n).IN_nodes(p).DO().SET(n.property("marked")).to(true)`
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
