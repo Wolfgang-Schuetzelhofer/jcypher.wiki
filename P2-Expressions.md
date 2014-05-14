@@ -72,6 +72,7 @@ The supported clauses are:
 * **FOR_EACH** - allows to update elements in a collection ( a path, or a collection created by aggregation).
 <br/>* Example:
 <br/>`FOR_EACH.element(n).IN_nodes(p).DO().SET(n.property("marked")).to(true)`
+* **RETURN** - define which parts of a query should be returned. It can be nodes, relations, paths, properties or other values constructed by expressions in the query.
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
