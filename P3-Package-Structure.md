@@ -14,4 +14,10 @@ Under the root package you also find the packages `iot.jcypher.api` and `iot.jcy
 <br/>You start formulating graph expressions in one of two possible ways:
 <br/>Either you start with a clause factory class:
 <br/>* Example:
-<br>
+<br>`MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie)`
+<br/>Or you start with an expression factory class:
+<br/>* Example:
+<br>`WHERE.valueOf(persons.property("name")).IN(`<b>C.</b>`COLLECT().property("name").from(friends))`
+<br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expression is **C**.
+
+This leads us to two more packages which can be found as sub packages of `iot.jcypher.factories`. Package `iot.jcypher.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
