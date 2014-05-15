@@ -35,3 +35,12 @@ Another important class you find in the root package is `CypherWriter`. That cla
 Class `JC` in the root package serves as factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
 
 In the package `iot.jcypher.samples` you currently find one class: `ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. The 'Shakespeare Graph' is provided as a sample in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem. More samples will follow in the future.
+
+***
+<table style="width: 100%">
+ <tr>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions">Previous</a></td>
+  <td></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started">Next</a></td>
+ </tr>
+</table>
