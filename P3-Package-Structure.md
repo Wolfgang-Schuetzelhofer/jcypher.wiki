@@ -21,3 +21,5 @@ Under the root package you also find the packages `iot.jcypher.api` and `iot.jcy
 <br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expression is **C**.
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.factories`. Package `iot.jcypher.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
+
+In the root package you find class JcQuery.
