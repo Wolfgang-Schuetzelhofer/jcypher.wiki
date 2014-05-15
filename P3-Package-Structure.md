@@ -22,10 +22,16 @@ Under the root package you also find the packages `iot.jcypher.api` and `iot.jcy
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.factories`. Package `iot.jcypher.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
 
-In the root package you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
+In the root package `iot.jcypher` you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
 <br/>* Example:
 <br/>`JcQuery query = new JcQuery();`
 <br/>`query.setClauses(new IClause[] {`
 <br/>&nbsp;&nbsp;&nbsp;`CREATE.node(shakespeare).property("lastname").value("Shakespeare"),`
 <br/>&nbsp;&nbsp;&nbsp;`CREATE.node(playCaesar).property("title").value("Julius Caesar")`
 <br/>});
+
+Another important class you find in the root package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher expressions to Cypher expressions.
+
+Class `JC` in the root package serves as factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
+
+In the package `iot.jcypher.samples` you currently find one class: `ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. The 'Shakespeare Graph' is provided as a sample in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem. More samples will follow in the future.
