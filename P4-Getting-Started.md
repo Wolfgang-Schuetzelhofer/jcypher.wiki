@@ -1,2 +1,2 @@
 ## Getting Started
-In order to get started with using JCypher you have mostly two options. You can either clone the JCypher Git repository from: 
+In order to get started with using JCypher you have mostly two options. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git, or you can download a JCypher build in form of a .jar file.
