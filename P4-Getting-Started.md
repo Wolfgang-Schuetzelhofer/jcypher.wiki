@@ -4,4 +4,12 @@ In order to get started with using JCypher you have mostly two options. You can 
 
 To begin experimenting with the JCypher code, the samples subdirectory `iot.jcypher.samples` is a good starting point. The JUnit Tests also provide a fairly large amount of written an tested JCypher expressions. Although the expressions found in the JUnit tests are not always semantically valid, they are nevertheless guaranteed to be syntactically correct.
 <br/>Note: If you use a JCypher build in form of a .jar file, the JUnit tests will not be included.
-Outlook (Roadmap)
+
+***
+<table style="width: 100%">
+ <tr>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure">Previous</a></td>
+  <td></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap)">Next</a></td>
+ </tr>
+</table>
