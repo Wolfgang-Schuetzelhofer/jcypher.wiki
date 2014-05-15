@@ -26,6 +26,6 @@ In the root package you find class `JcQuery`. A JCypher query which serves as a 
 <br/>* Example:
 <br/>`JcQuery query = new JcQuery();`
 <br/>`query.setClauses(new IClause[] {`
-<br/>`CREATE.node(shakespeare).property("lastname").value("Shakespeare"),`
-<br/>`CREATE.node(juliusCaesar).property("title").value("Julius Caesar")`
+<br/>&nbsp;&nbsp;&nbsp;`CREATE.node(shakespeare).property("lastname").value("Shakespeare"),`
+<br/>&nbsp;&nbsp;&nbsp;`CREATE.node(playCaesar).property("title").value("Julius Caesar")`
 <br/>});
