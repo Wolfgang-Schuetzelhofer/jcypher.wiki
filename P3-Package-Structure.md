@@ -22,4 +22,10 @@ Under the root package you also find the packages `iot.jcypher.api` and `iot.jcy
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.factories`. Package `iot.jcypher.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
 
-In the root package you find class JcQuery.
+In the root package you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
+<br/>* Example:
+<br/>`JcQuery query = new JcQuery();`
+<br/>`query.setClauses(new IClause[] {`
+<br/>`CREATE.node(shakespeare).property("lastname").value("Shakespeare"),`
+<br/>`CREATE.node(juliusCaesar).property("title").value("Julius Caesar")`
+<br/>});
