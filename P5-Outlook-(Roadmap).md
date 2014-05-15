@@ -17,4 +17,9 @@ PRESENT
   <td>Release 0.0.1</td>
   <td></td>
  </tr>
+ <tr>
+  <td></td>
+  <td>Release 0.0.2</td>
+  <td></td>
+ </tr>
 </table>
