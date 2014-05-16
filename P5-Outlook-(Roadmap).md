@@ -35,3 +35,10 @@ PRESENT
   <td>Will add a result model and API to easily operate on query results.</td>
  </tr>
 </table>
+
+***
+<table style="width: 100%">
+ <tr>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started">Previous</a></td>
+ </tr>
+</table>
