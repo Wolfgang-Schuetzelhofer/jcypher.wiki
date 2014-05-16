@@ -38,7 +38,7 @@ In the root package `iot.jcypher` you find class `JcQuery`. A JCypher query whic
 <br/>&nbsp;&nbsp;&nbsp;`CREATE.node(playCaesar).property("title").value("Julius Caesar")`
 <br/>});
 
-Another important class you find in the root package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher expressions to Cypher expressions.
+Another important class you find in the root package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher to Cypher expressions.
 
 Class `JC` in the root package serves as factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
 
