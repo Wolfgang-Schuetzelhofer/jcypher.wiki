@@ -22,7 +22,7 @@ PRESENT
  <tr>
   <td><i>FUTURE</i></td>
   <td>Release 0.0.1</td>
-  <td>Will complete the implementation of Cypher expressions in JCypher.</td>
+  <td>Will have completed the implementation of Cypher expressions in JCypher.</td>
  </tr>
  <tr>
   <td></td>
