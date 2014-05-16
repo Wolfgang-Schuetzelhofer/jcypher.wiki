@@ -17,7 +17,7 @@ There is a sub package `iot.jcypher.values` containing code which handles values
 <br/>`JcNode b = new JcNode("b");` then
 <br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- is a value expression which concatenates the "name" properties of two nodes with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
 
-Under the root package you also find the packages `iot.jcypher.api` and `iot.jcypher.ast`. The first one handles the API aspect of graph expressions (layer 1 expressions). It contains classes which implement the fluent API used to create graph expressions.
+As sub packages of the root you find `iot.jcypher.api` and `iot.jcypher.ast`. The first one handles the API aspect of graph expressions (layer 1 expressions). It contains classes which implement the fluent API used to create graph expressions.
 <br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher expressions, such as the mapper to Cypher, works upon this model.
 <br/>You start formulating graph expressions in one of two possible ways:
 <br/>Either you start with a clause factory class:
