@@ -5,6 +5,9 @@
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2-Expressions">Next</a></td>
  </tr>
 </table>
+
+***
+
 ## Introduction
 **JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
 * "The Cypher Language is a declarative graph query language that allows for expressive and efficient querying and updating of the graph store." -> an excerpt from the Neo4J Manual on the Cypher Language. The graph store holds a 'Property Graph' upon which Cypher Expressions are designed. (For more information on the Cypher Language please have a look at the Neo4J Manual).
