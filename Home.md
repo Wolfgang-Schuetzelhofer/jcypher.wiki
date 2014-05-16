@@ -4,10 +4,10 @@
 <br/>**JCypher** aims to provide a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
 
 Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
-<br/>
+<br/>Here you find  a plugin for the Eclipse IDE, which provides support for creating and editing JCypher expressions.
 
 
-**Content**<br/>
+**Content**
 * [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction)
 * [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
