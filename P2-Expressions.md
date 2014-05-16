@@ -87,7 +87,7 @@ The supported clauses are:
 * **CREATE_INDEX** - create an index on a property for all nodes that have a certain label.
 * **DROP_INDEX** - drop an index on all nodes that have a certain label.
 * **USING** - give an index hint to force using a specific starting point.
-* **NATIVE** - provide the ability to write plain <b>CYPHER</b> expressions which are not implemented in JCypher yet.
+* **NATIVE** - provide the ability to write plain <b>CYPHER</b> expressions. This is useful if certain Cypher expressions are not (yet) implemented in JCypher.
 
 **Layer 3 - Query**
 <br/>A Query resides at the topmost expression layer. A Query, an instance of class `JcQuery` in JCypher, is a container for an ordered list (an array) of Clauses. It represents a unit of work which is performed against a graph database.
