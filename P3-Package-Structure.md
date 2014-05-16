@@ -1,3 +1,11 @@
+<table style="width: 100%">
+ <tr>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions">Previous</a></td>
+  <td></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started">Next</a></td>
+ </tr>
+</table>
+***
 ## Package Structure
 This section briefly describes the Java package and code structure of JCypher.
 <br/>The JCypher root package is `iot.jcypher`.
