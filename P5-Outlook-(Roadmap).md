@@ -1,4 +1,5 @@
 ## Outlook (Roadmap)
+Note: The comments on releases only contain the added features with respect to the previous release (not a complete description of the release contents).
 <table style="width: 100%">
  <tr>
   <td><i>PAST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&thinsp;</i></td>
@@ -15,11 +16,22 @@ PRESENT
  <tr>
   <td><i>FUTURE</i></td>
   <td>Release 0.0.1</td>
-  <td></td>
+  <td>Will complete the implementation of Cypher expressions in JCypher.</td>
  </tr>
  <tr>
   <td></td>
   <td>Release 0.0.2</td>
+  <td>Will add a mapper to JSON.</td>
+ </tr>
+ <tr>
   <td></td>
+  <td>Release 0.0.3</td>
+  <td>Will add access to Neo4j databases via REST API.</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Milestone
+<br/>Release 1.0.0</td>
+  <td>Will add a result model and API to easily operate on query results.</td>
  </tr>
 </table>
