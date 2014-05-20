@@ -9,7 +9,7 @@
  </tr>
  <tr>
   <td>Upcoming release, planned:<br/><b><u>26.05.2014</u></b></td>
-  <td>0.0.2</td>
+  <td>0.2.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
