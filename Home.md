@@ -5,7 +5,7 @@
   <td>0.0.1</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/0.0.1">repository release tag</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">master (trunk)</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
   <td>Upcoming release, planned: <b><u>26.05.2014</u></b></td>
