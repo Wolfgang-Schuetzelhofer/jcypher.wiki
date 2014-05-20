@@ -17,7 +17,7 @@ Note: The comments on releases only contain the added features with respect to t
 ***
 <table style="width: 100%">
  <tr>
-  <td><i>PRESENT</i></td>
+  <td><i><u>PRESENT</u></i></td>
   <td>Release 0.0.1</td>
   <td>Contains: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
  </tr>
