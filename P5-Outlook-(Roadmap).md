@@ -27,17 +27,17 @@ Note: The comments on releases only contain the added features with respect to t
 <table style="width: 100%">
  <tr>
   <td><i>FUTURE</i></td>
-  <td>Release 0.0.2</td>
+  <td>Release 0.2.0</td>
   <td>Will have completed the implementation of Cypher expressions in JCypher.</td>
  </tr>
  <tr>
   <td></td>
-  <td>Release 0.0.3</td>
+  <td>Release 0.3.0</td>
   <td>Will add a mapper to JSON.</td>
  </tr>
  <tr>
   <td></td>
-  <td>Release 0.0.4</td>
+  <td>Release 0.4.0</td>
   <td>Will add access to Neo4j databases via REST API.</td>
  </tr>
  <tr>
