@@ -15,7 +15,7 @@ Expressions of the JCypher language are logically organized in 4 layers.
 <br/>and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
 <br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
 * Examples:
-<br/>Nodes are represented be class `JcNode`. If we have a node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
+<br/>Nodes are represented by class `JcNode`. If we have a node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
 <br/>`n.stringProperty("name").length();` --- which accesses the node's property "name" as a string and calculates its length.
 <br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes (a, b) with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
 <br/>`a.numberProperty("amount").plus(b.numberProperty("amount"));` --- calculates the sum of the "amount" properties of two nodes (a, b).
