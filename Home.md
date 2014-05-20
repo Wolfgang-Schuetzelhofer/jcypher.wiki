@@ -25,7 +25,7 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 * [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction)
 * [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
-* [Getting Startted](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started)
+* [Getting Started](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started)
 * [Outlook (Roadmap)](/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap))
 
 ***
