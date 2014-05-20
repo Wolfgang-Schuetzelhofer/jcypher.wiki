@@ -1,4 +1,14 @@
 # Welcome to the JCypher wiki
+<table style="width: 100%">
+ <tr>
+  <td>Current release</td>
+  <td>0.0.1</td>
+ </tr>
+ <tr>
+  <td>Upcoming release, planned: <b><u>26.05.2014</u></b></td>
+  <td>0.0.2</td>
+ </tr>
+</table>
 ### Please note: This documentation as well as the code in the repository are in an early development (incubation) state!
 **JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
 <br/>**JCypher** aims to provide a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
