@@ -52,7 +52,7 @@ Note: The comments on releases only contain the added features with respect to t
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">Goto Releases</td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto master(trunk)</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto repository - master(trunk)</a></td>
  </tr>
 </table>
 
