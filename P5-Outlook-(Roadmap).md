@@ -49,6 +49,12 @@ Note: The comments on releases only contain the added features with respect to t
   <td>Will add a result model and API to easily operate on query results.</td>
  </tr>
 </table>
+<table style="width: 100%">
+ <tr>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">Goto Releases</td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto master(trunk)</a></td>
+ </tr>
+</table>
 
 ***
 <table style="width: 100%">
