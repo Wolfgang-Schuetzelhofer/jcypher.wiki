@@ -5,7 +5,7 @@
 </table>
 ***
 ## Outlook (Roadmap)
-Note: The comments on releases only contain the added features with respect to the previous release (not a complete description of the release contents).
+Note: The comments on future releases only contain the added features with respect to the previous release (not a complete description of the release contents).
 <table style="width: 100%">
  <tr>
   <td><i>PAST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&thinsp;</i></td>
@@ -16,6 +16,13 @@ Note: The comments on releases only contain the added features with respect to t
   <td></td>
   <td>Release 0.0.1</td>
   <td>Contains: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Release 0.2.0</td>
+  <td>Features:
+<br/>- Fluent API to formulate JCypher expressions (completed the implementation of Cypher expressions in JCypher);
+<br/>- Mapper from JCypher to Cypher.</td>
  </tr>
 </table>
 
