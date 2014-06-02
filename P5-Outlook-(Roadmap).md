@@ -30,10 +30,12 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><i><u>PRESENT</u></i></td>
-  <td>Release 0.2.0</td>
+  <td>Release 0.3.0</td>
   <td>Features:
-<br/>- Fluent API to formulate JCypher expressions (completed the implementation of Cypher expressions in JCypher);
-<br/>- Mapper from JCypher to Cypher.</td>
+<br/>- Fluent API to formulate JCypher expressions;
+<br/>- Mapper from JCypher to Cypher.
+<br/>- Mapper to JSON. 
+<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
  </tr>
 </table>
 ***
@@ -41,11 +43,6 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><i>FUTURE</i></td>
-  <td>Release 0.3.0</td>
-  <td>Will add a mapper to JSON. Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
- </tr>
- <tr>
-  <td></td>
   <td>Release 0.4.0</td>
   <td>Will add access to Neo4j databases via REST API.</td>
  </tr>
