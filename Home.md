@@ -14,8 +14,9 @@
  </tr>
 </table>
 ### Please note: This documentation as well as the code in the repository are in an early development (incubation) state!
-**JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
-<br/>**JCypher** aims to provide a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
+**JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language** and it also provides database access to Neo4j databases. (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
+<br/>**JCypher** provides a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
+<br/>In addition, **JCypher** provides an API to execute JCypher queries against Neo4j databases. The API provides database access in a uniform way to remote as well as to embedded databases.
 
 Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
 <br/>Here you find  a plugin for the Eclipse IDE, which provides support for creating and editing JCypher expressions.
