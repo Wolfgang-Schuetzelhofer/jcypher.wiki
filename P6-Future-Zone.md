@@ -5,7 +5,47 @@
 </table>
 ***
 ##Future Zone
+This section aims to serve as an incubator for new ideas as they evolve over time.
+<br/>On the one hand new ideas about future development directions of JCypher (after release 1.0.0).
+<br/>On the other hand general ideas about graph databases and how they might influence the way we architect, design, and implement our applications in the future.
+<br/>**Note:** This section will be edited regularly, the outlined ideas being elaborated in more detail.
 
+**Some general ideas connected to graph databases:**
+
+After some time working with Neo4j, I am convinced that graph databases are not only the best solution for storing and of course for retrieving
+highly connected data, but also for storing and querying many of today's application's data. I would even add a plus for the schema free approach.
+Usually, in solutions with relational databases as backend, constraints and business rules are split between schema definitions on the database and constraints
+implemented in the application code. I would prefer having all those constraints and rules in a single place.
+
+My feeling is, that graph databases have the potential to substantially change the way how we architect, design, and implement our applications in the future (maybe also how we model them).
+<br/>I think e.g. about relations or relationships as first class citizens in our design of application models.
+
+Let's construct a simple example about Person(s) and Address(es):
+<br/>In one application domain we could be interested in relationships between Person(s) and Address(es) (e.g. a sales application (relationship: shipTo)).
+<br/>In another application domain we could be interested in relationships between different Persons (e.g. a social media application (relationship: friends)).
+<br/>In common approaches that we apply today, reusing Person across different domains would be very difficult (if not impossible).
+<br/><u>Why?:</u>
+<br/>For domain 1 (sales application) we would design a method getShippingAddress() in class Person, whereas for domain 2 (social media application) we would design a method getFriends() in class Person.
+<br/>In that way we end up 'enriching' class Person with a lot of navigation methods, of which we are only interested in a small number in the context of a single domain.
+<br/>Alternatively, viewing relationships as first class citizens of a domain (relationships actually structure a domain), we could end up with domain specific relationship classes such as SalesApp and SocialApp.
+These classes then would implement domain specific navigation methods: e.g. SalesApp.getShippingAddress(Person aPerson); SocialApp.getFriends(Person aPerson),
+thus allowing us to easily reuse class (or entity) Person across different domains (without polluting it with navigation methods of many different domains).
+<br/>This idea is strongly impacted by chapter 'Cross-Domain Models' of the book 'Graph Databases'.
+<br/>This shall be seen as just one example of how graph databases might influence (change) the way we design our applications.
+
+**Development directions for JCypher:**
+* Provide access to graph databases at a 'higher level of abstraction'.
+<br/>The idea is to map complex business domain concepts to property graphs by using fluent Java API's.
+<br/>(i.e. additional 'Native Java DSL(s)' actually).
+
+* Encapsulate complex graph algorithms.
+<br/>The idea is to provide simple interfaces to hide the complexity of advanced graph algorithms.
+
+* Multi-Domain-Approach
+<br/>The idea is to reuse 'Entities' across multiple business domains. This requires new design approaches and concepts about how JCypher could support it.
+
+* Using graphs to express constraints on other graphs.
+<br/>The idea is to design a 'meta model' which itself is stored as a property graph, and which expresses constraints (business rules) on other graphs.
 ***
 <table style="width: 100%">
  <tr>
