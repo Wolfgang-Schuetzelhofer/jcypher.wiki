@@ -16,7 +16,7 @@ highly connected data, but also for storing and querying many of today's applica
 Usually, in solutions with relational databases as backend, constraints and business rules are split between schema definitions on the database and constraints
 implemented in the application code. I would prefer having all those constraints and rules in a single place.
 
-My feeling is, that graph databases have the potential to substantially change the way how we architect, design, and implement our applications in the future (maybe also how we model them).
+My feeling is that graph databases have the potential to substantially change the way how we architect, design, and implement our applications in the future (maybe also how we model them).
 <br/>I think e.g. about relations or relationships as first class citizens in our design of application models.
 
 Let's construct a simple example about Person(s) and Address(es):
