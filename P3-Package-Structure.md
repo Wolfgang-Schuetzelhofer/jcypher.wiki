@@ -7,6 +7,9 @@
 </table>
 ***
 ## Package Structure
+**Note:** in the current master (trunk) I have done some repackaging after release 0.3.0.
+<br/>This section (Package Structure) will be updated with the upcoming release 0.4.0, currently it describes the structure according to release 0.3.0.
+
 This section briefly describes the Java package and code structure of JCypher.
 <br/>The JCypher root package is `iot.jcypher`.
 There is a sub package `iot.jcypher.values` containing code which handles values and value expressions (layer 0 expressions). Primitive values are implemented by classes `JcString`, `JcNumber`, ... and complex values are implemented by classes `JcNode`, `JcRelation`, `JcPath`.
