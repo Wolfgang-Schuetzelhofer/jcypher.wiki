@@ -26,9 +26,10 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 * [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction)
 * [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
-* [Getting Started](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started)
-* [Outlook (Roadmap)](/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap))
-* [Future Zone](/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Future-Zone)
+* [Code Snippets](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets)
+* [Getting Started](/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Getting Started)
+* [Outlook (Roadmap)](/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap))
+* [Future Zone](/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Future-Zone)
 
 ***
 
