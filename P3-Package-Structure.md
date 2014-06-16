@@ -30,7 +30,7 @@ As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jc
 <br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.query.factories`. Package `iot.jcypher.query.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.query.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
-<br/>Class `JC` in the 'query-root' package serves as factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
+<br/>Class `JC` in the 'query-root' package serves as a factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
 
 In the root package `iot.jcypher` you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
 <br/>* Example:
@@ -44,16 +44,18 @@ Another important class you find in the root package is `CypherWriter`. That cla
 
 Also in the root package you find class `JSONWriter`, which performs the mapping of JCypher Queries to JSON.
 
-In the package `iot.jcypher.samples` you currently find two classes:
+**Samples and Code Snippets**
+<br/>In the package `iot.jcypher.samples` you currently find two classes:
 <br/>-`ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. It is based on the 'Shakespeare Graph' which is a sample provided in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem.
 <br/>-`MovieDatabase`. A sample constructing and querying the 'Movie Database'. It is based on the 'Movie Database' sample, provided in the Neo4j Manual in the Tutorials section. More samples will follow in the future.
+<br/>The package `iot.jcypher.snippets` contains a couple of classes providing code snippets about using JCypher.
 
 **Accessing Neo4j Databases**
 <br/>In the 'database-root' package `iot.jcypher.database` you find the code handling Neo4j database access.
 <br/>`IDBAccess` defines a really simple interface which you use in order to execute queries against a Neo4j database.
 <br><b>Note:</b> You access Neo4j databases in a uniform way, no matter if you access a remote database (via REST), an embedded database, or an in-memory database. The only difference is in the initialization part.
-<br/>`DBAccessFactory` is a factory class which serves to create instanes of `IDBAccess`. You find as single factory method: `DBAccessFactory.createDBAccess(DBType dbType, Properties properties)`. Parameter `dbType` is an enumeration which defines the type of database connection you want to use. Possible values: `DBType.REMOTE,DBType.EMBEDDED,DBType.IN_MEMORY`.
-<br/>Parameter properties holds properties needed to configure the database connection. Each type of connection (REMOTE, EMBEDDED, IN_MEMORY) needs different configuration properties. Which properties are required and which are optional for each type of database connection is described in class `DBProperties`.
+<br/>`DBAccessFactory` is a factory class which serves to create instances of `IDBAccess`. You find a single factory method: `DBAccessFactory.createDBAccess(DBType dbType, Properties properties)`. Parameter `dbType` is an enumeration which defines the type of database connection you want to use. Possible values: `DBType.REMOTE, DBType.EMBEDDED, DBType.IN_MEMORY`.
+<br/>Parameter `properties` holds properties needed to configure the database connection. Each type of connection (REMOTE, EMBEDDED, IN_MEMORY) needs different configuration properties. Which properties are required and which are optional for each type of database connection is described in class `DBProperties`.
 <br/>The sub packages `iot.jcypher.database.embedded`, `iot.jcypher.database.remote`, and `iot.jcypher.database.internal` contain classes which actually implement the different types of database connection.
 
 **Query Result**
