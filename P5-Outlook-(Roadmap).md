@@ -13,10 +13,12 @@ Note: The comments on future releases only contain the added features with respe
   <td><i><u>PRESENT</u></i></td>
   <td>Release 0.4.0</td>
   <td>Features:
-<br/>- Fluent API to formulate JCypher expressions;
-<br/>- Mapper from JCypher to Cypher.
-<br/>- Mapper to JSON. 
-<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
+<br/>- <b>Fluent API to formulate JCypher expressions.</b>
+<br/>- <b>Mapper from JCypher to Cypher.</b>
+<br/>- <b>Mapper to JSON.</b>
+<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)
+<br/>- <b>Access to Neo4j databases.</b> 
+<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database.</td>
  </tr>
 </table>
 <table style="width: 100%">
