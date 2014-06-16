@@ -48,6 +48,12 @@ In the package `iot.jcypher.samples` you currently find two classes:
 <br/>-`ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. It is based on the 'Shakespeare Graph' which is a sample provided in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem.
 <br/>-`MovieDatabase`. A sample constructing and querying the 'Movie Database'. It is based on the 'Movie Database' sample, provided in the Neo4j Manual in the Tutorials section. More samples will follow in the future.
 
+**Accessing Neo4j Databases**
+<br/>In the 'database-root' package `iot.jcypher.database` you find the code handling Neo4j database access.
+<br/>`IDBAccess` defines a really simple interface which you use in order to execute queries against a Neo4j database.
+<br><b>Note:</b> You access Neo4j databases in a uniform way, no matter if you access a remote database (via REST), an embedded database, or an in-memory database. The only difference is in the initialization part.
+<br/>`DBAccessFactory` is a factory class which serves to create instanes of `IDBAccess`. You find as single factory method: `DBAccessFactory.createDBAccess(DBType dbType, Properties properties)`. Parameter `dbType` is an enumeration which defines the type of database connection you want to use. Possible values: `DBType.REMOTE,DBType.EMBEDDED,DBType.IN_MEMORY`.
+<br/>Parameter properties holds properties needed to configure the database connection. Each type of connection (REMOTE, EMBEDDED, IN_MEMORY) needs different configuration properties. Which properties are required and which are optional for each type of database connection is described in class `DBProperties`.
 ***
 <table style="width: 100%">
  <tr>
