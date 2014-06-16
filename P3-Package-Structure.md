@@ -54,6 +54,13 @@ In the package `iot.jcypher.samples` you currently find two classes:
 <br><b>Note:</b> You access Neo4j databases in a uniform way, no matter if you access a remote database (via REST), an embedded database, or an in-memory database. The only difference is in the initialization part.
 <br/>`DBAccessFactory` is a factory class which serves to create instanes of `IDBAccess`. You find as single factory method: `DBAccessFactory.createDBAccess(DBType dbType, Properties properties)`. Parameter `dbType` is an enumeration which defines the type of database connection you want to use. Possible values: `DBType.REMOTE,DBType.EMBEDDED,DBType.IN_MEMORY`.
 <br/>Parameter properties holds properties needed to configure the database connection. Each type of connection (REMOTE, EMBEDDED, IN_MEMORY) needs different configuration properties. Which properties are required and which are optional for each type of database connection is described in class `DBProperties`.
+<br/>The sub packages `iot.jcypher.database.embedded`, `iot.jcypher.database.remote`, and `iot.jcypher.database.internal` contain classes which actually implement the different types of database connection.
+
+**Query Result**
+<br/>In the 'result-root' package `iot.jcypher.result` you find the code dealing with the result of executing Jcypher queries against Neo4j databases. It is a small package currently, but it will grow as an appropriate query result model is going to be implemented (this will happen with release 1.0.0).
+<br/>The class `JcQueryResult` is placed in the root package `iot.jcypher` just like `JcQuery` is, because these classes are among the main entry classes to the JCypher API. A `JcQueryResult` object is returned from the call to `IDBAccess.execute(JcQuery query)`. Currently you can ask `JcQueryResult` for errors that might have been occurred during a query, and you can retrieve a `JsonObject` which holds the actual result of the query.
+<br/><b>Note:</b> `iot.jcypher.result.Util.writePretty(JsonObject jsonObject)` will return the result's JSON representation in a pretty format.
+<br/>With the upcoming implementation of an appropriate query result model, the interface of `JcQueryResult` will be expanded.
 ***
 <table style="width: 100%">
  <tr>
