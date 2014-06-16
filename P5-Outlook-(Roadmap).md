@@ -10,38 +10,11 @@
 Note: The comments on future releases only contain the added features with respect to the previous release (not a complete description of the release contents).
 <table style="width: 100%">
  <tr>
-  <td><i>PAST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&thinsp;</i></td>
-  <td>0.0.1-SNAPSHOT</td>
-  <td>Initial Contribution: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
- </tr>
- <tr>
-  <td></td>
-  <td>Release 0.0.1</td>
-  <td>Contains: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
- </tr>
- <tr>
-  <td></td>
-  <td>Release 0.2.0</td>
-  <td>Features:
-<br/>- Fluent API to formulate JCypher expressions (completed the implementation of Cypher expressions in JCypher);
-<br/>- Mapper from JCypher to Cypher.</td>
- </tr>
-</table>
-
-***
-<table style="width: 100%">
- <tr>
   <td><i><u>PRESENT</u></i></td>
-  <td>Release 0.3.0</td>
-  <td>Features:
-<br/>- Fluent API to formulate JCypher expressions;
-<br/>- Mapper from JCypher to Cypher.
-<br/>- Mapper to JSON. 
-<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
+  
  </tr>
 </table>
 ***
-
 <table style="width: 100%">
  <tr>
   <td><i>FUTURE</i></td>
@@ -61,7 +34,35 @@ Note: The comments on future releases only contain the added features with respe
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto repository - master(trunk)</a></td>
  </tr>
 </table>
-
+***
+<table style="width: 100%">
+ <tr>
+  <td><i>PAST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&thinsp;</i></td>
+  <td>Release 0.3.0</td>
+  <td>Features:
+<br/>- Fluent API to formulate JCypher expressions;
+<br/>- Mapper from JCypher to Cypher.
+<br/>- Mapper to JSON. 
+<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
+ </tr>
+<tr>
+  <td></td>
+  <td>Release 0.2.0</td>
+  <td>Features:
+  <br/>- Fluent API to formulate JCypher expressions (completed the implementation of Cypher expressions in   JCypher);
+  <br/>- Mapper from JCypher to Cypher.</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Release 0.0.1</td>
+  <td>Contains: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>0.0.1-SNAPSHOT</td>
+  <td>Initial Contribution: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
+ </tr>
+</table>
 ***
 <table style="width: 100%">
  <tr>
