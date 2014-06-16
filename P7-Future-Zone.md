@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap)">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Previous</a></td>
  </tr>
 </table>
 ***
@@ -48,6 +48,6 @@ thus allowing us to easily reuse class (or entity) `Person` across different dom
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap)">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Previous</a></td>
  </tr>
 </table>
