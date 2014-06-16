@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets">Next</a></td>
  </tr>
 </table>
 ***
@@ -68,6 +68,6 @@ Also in the root package you find class `JSONWriter`, which performs the mapping
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Getting Started">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets">Next</a></td>
  </tr>
 </table>
