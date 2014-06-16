@@ -10,7 +10,7 @@
  <tr>
   <td>Upcoming Release, planned:<br/><b><u>28.07.2014</u></b></td>
   <td>1.0.0</td>
-  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
+  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
 ### Please note: This documentation as well as the code in the repository are in an early development (incubation) state!
