@@ -34,7 +34,7 @@ Note: The comments on future releases only contain the added features with respe
   <td><i>FUTURE</i></td>
   <td>Milestone
 <br/>Release 1.0.0</td>
-  <td>Will add a result model and API to easily operate on query results.
+  <td>Will add a result model and API to easily and comfortably operate on query results.
 <br/><br/>Additionally, JCypher will be partitioned into three projects. A JCypher main project and two sub-projects. The two sub-projects will contain classes and dependencies for accessing remote databases on the one hand and for accessing embedded and in-memory databases on the other hand. This will enable to import only those classes and dependencies you need for your specific type of database access.</td>
  </tr>
 </table>
