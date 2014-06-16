@@ -23,8 +23,9 @@ Note: The comments on future releases only contain the added features with respe
 </table>
 <table style="width: 100%">
  <tr>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">Goto Releases</td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto repository - master(trunk)</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/0.3.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
 ***
