@@ -11,27 +11,27 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><i><u>PRESENT</u></i></td>
-  
- </tr>
-</table>
-***
-<table style="width: 100%">
- <tr>
-  <td><i>FUTURE</i></td>
   <td>Release 0.4.0</td>
-  <td>Will add access to Neo4j databases via REST API.</td>
- </tr>
- <tr>
-  <td></td>
-  <td>Milestone
-<br/>Release 1.0.0</td>
-  <td>Will add a result model and API to easily operate on query results.</td>
+  <td>Features:
+<br/>- Fluent API to formulate JCypher expressions;
+<br/>- Mapper from JCypher to Cypher.
+<br/>- Mapper to JSON. 
+<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)</td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">Goto Releases</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">Goto repository - master(trunk)</a></td>
+ </tr>
+</table>
+***
+<table style="width: 100%">
+ <tr>
+  <td><i>FUTURE</i></td>
+  <td>Milestone
+<br/>Release 1.0.0</td>
+  <td>Will add a result model and API to easily operate on query results.</td>
  </tr>
 </table>
 ***
