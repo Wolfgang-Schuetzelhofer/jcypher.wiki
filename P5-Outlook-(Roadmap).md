@@ -57,7 +57,8 @@ Note: The comments on future releases only contain the added features with respe
  <tr>
   <td></td>
   <td>Release 0.0.1</td>
-  <td>Contains: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
+  <td>Contains: Code to formulate JCypher expressions
+<br/>(incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
  </tr>
  <tr>
   <td></td>
