@@ -29,7 +29,7 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 
 **Content**
 * [Query DSL Intro](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Query DSL Intro)
-* [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions)
+* [Query DSL Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Query DSL Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
 * [Code Snippets](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets)
 * [Getting Started](/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Getting Started)
