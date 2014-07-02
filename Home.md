@@ -28,7 +28,7 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 
 
 **Content**
-* [Introduction](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction)
+* [Query DSL Intro](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Query DSL Intro)
 * [Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
 * [Code Snippets](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets)
@@ -40,6 +40,6 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Query DSL Intro">Next</a></td>
  </tr>
 </table>
