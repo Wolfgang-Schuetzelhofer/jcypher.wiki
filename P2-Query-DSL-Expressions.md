@@ -7,8 +7,8 @@
 </table>
 ***
 ## Expressions
-Expressions of the JCypher language are logically organized in 4 layers.
-<br/>We will examine the 4 layers bottom up, explaining their role in the context of the JCypher language, underpinned with short examples.
+Expressions of JCypher-Query-DSL are logically organized in 4 layers.
+<br/>We will examine the 4 layers bottom up, explaining their role in the context of the query language, underpinned with short examples.
 <div/>**Layer 0 - Value Expressions**
 <br/>Values are elements of the 'Property Graph'.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations),
@@ -63,7 +63,7 @@ Expressions of Layer 1 are often combined. For example a collection expression c
 <br/>`MATCH.node(movie).label("Movie") ` --- finds all nodes with label "Movie".
 <br/>`CREATE.node(movie).label("Movie")` --- creates one node with label "Movie". (note: In both cases the results are assigned to a `JcNode` element 'movie' (which can also represent a collection of nodes as returned by the match clause) in order to be returned from the query or to be used in subsequent parts of the query).
 
-In JCypher clauses are created by means of factory classes. There exists one factory class for each type of clause. The particular factory class is named after the clause, so that e.g. a class `MATCH` serves as the factory class for MATCH clauses. You can find all factory classes for clauses in the package: `iot.jcypher.factories.clause`.
+In JCypher clauses are created by means of factory classes. There exists one factory class for each type of clause. The particular factory class is named after the clause, so that e.g. a class `MATCH` serves as the factory class for MATCH clauses. You can find all factory classes for clauses in the package: `iot.jcypher.query.factories.clause`.
 
 The supported clauses are:
 * **START** - defines starting points. A starting point is a relation or a node where a pattern is anchored. You can either introduce starting points by id, or by index lookups. START is optional.
