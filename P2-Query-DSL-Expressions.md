@@ -6,7 +6,7 @@
  </tr>
 </table>
 ***
-## Expressions
+## Query Expressions
 Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the query language, underpinned with short examples.
 <div/>**Layer 0 - Value Expressions**
