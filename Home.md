@@ -14,12 +14,17 @@
  </tr>
 </table>
 ### Please note: This documentation as well as the code in the repository are in an early development (incubation) state!
-**JCypher** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language** and it also provides access to Neo4j databases. (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
-<br/>**JCypher** provides a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
-<br/>In addition, **JCypher** provides an API to execute JCypher queries against Neo4j databases. The API provides database access in a uniform way to remote as well as to embedded databases.
+**JCypher** aims to provide seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
+* At the bottom level a 'Native Java DSL' in form of a fluent Java API allows to intuitively and comfortably formulate queries against graph databases. The DSL (Domain Specific Language) is based on the Cypher language. Hence the name **JCypher**.  (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology'). The DSL provides all the power and expressiveness of the Cypher language.
+* At the next level of abstraction, access to graph databases is provided based on a generic graph model. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily manipulate graphs.
+* At the top level, arbitrarily complex business domains can be mapped to graph databases in a completely non-invasive way (not even annotations invading the business model).
+* Additionally, JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases).
+
+Note: The bottom level of abstraction (JCypher-query-DSL) and the next level (generic graph model) will be delivered with the upcoming **Release 1.0.0** of JCypher. The top level of abstraction for graph database access is subject to **Release 2.0.0** of **JCypher**.
+
 
 Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
-<br/>Here you find  a plugin for the Eclipse IDE, which provides support for creating and editing JCypher expressions.
+<br/>Here you find  a plugin for the Eclipse IDE, which provides support for creating and editing JCypher-query-DSL expressions.
 
 
 **Content**
