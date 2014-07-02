@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Query DSL Intro">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure">Next</a></td>
  </tr>
@@ -96,7 +96,7 @@ The supported clauses are:
 
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Introduction">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Query DSL Intro">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure">Next</a></td>
  </tr>
