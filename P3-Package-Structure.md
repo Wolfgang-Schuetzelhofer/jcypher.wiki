@@ -9,7 +9,7 @@
 ## Package Structure
 This section briefly describes the Java package and code structure of JCypher. The JCypher root package is `iot.jcypher`.
 
-**Constructing JCypher Queries**
+**Constructing JCypher Queries (Query DSL)**
 <br/>The root package where you find all query related code 'query-root' is `iot.jcypher.query`. There you find a sub package `iot.jcypher.query.values` containing code which handles values and value expressions (layer 0 expressions). Primitive values are implemented by classes `JcString`, `JcNumber`, ... and complex values are implemented by classes `JcNode`, `JcRelation`, `JcPath`.
 <br/>A value expression is constructed starting with an instance of a value class. Value classes implement methods which can be concatenated in order to formulate value expressions.
 <br/>* Example:
@@ -21,10 +21,10 @@ This section briefly describes the Java package and code structure of JCypher. T
 As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jcypher.query.ast`. The first one handles the API aspect of graph expressions (layer 1 expressions). It contains classes which implement the fluent API used to create graph expressions.
 <br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher expressions, such as the mapper to Cypher, works upon this model.
 <br/>You start formulating graph expressions in one of two possible ways:
-<br/>Either you start with a clause factory class:
+<br/>Either you start with a **clause factory class**:
 <br/>* Example:
 <br>`MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie)`
-<br/>Or you start with an expression factory class:
+<br/>Or you start with an **expression factory class**:
 <br/>* Example:
 <br>`WHERE.valueOf(persons.property("name")).IN(`<b>C.</b>`COLLECT().property("name").from(friends))`
 <br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
@@ -58,9 +58,22 @@ Also in the root package you find class `JSONWriter`, which performs the mapping
 <br/>Parameter `properties` holds properties needed to configure the database connection. Each type of connection (REMOTE, EMBEDDED, IN_MEMORY) needs different configuration properties. Which properties are required and which are optional for each type of database connection is described in class `DBProperties`.
 <br/>The sub packages `iot.jcypher.database.embedded`, `iot.jcypher.database.remote`, and `iot.jcypher.database.internal` contain classes which actually implement the different types of database connection.
 
-**Query Result**
-<br/>In the 'result-root' package `iot.jcypher.result` you find the code dealing with the result of executing Jcypher queries against Neo4j databases. It is a small package currently, but it will grow as an appropriate query result model is going to be implemented (this will happen with release 1.0.0).
-<br/>The class `JcQueryResult` is placed in the root package `iot.jcypher` just like `JcQuery` is, because these classes are among the main entry classes to the JCypher API. A `JcQueryResult` object is returned from the call to `IDBAccess.execute(JcQuery query)`. Currently you can ask `JcQueryResult` for errors that might have been occurred during a query, and you can retrieve a `JsonObject` which holds the actual result of the query.
+**Query Result (& Graph Model)**
+<br/>In the 'result-root' package `iot.jcypher.result` you find the code dealing with the result of executing Jcypher queries against Neo4j databases.
+<br/>The class `JcQueryResult` is placed in the root package `iot.jcypher` just like `JcQuery` is, because these classes are among the main entry classes to the JCypher API. A `JcQueryResult` object is returned from the call to `IDBAccess.execute(JcQuery query)`. You can ask `JcQueryResult` for errors that might have been occurred during processing a query, and you can retrieve the results of the query. For the latter purpose `JcQueryResult` provides a couple of methods which return the actual result or parts of the result in form of a **graph model**.
+<br/>These methods are all named `resultOf(...)`, take an instance of a value class (`JcNode, JcRelation, JcPath, JcNumber`, ...) as an argument, and return a list of elements of the result model (i.e. the graph model) (`GrNode, GrRelation, GrPath`, ...).
+<br/><b>Note:</b> Every argument used in a `resultOf(...)` method must have been declared in the context of the query and must have been specified in one of the RETURN clauses of the query.
+<br/>* Example:
+<br/>`JcNode n = new JcNode("n");`
+<br/>`JcQuery query = new JcQuery();`
+<br/>`query.setClauses(new IClause[] {`
+<br/>&nbsp;&nbsp;&nbsp;`MATCH.node(n).relation().out().type("ACTS_IN").node(),`
+<br/>&nbsp;&nbsp;&nbsp;`RETURN.value(n)`
+<br/>});
+<br/>`JcQueryResult result = dbAccess.execute(query);`
+<br/>`List<GrNode> actors = result.resultOf(n);`
+
+Elements of the graph model are found in package `iot.jcypher.graph`. These are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`. `Graph` builds the container for graph elements.
 <br/><b>Note:</b> `iot.jcypher.result.Util.writePretty(JsonObject jsonObject)` will return the result's JSON representation in a pretty format.
 <br/>With the upcoming implementation of an appropriate query result model, the interface of `JcQueryResult` will be expanded.
 ***
