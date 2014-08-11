@@ -2,18 +2,17 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>0.4.0</td>
+  <td>1.0.0</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/0.4.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/1.0.0">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned:<br/><b><u>11.08.2014</u></b></td>
-  <td>1.0.0</td>
+  <td>Upcoming Release, planned:<br/><b><u>09.2014</u></b></td>
+  <td>1.1.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
-### Please note: This documentation as well as the code in the repository are in an early development (incubation) state!
 **JCypher** aims to provide seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
 * At the bottom level a 'Native Java DSL' in form of a fluent Java API allows to intuitively and comfortably formulate queries against graph databases. The DSL (Domain Specific Language) is based on the Cypher language. Hence the name **JCypher**.  (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology'). The DSL provides all the power and expressiveness of the Cypher language.
 * At the next level of abstraction, access to graph databases is provided based on a generic graph model. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily manipulate graphs.
