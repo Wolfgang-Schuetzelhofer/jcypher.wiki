@@ -73,7 +73,7 @@ Also in the root package you find class `JSONWriter`, which performs the mapping
 <br/>`List<GrNode> actors = result.resultOf(n);`
 
 Elements of the graph model are found in package `iot.jcypher.graph`. These are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`. Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified). Class `Graph` builds the container for graph elements. You can retrieve an instance of `Graph` either from a `GrNode` or a `GrRelation` or from the `JcQueryResult` by calling method `getGraph()`. Or you can create a new empty graph by calling the static method `Graph.create(dbAccess)`; dbAccess must be an instance of `IDBAccess`, defining the database to work with. If you have retrieved an instance of class `Graph`, you can use it to create new nodes and/or relations, and you can use it to update the underlying database with changes made on the graph model.
-<br>If you are interested in the Json result of a query, you can on the one hand retrieve the `JsonObject` representing the result by calling `getJsonResult()` on the `JcQueryResult`. On the other hand you can use `iot.jcypher.result.Util.writePretty(JsonObject jsonObject)` to print a JSON representation in a pretty format.
+<br>If you are interested in the Json result of a query, you can retrieve the `JsonObject` representing the result by calling `getJsonResult()` on the `JcQueryResult`. In addition you can use `iot.jcypher.result.Util.writePretty(JsonObject jsonObject)` to print a JSON representation in a pretty format.
 ***
 <table style="width: 100%">
  <tr>
