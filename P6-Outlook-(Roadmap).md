@@ -38,7 +38,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="100px">Release 1.1.0</td>
   <td>- Some enhancements of the graph model will be added.
 <br/>- JCypher will be partitioned into three projects. A JCypher main project and two sub-projects. The two sub-projects will contain classes and dependencies for accessing remote databases on the one hand and for accessing embedded and in-memory databases on the other hand. This will enable to import only those classes and dependencies which are needed for a specific type of database access.
-<br/>- JCypher will be provided in a central maven repository, so you can simpy add the dependencies in your project's pom.xml.
+<br/>- JCypher will be provided in a central maven repository, so you can simply add the dependencies in your project's pom.xml.
 </td>
  </tr>
 </table>
