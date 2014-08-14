@@ -37,7 +37,7 @@ thus allowing us to easily reuse class (or entity) `Person` across different dom
 <br/>The idea is to map complex business domain concepts to property graphs by using fluent Java API's.
 <br/>(i.e. additional 'Native Java DSL(s)' actually).
 <br/>Why:
-<br/>While common mapping mechanisms (e.g. Spring Data Neo4J) utilize annotations to define the mapping of objects, attributes, and relationships, the targeted approach uses a 'Native Java DSL' to specify the mapping. On the one hand this allows for specifying the mapping in an intuitive and IDE-tool supported way (just like the JCypher-Query-Language). On the other hand it is completely non-invasive for the domain objects (not even annotations invading the domain objects).
+<br/>While common mapping mechanisms (e.g. Spring Data Neo4J) utilize annotations to define the mapping of objects, attributes, and relationships, the targeted approach uses a 'Native Java DSL' to specify the mapping. On the one hand this allows for specifying the mapping in an intuitive and IDE-tool supported way (just like the JCypher-Query-DSL). On the other hand it is completely non-invasive for the domain objects (not even annotations invading the domain objects).
 I plan to develop a specific 'Native Java DSL' which utilizes the 'JCypher-Query-DSL' in order to define the mapping(s) in form of 'mapping expressions'. These 'mapping expressions' will be contained in 'configuration classes' which are separate from the business model classes. This allows to map the same graph to different models as well as to map the same model to different graphs (all done completely non-invasive for the model classes).
 
 * Encapsulate complex graph algorithms.
