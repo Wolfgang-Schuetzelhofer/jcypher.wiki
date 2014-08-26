@@ -34,7 +34,7 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
 * [Code Snippets](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets)
 * [Getting Started](/Wolfgang-Schuetzelhofer/jcypher/wiki/P5 Getting Started)
-* [Manage Dependencies](/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies)
+* [Dependencies](/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies)
 * [Outlook (Roadmap)](/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap))
 * [Future Zone](/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future-Zone)
 
