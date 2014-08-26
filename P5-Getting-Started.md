@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies">Next</a></td>
  </tr>
 </table>
 ***
@@ -19,6 +19,6 @@ To begin experimenting with the JCypher code, the samples subdirectory `iot.jcyp
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies">Next</a></td>
  </tr>
 </table>
