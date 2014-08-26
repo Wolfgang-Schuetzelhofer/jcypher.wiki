@@ -9,7 +9,7 @@
 ## Manage Dependencies
 
 If you add a JCypher dependency to your project's pom.xml, you implicitly also add dependencies to a couple of other components.
-JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases). It needs different libraries for remote database access in contrast to embedded or in-memory database access.
+JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases). It needs different libraries for remote database access compared to embedded or in-memory database access.
 
 
 
