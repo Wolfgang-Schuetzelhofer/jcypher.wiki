@@ -19,7 +19,9 @@
 * At the top level, arbitrarily complex business domains can be mapped to graph databases in a completely non-invasive way (not even annotations invading the business model).
 * Additionally, JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases).
 
-Note: The bottom level of abstraction (JCypher-Query-DSL) and the next level (generic graph model) are included in **Release 1.0.0** of JCypher. The top level of abstraction for graph database access is subject to **Release 2.0.0** of **JCypher**.
+**Note:** JCypher binaries and sources are now available on **maven central** (http://search.maven.org/, search for '**jcypher**'). You can simply add the dependencies to JCypher to your project's **pom.xml** (in case you build your project with maven).
+
+**Note:** The bottom level of abstraction (JCypher-Query-DSL) and the next level (generic graph model) are included in **Release 1.0.0** of JCypher. The top level of abstraction for graph database access is subject to **Release 2.0.0** of **JCypher**.
 
 
 Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
