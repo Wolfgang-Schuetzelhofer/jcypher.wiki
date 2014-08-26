@@ -8,6 +8,7 @@
 ***
 ## Manage Dependencies
 
+If you add a JCypher dependency to your project's pom.xml, you implicitly also add dependencies to a couple of other components.
 
 ***
 <table style="width: 100%">
