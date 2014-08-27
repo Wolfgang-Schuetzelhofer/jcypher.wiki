@@ -17,6 +17,8 @@ In many cases you will not use all three kinds of database access in your projec
 <br/>Following you find three excerpts from pom.xml files showing configurations for different kinds of database access. Of course you can also use combinations of these. If you don't define any of these exclusions, you are able to use all three kinds of database access (remote, embedded, in-memory) at the same time.
 
 [Remote database access](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/pom_snippets/pom_remote.xml)
+<br/>[Embedded database access](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/pom_snippets/pom_embedded.xml)
+<br/>[In-memory database access](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/pom_snippets/pom_in_memory.xml)
 
 ***
 <table style="width: 100%">
