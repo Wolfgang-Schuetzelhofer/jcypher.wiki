@@ -37,7 +37,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"><i>FUTURE</i></td>
   <td width="100px">Release 1.1.0</td>
   <td>- Some enhancements of the graph model will be added.
-<br/>- JCypher will be provided in a central maven repository, so you can simply add the dependencies in your project's pom.xml.
+<br/>- A generic mapping of pojos (plain old java objects) to graph databases will be provided.
 </td>
  </tr>
 </table>
