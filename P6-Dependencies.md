@@ -13,7 +13,8 @@ JCypher provides database access in a uniform way to remote as well as to embedd
 
 Have a look at an [excerpt of JCypher's pom.xml](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/pom_snippets/pom_jcypher.xml) covering the dependencies to libraries needed for the different types of database access.
 
-**To be continued...**
+In many cases you will not use all three kinds of database access in your project, and you may want to get rid of the extra dependencies you don't need (this will reduce the footprint of your application). You can do so by defining **exclusions** in your project's **pom.xml**.
+<br/>Following you find three excerpts from pom.xml files showing configurations for different kinds of database access. Of course you can also use combinations of these. If you don't define any of these exclusions, you are able to use all three kinds of database access (remote, embedded, in-memory) at the same time.
 
 
 
