@@ -38,7 +38,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="100px">Release 1.1.0</td>
   <td>- Some enhancements of the graph model will be added.
 <br/>- A generic mapping of pojos (plain old java objects) to graph databases will be provided.
-<br/>This will be the first part implemented for the third level of abstraction on accessing graph databases.
+<br/>This will be the first part implemented of the third level of abstraction for accessing graph databases.
 </td>
  </tr>
 </table>
