@@ -10,7 +10,7 @@ This section aims to serve as an incubator for new ideas as they evolve over tim
 <br/>On the other hand general ideas about graph databases and how they might influence the way we architect, design, and implement our applications in the future.
 <br/>**Note:** This section will be edited regularly, the outlined ideas being elaborated in more detail.
 
-**Some general ideas connected to graph databases:**
+**Some general ideas concerning graph databases:**
 <br/>After some time working with Neo4j, I am convinced that graph databases are not only the best solution for storing and of course for retrieving
 highly connected data, but also for storing and querying many of today's application's data. I would even add a plus for the schema free approach.
 Usually, in solutions with relational databases as backend, constraints and business rules are split between schema definitions on the database and constraints
