@@ -54,5 +54,7 @@ I plan to develop a specific 'Native Java DSL' which utilizes the 'JCypher-Query
 <table style="width: 100%">
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap)">Previous</a></td>
+  <td></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P9 Future Zone Continued">Next</a></td>
  </tr>
 </table>
