@@ -7,8 +7,8 @@
 ## Future Zone Continued
 This section continues the **Future Zone**.
 
-With release 1.2.0 JCypher will provide
-<br/>**JCypher Domain Queries** - A (r)evolutionary approach to analyse and query business domains !
+With release 1.2.0 JCypher will provide:
+<br/>**JCypher Domain Queries** - A powerful approach to analyse and query business domains.
 
 At a higher level of abstraction, JCypher provides (will provide) mapping of arbitrarily complex business domains to property graphs (Neo4J).
 Firstly, a default (generic) mapping is provided, which allows domain objects ('graphs' of pojos (plain old java objects)) to be stored to a graph database in a straight forward way.
