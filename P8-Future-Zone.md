@@ -36,11 +36,13 @@ thus allowing us to easily reuse class (or entity) `Person` across different dom
 
 **Future development directions for JCypher:**
 * Provide access to graph databases at a 'higher level of abstraction'.
-<br/>The idea is to map complex business domain concepts to property graphs by using fluent Java API's.
-<br/>(i.e. additional 'Native Java DSL(s)' actually).
-<br/>Why:
+<br/>The idea is to map complex business domains in form of Java object graphs to  graph databases.
+<br/>*** Firstly by providing a default generic mapping, which allows to store and retrieve object graphs without the need of any additional configuration.
+<br/>*** Secondly by providing a means to configure how to map a Java object graph to nodes and relations of a property graph by means of a fluent Java API.
+<br/>(i.e. an additional 'Native Java DSL' actually).
+<br/>What is the advantage of the secondly mentioned approach?
 <br/>While common mapping mechanisms (e.g. Spring Data Neo4J) utilize annotations to define the mapping of objects, attributes, and relationships, the targeted approach uses a 'Native Java DSL' to specify the mapping. On the one hand this allows for specifying the mapping in an intuitive and IDE-tool supported way (just like the JCypher-Query-DSL). On the other hand it is completely non-invasive for the domain objects (not even annotations invading the domain objects).
-I plan to develop a specific 'Native Java DSL' which utilizes the 'JCypher-Query-DSL' in order to define the mapping(s) in form of 'mapping expressions'. These 'mapping expressions' will be contained in 'configuration classes' which are separate from the business model classes. This allows to map the same graph to different models as well as to map the same model to different graphs (all done completely non-invasive for the model classes).
+The plan is to develop a specific 'Native Java DSL' which utilizes the 'JCypher-Query-DSL' in order to define the mapping(s) in form of 'mapping expressions'. These 'mapping expressions' will be contained in 'configuration classes' which are separate from the business model classes. This allows to map the same graph to different models as well as to map the same model to different graphs (all done completely non-invasive for the model classes).
 
 * Encapsulate complex graph algorithms.
 <br/>The idea is to provide simple interfaces to hide the complexity of advanced graph algorithms.
