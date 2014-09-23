@@ -17,11 +17,13 @@
 * At the bottom level a 'Native Java DSL' in form of a fluent Java API allows to intuitively and comfortably formulate queries against graph databases. The DSL (Domain Specific Language) is based on the Cypher language. Hence the name **JCypher**.  (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology'). The DSL provides all the power and expressiveness of the Cypher language.
 * At the next level of abstraction, access to graph databases is provided based on a generic graph model. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily manipulate graphs.
 * At the top level, arbitrarily complex business domains can be mapped to graph databases in a completely non-invasive way (not even annotations invading the business model).
+* At this level, **'Domain Queries'** provide the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
 * Additionally, JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases).
 
 **Note:** JCypher binaries and sources are now available on **maven central** (http://search.maven.org/, search for '**jcypher**'). You can simply add the dependencies to JCypher to your project's **pom.xml** (in case you build your project with maven).
 
-**Note:** The bottom level of abstraction (JCypher-Query-DSL) and the next level (generic graph model) are included in **Release 1.0.0** of JCypher. The top level of abstraction for graph database access is subject to **Release 2.0.0** of **JCypher**.
+**Note:** The bottom level of abstraction (JCypher-Query-DSL) and the next level (generic graph model) as well as the uniform way to access Neo4J graph databases are included in **Release 1.0.0** of JCypher. The top level of abstraction for graph database access as well as 'Domain Queries' are currently under development and are subject to later releases of **JCypher**.
+<br/>Please have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P7-Outlook-(Roadmap)).
 
 
 Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
