@@ -30,7 +30,7 @@ Now when your business domain is backed by a graph database, the link between `P
 The more traversals you want to do in your query, the more advantages you gain when having your domain backed by a graph database.
 
 JCypher provides (will provide) a powerful **'Domain Query Language'**, which strongly inherits from the graph query language 'CYPHER' or JCypher's 'Query-DSL' respectivley.
-<br/>But in contrast it allows to formulate queries on the domain objects at hand (instead of formulating on nodes and relations of a graph).
+<br/>But in contrast it allows to formulate queries on the domain objects or their types respectively (instead of formulating queries on nodes and relations of a graph).
 
 ***
 <table style="width: 100%">
