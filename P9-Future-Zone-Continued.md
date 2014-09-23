@@ -21,13 +21,13 @@ While a major advantage of the previously mentioned approach is the ability to e
 It allows to execute **powerful queries on your business domain** in a performant way, because the queries are actually performed against the graph database.
 
 As a simple example think of an instance of a class `Person` which contains a list `addresses`, holding objects of type `Address`. To query a person for its addresses is straight forward and performant.
-<br/>But given you have an `Address` and you want to know all `Persons` which live at this `Address`, a traditional approach is of high complexity and mostly of poor performance.
+<br/>But given you have an `Address` and you want to know all `Persons` who live at this `Address`, a traditional approach is of high complexity and mostly of poor performance.
 
 You would have to iterate over all `Persons` and test each one if it is related to the specific `Address` in order to collect those Persons.
 
 Now when your business domain is backed by a graph database, the link between `Person` and `Address` is explicitly stored as a relationship and can easily be traversed in both directions.
 <br/>No need for joins (which often bear performance problems) as with relational databases.
-The more traversals you want to do in your query, the more advantages you gain when having your domain backed by a graph database.
+The more traversals you want to do in your query, the more advantage you gain when having your domain backed by a graph database.
 
 JCypher provides (will provide) a powerful **'Domain Query Language'**, which strongly inherits from the graph query language 'CYPHER' or JCypher's 'Query-DSL' respectivley.
 <br/>But in contrast it allows to formulate queries on the domain objects or their types respectively (instead of formulating queries on nodes and relations of a graph).
