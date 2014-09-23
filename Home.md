@@ -10,7 +10,7 @@
  <tr>
   <td>Upcoming Release, planned:<br/><b><u>10.2014</u></b></td>
   <td>1.1.0</td>
-  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
+  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
 **JCypher** aims to provide seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
