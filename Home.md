@@ -45,6 +45,12 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 * [Future Zone](/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future-Zone)
 * [Future Zone Continued](/Wolfgang-Schuetzelhofer/jcypher/wiki/P9 Future Zone Continued)
 
+**Release Naming Strategy**
+Format: n1.n2.n3
+With n1, n2, n3 integer values such that: n1 ... major release number, n2 ... minor release number, n3 ... fix release number.
+n1 changes when new major features are added.
+n2 changes when existing features are enhanced or minor features are added.
+n3 changes when problem- or bug fixes are added.
 ***
 
 <table style="width: 100%">
