@@ -44,7 +44,7 @@ Note: The comments on future releases only contain the added features with respe
  <tr>
   <td width="150px"></td>
   <td width="100px">Release 2.1.0</td>
-  <td>- The interface to access Java object graphs (domain objects) stored in a graph database will be extended.
+  <td>- The interface to access Java object graphs (domain objects) stored in graph databases will be extended.
 </td>
  </tr>
 <tr>
