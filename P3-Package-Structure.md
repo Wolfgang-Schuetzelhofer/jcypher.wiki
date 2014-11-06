@@ -45,7 +45,7 @@ Another important class you find in the 'query-root' package is `CypherWriter`. 
 Also in package 'query-root' you find class `JSONWriter`, which performs the mapping of JCypher Queries to JSON.
 
 **Samples and Code Snippets**
-<br/>Are to be found in a separate distinct project: [jcypher_samples](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
+<br/>Are to be found in a separate project: [jcypher_samples](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
 <br/>There in the package `iot.jcypher.samples` you currently find two classes:
 <br/>-`ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. It is based on the 'Shakespeare Graph' which is a sample provided in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem.
 <br/>-`MovieDatabase`. A sample constructing and querying the 'Movie Database'. It is based on the 'Movie Database' sample, provided in the Neo4j Manual in the Tutorials section. More samples will follow in the future.
