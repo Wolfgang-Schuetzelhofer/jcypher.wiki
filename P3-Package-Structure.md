@@ -30,9 +30,9 @@ As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jc
 <br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.query.factories`. Package `iot.jcypher.query.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.query.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
-<br/>Class `JC` in the 'query-root' package serves as a factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
+<br/>Class `JC` in package `iot.jcypher.query.factories' serves as a factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
 
-In the root package `iot.jcypher` you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
+In the 'query-root' package you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
 <br/>* Example:
 <br/>`JcQuery query = new JcQuery();`
 <br/>`query.setClauses(new IClause[] {`
@@ -40,12 +40,13 @@ In the root package `iot.jcypher` you find class `JcQuery`. A JCypher query whic
 <br/>&nbsp;&nbsp;&nbsp;`CREATE.node(playCaesar).property("title").value("Julius Caesar")`
 <br/>});
 
-Another important class you find in the root package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher to Cypher expressions.
+Another important class you find in the 'query-root' package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher to Cypher expressions.
 
-Also in the root package you find class `JSONWriter`, which performs the mapping of JCypher Queries to JSON.
+Also in package 'query-root' you find class `JSONWriter`, which performs the mapping of JCypher Queries to JSON.
 
 **Samples and Code Snippets**
-<br/>In the package `iot.jcypher.samples` you currently find two classes:
+<br/>Are to be found in a separate distinct project: [jcypher_samples](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
+<br/>There in the package `iot.jcypher.samples` you currently find two classes:
 <br/>-`ShakespeareGraph`. It contains JCypher expressions for constructing and querying the 'Shakespeare Graph'. It is based on the 'Shakespeare Graph' which is a sample provided in the book 'Graph Databases' by Ian Robinson, Jim Webber, and Emil Eifrem.
 <br/>-`MovieDatabase`. A sample constructing and querying the 'Movie Database'. It is based on the 'Movie Database' sample, provided in the Neo4j Manual in the Tutorials section. More samples will follow in the future.
 <br/>The package `iot.jcypher.snippets` contains a couple of classes providing code snippets about using JCypher.
@@ -59,7 +60,7 @@ Also in the root package you find class `JSONWriter`, which performs the mapping
 <br/>The sub packages `iot.jcypher.database.embedded`, `iot.jcypher.database.remote`, and `iot.jcypher.database.internal` contain classes which actually implement the different types of database connection.
 
 **Query Result (& Graph Model)**
-<br/>The class `JcQueryResult` is placed in the root package `iot.jcypher` just like `JcQuery` is, because these classes are among the main entry classes to the JCypher API. A `JcQueryResult` object is returned from the call to `IDBAccess.execute(JcQuery query)`. You can ask `JcQueryResult` for errors that might have been occurred during processing a query, and you can retrieve the results of the query. For the latter purpose `JcQueryResult` provides a couple of methods which return the actual result or parts of the result in form of a **graph model**.
+<br/>The class `JcQueryResult` is placed in the `query-root` package `iot.jcypher.query` just like `JcQuery` is, because these classes are among the main entry classes to the JCypher API. A `JcQueryResult` object is returned from the call to `IDBAccess.execute(JcQuery query)`. You can ask `JcQueryResult` for errors that might have been occurred during processing a query, and you can retrieve the results of the query. For the latter purpose `JcQueryResult` provides a couple of methods which return the actual result or parts of the result in form of a **graph model**.
 <br/>These methods are all named `resultOf(...)`, take an instance of a value class (`JcNode, JcRelation, JcPath, JcNumber`, ...) as an argument, and return a list of elements of the result model (i.e. the graph model) (`GrNode, GrRelation, GrPath`, ...).
 <br/><b>Note:</b> Every argument used in a `resultOf(...)` method must have been declared in the context of the query and must have been specified in one of the RETURN clauses of the query.
 <br/>* Example:
