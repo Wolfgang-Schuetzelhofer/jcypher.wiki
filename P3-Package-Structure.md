@@ -42,6 +42,9 @@ This leads us to two more packages which can be found as sub packages of `iot.jc
 
 In the 'query-root' package you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
 ```Java
+JcNode shakespeare = new JcNode("shakespeare");
+JcNode playCaesar = new JcNode("playCaesar");
+// construct the query
 JcQuery query = new JcQuery();
 query.setClauses(new IClause[] {
    CREATE.node(shakespeare).property("lastname").value("Shakespeare"),
