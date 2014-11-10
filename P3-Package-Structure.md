@@ -13,12 +13,13 @@ This section briefly describes the Java package and code structure of JCypher. T
 <br/>The root package where you find all query related code 'query-root' is `iot.jcypher.query`. There you find a sub package `iot.jcypher.query.values` containing code which handles values and value expressions (layer 0 expressions). Primitive values are implemented by classes `JcString`, `JcNumber`, ... and complex values are implemented by classes `JcNode`, `JcRelation`, `JcPath`.
 <br/>A value expression is constructed starting with an instance of a value class. Value classes implement methods which can be concatenated in order to formulate value expressions.
 ```Java
-//Note: Constructors of value classes take a string argument which represents an identifier.
+//Note: Constructors of value classes take a string argument
+//which represents an identifier.
 JcNode a = new JcNode("a");
 JcNode b = new JcNode("b"); //then
 a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));
-//is a value expression which concatenates the "name" properties of two nodes with a string constant.
-//This maps to the Cypher expression:
+//is a value expression which concatenates the "name" properties of two
+//nodes with a string constant. This maps to the Cypher expression:
 a.name + '<->' + b.name`
 ```
 As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jcypher.query.ast`. The first one handles the API aspect of graph expressions (layer 1 expressions). It contains classes which implement the fluent API used to create graph expressions.
