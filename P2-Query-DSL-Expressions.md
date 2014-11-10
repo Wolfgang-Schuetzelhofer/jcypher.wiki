@@ -19,9 +19,11 @@ Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 JcNode n = new JcNode("n"); //"n" is the node's identifier.
 //Then we can formulate:
 n.stringProperty("name").length();
-//which accesses the node's property "name" as a string and calculates its length.
+//which accesses the node's property "name" as a string
+//and calculates its length.
 a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));
-//concatenates the "name" properties of two nodes (a, b) with a string constant.
+//concatenates the "name" properties of two nodes (a, b)
+//with a string constant.
 /*This maps to the Cypher expression:*/ a.name + '<->' + b.name
 a.numberProperty("amount").plus(b.numberProperty("amount"));
 //calculates the sum of the "amount" properties of two nodes (a, b).
