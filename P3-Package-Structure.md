@@ -26,12 +26,14 @@ As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jc
 <br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher expressions, such as the mapper to Cypher, works upon this model.
 <br/>You start formulating graph expressions in one of two possible ways:
 <br/>Either you start with a **clause factory class**:
-<br/>* Example:
-<br>`MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie)`
-<br/>Or you start with an **expression factory class**:
-<br/>* Example:
-<br>`WHERE.valueOf(persons.property("name")).IN(`<b>C.</b>`COLLECT().property("name").from(friends))`
-<br/>That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
+```Java
+MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie)
+```
+Or you start with an **expression factory class** (Class **C** below):
+```Java
+WHERE.valueOf(persons.property("name")).IN(C.COLLECT().property("name").from(friends))
+```
+That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 
 This leads us to two more packages which can be found as sub packages of `iot.jcypher.query.factories`. Package `iot.jcypher.query.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...). Package `iot.jcypher.query.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
 <br/>Class `JC` in package `iot.jcypher.query.factories' serves as a factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
