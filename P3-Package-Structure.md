@@ -27,11 +27,13 @@ As sub packages of the 'query-root' you find `iot.jcypher.query.api` and `iot.jc
 <br/>You start formulating graph expressions in one of two possible ways:
 <br/>Either you start with a **clause factory class**:
 ```Java
-MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie)
+MATCH.node(director).property("name")
+   .value("Oliver Stone").relation().node(movie)
 ```
 Or you start with an **expression factory class** (Class **C** below):
 ```Java
-WHERE.valueOf(persons.property("name")).IN(C.COLLECT().property("name").from(friends))
+WHERE.valueOf(persons.property("name"))
+   .IN(C.COLLECT().property("name").from(friends))
 ```
 That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 
@@ -39,13 +41,13 @@ This leads us to two more packages which can be found as sub packages of `iot.jc
 <br/>Class `JC` in package `iot.jcypher.query.factories' serves as a factory class for expressions that have not (yet) found a more suitable factory. E.g. `JC.timeStamp()`.
 
 In the 'query-root' package you find class `JcQuery`. A JCypher query which serves as a container for clauses and which represents a JCypher expression at the topmost expression layer (layer 3), is constructed as an instance of `JcQuery`.
-<br/>* Example:
-<br/>`JcQuery query = new JcQuery();`
-<br/>`query.setClauses(new IClause[] {`
-<br/>&nbsp;&nbsp;&nbsp;`CREATE.node(shakespeare).property("lastname").value("Shakespeare"),`
-<br/>&nbsp;&nbsp;&nbsp;`CREATE.node(playCaesar).property("title").value("Julius Caesar")`
-<br/>});
-
+```Java
+JcQuery query = new JcQuery();
+query.setClauses(new IClause[] {
+   CREATE.node(shakespeare).property("lastname").value("Shakespeare"),
+   CREATE.node(playCaesar).property("title").value("Julius Caesar")
+});
+```
 Another important class you find in the 'query-root' package is `CypherWriter`. That class together with its inner classes performs the mapping of JCypher to Cypher expressions.
 
 Also in package 'query-root' you find class `JSONWriter`, which performs the mapping of JCypher Queries to JSON.
