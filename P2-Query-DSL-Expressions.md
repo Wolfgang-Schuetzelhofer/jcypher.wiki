@@ -14,15 +14,21 @@ Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations),
 <br/>and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
 <br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
-* Examples:
-<br/>Nodes are represented by class `JcNode`. If we have a node: `JcNode n = new JcNode("n");` ("n" is the node's identifier). Then we can formulate:
-<br/>`n.stringProperty("name").length();` --- which accesses the node's property "name" as a string and calculates its length.
-<br/>`a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));` --- concatenates the "name" properties of two nodes (a, b) with a string constant. (This maps to the Cypher expression: `a.name + '<->' + b.name`).
-<br/>`a.numberProperty("amount").plus(b.numberProperty("amount"));` --- calculates the sum of the "amount" properties of two nodes (a, b).
-<br/>Given that 'r' is a 'Relation', represented by class `JcRelation`.
-<br/>`JcRelation r = new JcRelation("r");` then
-<br/>`r.startNode();` --- answers the start node of the relation.
-
+```Java
+//Nodes are represented by class JcNode
+JcNode n = new JcNode("n"); //"n" is the node's identifier.
+//Then we can formulate:
+n.stringProperty("name").length();
+//which accesses the node's property "name" as a string and calculates its length.
+a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));
+//concatenates the "name" properties of two nodes (a, b) with a string constant.
+/*This maps to the Cypher expression:*/ a.name + '<->' + b.name
+a.numberProperty("amount").plus(b.numberProperty("amount"));
+//calculates the sum of the "amount" properties of two nodes (a, b).
+//Given that 'r' is a 'Relation', represented by class JcRelation.
+JcRelation r = new JcRelation("r"); //then
+r.startNode(); //answers the start node of the relation.
+```
 **Layer 1 - Graph Expressions**
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
