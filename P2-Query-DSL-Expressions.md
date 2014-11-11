@@ -11,9 +11,7 @@ Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the query language, underpinned with short examples. The root package for all query related classes is `iot.jcypher.query`.
 ### Layer 0 - Value Expressions
 <br/>Values are elements of the 'Property Graph'.
-<br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations),
-<br/>and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
-<br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
+<br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations), and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'. Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
 <br/>Primitive values are implemented by classes `JcString`, `JcNumber`,**...** and complex values are implemented by classes `JcNode`, `JcRelation`, `JcPath`.
 <br/>A value expression is constructed starting with an instance of a value class. Value classes implement methods which can be fluently concatenated in order to formulate value expressions. Constructors of value classes take a string argument which represents an identifier.The package `iot.jcypher.query.values` contains classes which handle values and value expressions.
 ```Java
