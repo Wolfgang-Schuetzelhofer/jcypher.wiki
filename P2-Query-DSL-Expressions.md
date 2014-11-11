@@ -145,7 +145,7 @@ FOR_EACH.element(n).IN_nodes(p)
 * **WITH** - define which parts of a query (calculated so far) should be passed on to the following query parts. It can be nodes, relations, paths, properties or other values constructed by expressions in the query. WITH is also used to separate reading from updating parts of a query. Every part of a query must be either read-only or write-only.
 * **SEPARATE** - Certain clauses like e.g. MATCH, OPTIONAL_MATCH, CREATE, ..., when having multiple parts, are by default mapped to CYPHER being separated by commas. If instead you want each of the consecutive clauses of same type to start with the corresponding clause-keyword, you can use the SEPARATE clause (see example below).
 ```Java
-new IClause[]
+clauses = new IClause[]
 }
    MATCH.node(movie).label("Movie"),
    MATCH.node(director).property("name").value("Oliver Stone")
@@ -154,7 +154,7 @@ new IClause[]
 // maps to CYPHER:
    MATCH (movie:Movie), (director{name:'Oliver Stone'})--(movie)
 // in contrast
-new IClause[]
+clauses = new IClause[]
 }
    MATCH.node(movie).label("Movie"),
    SEPARATE.nextClause(),
