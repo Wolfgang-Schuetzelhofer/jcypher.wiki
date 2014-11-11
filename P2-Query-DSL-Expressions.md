@@ -40,6 +40,18 @@ r.startNode(); //answers the start node of the relation.
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values.
 <br/>You will find two packages `iot.jcypher.query.api` and `iot.jcypher.query.ast`. The first one handles the API aspect of graph expressions. It contains classes which implement the fluent API used to create graph expressions.
 <br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher-Query-DSL expressions, such as the mapper to Cypher, works upon this model.
+<br/>You start formulating graph expressions in one of two possible ways:
+<br/>Either you start with a **clause factory class**:
+```Java
+MATCH.node(director).property("name")
+   .value("Oliver Stone").relation().node(movie)
+```
+Or you start with an **expression factory class** (Class **C** below):
+```Java
+WHERE.valueOf(persons.property("name"))
+   .IN(C.COLLECT().property("name").from(friends))
+```
+That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 <br/>There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
