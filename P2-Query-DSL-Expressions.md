@@ -54,7 +54,9 @@ Or you start with an **expression factory class** (Class **C** below):
 WHERE.valueOf(persons.property("name"))
    .IN(C.COLLECT().property("name").from(friends))
 ```
-That's the case when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
+Package `iot.jcypher.query.factories.xpression` contains the expression factory classes (`C` .. for collections, `P` .. for predicates, ...).
+
+You use an **expression factory class** when graph expressions are combined (one graph expression contains another graph expression of different type). In the example above a predicate expression contains a collection expression. The factory class for collection expressions is **C**.
 <br/>There are several types of graph expressions used to query or update different aspects of the graph.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
