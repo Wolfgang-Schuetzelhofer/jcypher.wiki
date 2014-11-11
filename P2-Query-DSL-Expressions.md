@@ -147,6 +147,7 @@ FOR_EACH.element(n).IN_nodes(p)
 ```Java
 MATCH.node(movie).label("Movie"),
 MATCH.node(director).property("name").value("Oliver Stone")
+   .relation().node(movie)
 // maps to CYPHER:
    MATCH (movie:Movie), (director{name:'Oliver Stone'})--(movie)
 ```
