@@ -43,17 +43,21 @@ r.startNode(); //answers the start node of the relation.
 JcNode director = new JcNode("director");
 JcNode movie = new JcNode("movie");
 ...node(director).property("name").value("Oliver Stone")
-   .relation().node(movie);
+   .relation().out().node(movie);
 //can be used to match or create portions of a graph.
 ```
 * **Predicate Expressions**
 <br/>Serve to express and evaluate predicates (evaluating a predicate results in a boolean value).
-<br/>* Example:
-<br/>`...valueOf(n.property("firstName")).EQUALS("charlie").AND()...`
+```Java
+...valueOf(n.property("firstName")).EQUALS("charlie").AND()...
+```
 * **Collection Expressions**
 <br/>Return collections of elements and allow to 'filter', 'extract', or otherwise manipulate the results.
-<br/>* Example:
-<br/>`EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())` --- returns a collection containing the "age" properties of all nodes of path 'p'
+```Java
+EXTRACT().valueOf(n.property("age")).fromAll(n).IN(p.nodes())
+//returns a collection containing the "age" properties
+//of all nodes of path 'p'
+```
 * **Aggregate Expressions**
 <br/>Work on collections and calculate aggregated values.
 <br/>* Example:
