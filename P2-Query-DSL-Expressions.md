@@ -173,6 +173,29 @@ clauses = new IClause[]
 
 **Layer 3 - Query**
 <br/>A Query resides at the topmost expression layer. A Query, an instance of class `JcQuery` in JCypher, is a container for an ordered list (an array) of Clauses. It represents a unit of work which is performed against a graph database.
+```Java
+JcNode shakespeare = new JcNode("shakespeare");
+JcNode playCaesar = new JcNode("playCaesar");
+// construct the query
+JcQuery query = new JcQuery();
+query.setClauses(new IClause[] {
+   CREATE.node(shakespeare).property("lastname").value("Shakespeare"),
+   CREATE.node(playCaesar).property("title").value("Julius Caesar")
+});
+
+JcNode movie = new JcNode("movie");
+JcNode actor = new JcNode("actor");
+// construct the query
+query = new JcQuery();
+query.setClauses(new IClause[] {
+   MATCH.node(movie).label("Movie")
+      .property("title").value("The Matrix"),
+   MATCH.node(actor).label("Actor")
+      .relation().out().type("ACTS_IN").node(movie),
+   RETURN.value(actor),
+   RETURN.value(movie)
+});
+```
 
 ***
 
