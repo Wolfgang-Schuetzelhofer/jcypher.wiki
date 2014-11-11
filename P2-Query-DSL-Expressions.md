@@ -29,6 +29,7 @@ a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));
 /*This maps to the Cypher expression:*/ a.name + '<->' + b.name
 a.numberProperty("amount").plus(b.numberProperty("amount"));
 //calculates the sum of the "amount" properties of two nodes (a, b).
+
 //Given that 'r' is a 'Relation', represented by class JcRelation.
 JcRelation r = new JcRelation("r"); //then
 r.startNode(); //answers the start node of the relation.
