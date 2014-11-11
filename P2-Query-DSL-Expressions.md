@@ -137,8 +137,10 @@ The supported clauses are:
 <br/>* **DO.REMOVE(...)** - remove labels from nodes and properties from nodes and relations.
 <br/>* **DO.DELETE(...)** - delete graph elements (nodes and relations).
 * **FOR_EACH** - allows to update elements in a collection ( a path, or a collection created by aggregation).
-<br/>* Example:
-<br/>`FOR_EACH.element(n).IN_nodes(p).DO().SET(n.property("marked")).to(true)`
+```Java
+FOR_EACH.element(n).IN_nodes(p)
+   .DO().SET(n.property("marked")).to(true);
+```
 * **RETURN** - define which parts of a query should be returned. It can be nodes, relations, paths, properties or other values constructed by expressions in the query.
 * **WITH** - define which parts of a query (calculated so far) should be passed on to the following query parts. It can be nodes, relations, paths, properties or other values constructed by expressions in the query. WITH is also used to separate reading from updating parts of a query. Every part of a query must be either read-only or write-only.
 * **UNION** - combine results from multiple queries.
