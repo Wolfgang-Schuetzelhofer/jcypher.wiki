@@ -46,6 +46,9 @@ r.startNode(); //answers the start node of the relation.
 MATCH.node(director).property("name")
    .value("Oliver Stone").relation().node(movie)
 ```
+Package `iot.jcypher.query.factories.clause` contains the clause factory classes (`MATCH`, `WHERE`, `RETURN`, `WITH`, ...).
+
+
 Or you start with an **expression factory class** (Class **C** below):
 ```Java
 WHERE.valueOf(persons.property("name"))
