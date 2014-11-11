@@ -10,7 +10,7 @@
 Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the query language, underpinned with short examples.
 <br/>The root package where you find all query related classes is `iot.jcypher.query`.
-<div/>**Layer 0 - Value Expressions**
+### Layer 0 - Value Expressions
 <br/>Values are elements of the 'Property Graph'.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations),
 <br/>and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
@@ -36,7 +36,7 @@ a.numberProperty("amount").plus(b.numberProperty("amount"));
 JcRelation r = new JcRelation("r"); //then
 r.startNode(); //answers the start node of the relation.
 ```
-**Layer 1 - Graph Expressions**
+### Layer 1 - Graph Expressions
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values.
 <br/>You will find two packages `iot.jcypher.query.api` and `iot.jcypher.query.ast`. The first one handles the API aspect of graph expressions. It contains classes which implement the fluent API used to create graph expressions.
 <br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher-Query-DSL expressions, such as the mapper to Cypher, works upon this model.
@@ -111,7 +111,7 @@ CREATE_INDEX.onLabel("Person").forProperty("name");
 USING.INDEX("Person").on(n.property("name"));
 ```
 **Note:** Expressions of Layer 1 are often combined. For example a collection expression can use (contain) a predicate expression in order to filter elements which hold true for that predicate. Or a predicate expression can contain a pattern expression, testing if a matching pattern exists in the graph.
-<div/>**Layer 2 - Clauses**
+### Layer 2 - Clauses
 <br/>Clauses are used to group 'Graph Expressions' (Layer 1 expressions), thus giving certain semantics to these expressions in the context of a query. The same graph expression or combination of graph expressions has different semantics in different clauses.
 ```Java
 MATCH.node(movie).label("Movie")
@@ -171,7 +171,7 @@ clauses = new IClause[]
 * **USING** - give an index hint to force using a specific starting point.
 * **NATIVE** - provide the ability to write plain <b>CYPHER</b> expressions. This is useful if certain Cypher expressions are not (yet) implemented in JCypher.
 
-**Layer 3 - Query**
+### Layer 3 - Query
 <br/>A Query resides at the topmost expression layer. A Query, an instance of class `JcQuery` in JCypher, is a container for an ordered list (an array) of Clauses. It represents a unit of work which is performed against a graph database.
 ```Java
 JcNode shakespeare = new JcNode("shakespeare");
