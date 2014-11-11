@@ -38,6 +38,8 @@ r.startNode(); //answers the start node of the relation.
 ```
 **Layer 1 - Graph Expressions**
 <br/>Graph Expressions use values and value expressions as arguments in order to formulate higher order expressions. That means, these expressions target greater portions of the graph, sometimes even the entire graph, rather than distinct values. There are several types of graph expressions used to query or update different aspects of the graph.
+You will find two packages `iot.jcypher.query.api` and `iot.jcypher.query.ast`. The first one handles the API aspect of graph expressions. It contains classes which implement the fluent API used to create graph expressions.
+<br/>The second one contains code that is used in the background to construct the AST (Abstract Syntax Tree), which is the actual model of the expressions. Code that processes JCypher expressions, such as the mapper to Cypher, works upon this model.
 * **Pattern Expressions**
 <br/>Are used to formulate Patterns (of nodes, relations, or paths) to be matched against or created within the graph.
 ```Java
