@@ -143,7 +143,13 @@ FOR_EACH.element(n).IN_nodes(p)
 ```
 * **RETURN** - define which parts of a query should be returned. It can be nodes, relations, paths, properties or other values constructed by expressions in the query.
 * **WITH** - define which parts of a query (calculated so far) should be passed on to the following query parts. It can be nodes, relations, paths, properties or other values constructed by expressions in the query. WITH is also used to separate reading from updating parts of a query. Every part of a query must be either read-only or write-only.
-* **SEPARATE** - Certain clauses like MATCH, when having multiple parts, are mapped to CYPHER being separated by commas.
+* **SEPARATE** - Certain clauses like MATCH, when having multiple parts, are by default mapped to CYPHER being separated by commas.
+```Java
+MATCH.node(movie).label("Movie"),
+MATCH.node(director).property("name").value("Oliver Stone")
+// maps to CYPHER:
+   MATCH (movie:Movie), (director{name:'Oliver Stone'})--(movie)
+```
 * **UNION** - combine results from multiple queries.
 * **CREATE_INDEX** - create an index on a property for all nodes that have a certain label.
 * **DROP_INDEX** - drop an index on all nodes that have a certain label.
