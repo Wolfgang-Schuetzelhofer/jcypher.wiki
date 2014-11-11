@@ -72,6 +72,9 @@ DO.SET(n.property("surname")).to("Taylor");
 * **Result Expressions**
 <br/>Are the means to specify what (in terms of evaluation results of expressions) should be returned from the query or should be used in subsequent parts of the query respectively. The specified evaluation results can furthermore be assigned to distinct identifiers. Additionally, some expressions are provided which serve to filter and order the result in case it is a collection.
 ```Java
+//Note: WITH is a clause and defines which parts
+//of a query (calculated so far) should be passed
+//on to the following query parts
 WITH.value(n.property("name")).AS(personName)
 //evaluates the "name" property of node 'n' and
 //assigns it to 'personName' (a `JcString`).
@@ -89,9 +92,13 @@ USING.INDEX("Person").on(n.property("name"));
 Expressions of Layer 1 are often combined. For example a collection expression can use (contain) a predicate expression in order to filter elements which hold true for that predicate. Or a predicate expression can contain a pattern expression, testing if a matching pattern exists in the graph.
 <div/>**Layer 2 - Clauses**
 <br/>Clauses are used to group 'Graph Expressions' (Layer 1 expressions), thus giving certain semantics to these expressions in the context of a query. The same graph expression or combination of graph expressions has different semantics in different clauses.
-<br/>* Example:
-<br/>`MATCH.node(movie).label("Movie") ` --- finds all nodes with label "Movie".
-<br/>`CREATE.node(movie).label("Movie")` --- creates one node with label "Movie". (note: In both cases the results are assigned to a `JcNode` element 'movie' (which can also represent a collection of nodes as returned by the match clause) in order to be returned from the query or to be used in subsequent parts of the query).
+```Java
+MATCH.node(movie).label("Movie")
+//finds all nodes with label "Movie".
+CREATE.node(movie).label("Movie")
+//creates one node with label "Movie".
+```
+Note: In both cases the results are assigned to a `JcNode` element 'movie' (which can also represent a collection of nodes as returned by the match clause) in order to be returned from the query or to be used in subsequent parts of the query.
 
 In JCypher clauses are created by means of factory classes. There exists one factory class for each type of clause. The particular factory class is named after the clause, so that e.g. a class `MATCH` serves as the factory class for MATCH clauses. You can find all factory classes for clauses in the package: `iot.jcypher.query.factories.clause`.
 
