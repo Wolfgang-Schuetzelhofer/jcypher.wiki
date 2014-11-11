@@ -23,6 +23,8 @@ JcNode n = new JcNode("n"); //"n" is the node's identifier.
 n.stringProperty("name").length();
 //which accesses the node's property "name" as a string
 //and calculates its length.
+JcNode a = new JcNode("a");
+JcNode b = new JcNode("b");
 a.stringProperty("name").concat("<->").concat(b.stringProperty("name"));
 //concatenates the "name" properties of two nodes (a, b)
 //with a string constant.
