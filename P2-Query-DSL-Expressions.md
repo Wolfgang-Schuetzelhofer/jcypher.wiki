@@ -14,6 +14,7 @@ Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations),
 <br/>and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'.
 <br/>Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
+<br/>Primitive values are implemented by classes `JcString`, `JcNumber`,... and complex values are implemented by classes `JcNode`, `JcRelation`, `JcPath`.
 <br/>A value expression is constructed starting with an instance of a value class. Value classes implement methods which can be concatenated in order to formulate value expressions.
 ```Java
 //Nodes are represented by class JcNode
