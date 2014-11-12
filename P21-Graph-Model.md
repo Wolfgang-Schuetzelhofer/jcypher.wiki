@@ -37,7 +37,7 @@ JcQueryResult result = dbAccess.execute(query);
 List<GrNode> actors = result.resultOf(actor);
 ```
 Elements of the graph model are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`.
-Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified). An element of the graph can be removed by calling method `remove()` on that element. With the next update to the graph database these elements will be removed from the database.
+Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified). An element of the graph can be removed by calling method `remove()` on that element. With the next update to the graph database such elements will be removed from the database.
 
 Class `Graph` builds the container for graph elements. You can retrieve an instance of `Graph` either from a `GrNode` or a `GrRelation` or from the `JcQueryResult` by calling method `getGraph()`. Or you can create a new empty graph by calling the static method `Graph.create(dbAccess)`. If you have retrieved an instance of class `Graph`, you can use it to create new nodes and/or relations, and you can use it to update the underlying database with changes made on the graph model.
 ```Java
