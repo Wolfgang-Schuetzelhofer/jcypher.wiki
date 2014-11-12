@@ -24,6 +24,16 @@ if (result.hasErrors())
 You can ask an instance of `JcQueryResult` for errors that might have been occurred during processing a query, and you can retrieve the results of the query. For the latter purpose `JcQueryResult` provides a couple of methods which return the actual result or parts of the result in form of the upper mentioned **graph model**.
 <br/>These methods are all named `resultOf(...)`, take an instance of a value class (`JcNode, JcRelation, JcPath, JcNumber`, ...) as an argument, and return a list of elements of the result model (i.e. the graph model) (`GrNode, GrRelation, GrPath`, ...).
 <br/>**Note:** Every argument used in a `resultOf(...)` method must have been declared in the context of the query and must have been listed in one of the RETURN clauses of the query (though using `RETURN.ALL()` you don't have to list every single return value).
+```Java
+JcNode actor = new JcNode("actor"); 
+JcQuery query = new JcQuery(); 
+query.setClauses(new IClause[] { 
+   MATCH.node(actor).relation().out().type("ACTS_IN").node(), 
+   RETURN.value(actor) 
+}); 
+JcQueryResult result = dbAccess.execute(query); 
+List<GrNode> actors = result.resultOf(actor);
+```
 ***
 <table style="width: 100%">
  <tr>
