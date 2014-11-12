@@ -19,6 +19,10 @@ The root package for database access related classes (at this level of abstracti
 // properties for remote access and for embedded access
 // (no properties needed for in memory access)
 Properties props = new Properties();
+
+/** Note: You can put properties for different types of database access
+    into one Properties table, the DBAccessFactory will just take
+    the properties it needs and ignore other once */
 		
 // properties for remote access
 props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
