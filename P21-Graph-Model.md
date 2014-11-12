@@ -10,7 +10,7 @@
 ## Graph Model
 **JCypher** provides a generic **graph model**. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily navigate and manipulate graphs.
 <br/>On the one hand a graph model is created if you execute a query (a **JCypher-Query-DSL** query) against a graph database.
-On the other hand you can create a graph model, starting with an empty one, completely by yourself.
+On the other hand you can create a graph model, starting with an empty one, completely from scratch.
 <br/>In either case you can modify and navigate the model, and you can store the modified model to the database.
 <br/>The root package for graph model related classes is `iot.jcypher.graph`.
 ```Java
