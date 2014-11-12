@@ -26,9 +26,12 @@ props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
 // properties for embedded access
 props.setProperty(DBProperties.DATABASE_DIR, "C:/NEO4J_DBS/01");
 		
-IDBAccess remote = DBAccessFactory.createDBAccess(DBType.REMOTE, props);
-IDBAccess embedded = DBAccessFactory.createDBAccess(DBType.EMBEDDED, props);
-IDBAccess inMemory = DBAccessFactory.createDBAccess(DBType.IN_MEMORY, props);
+IDBAccess remote =
+   DBAccessFactory.createDBAccess(DBType.REMOTE, props);
+IDBAccess embedded =
+   DBAccessFactory.createDBAccess(DBType.EMBEDDED, props);
+IDBAccess inMemory =
+   DBAccessFactory.createDBAccess(DBType.IN_MEMORY, props);
 ```
 ***
 <table style="width: 100%">
