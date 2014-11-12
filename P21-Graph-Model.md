@@ -68,12 +68,12 @@ You can start with a new (empty) graph model.
 Graph graph = Graph.create(dbAccess);
 
 // create a node
-GrNode matrix1 = graph.createNode();
+GrNode matrix = graph.createNode();
 // add a label
-matrix1.addLabel("Movie");
+matrix.addLabel("Movie");
 // add properties
-matrix1.addProperty("title", "The Matrix");
-matrix1.addProperty("year", "1999-03-31");
+matrix.addProperty("title", "The Matrix");
+matrix.addProperty("year", "1999-03-31");
 
 // create another node
 GrNode keanu = graph.createNode();
@@ -81,7 +81,7 @@ keanu.addLabel("Actor");
 keanu.addProperty("name", "Keanu Reeves");
 
 // create a relation
-GrRelation rel = graph.createRelation("ACTS_IN", keanu, matrix1);
+GrRelation rel = graph.createRelation("ACTS_IN", keanu, matrix);
 rel.addProperty("role", "Neo");
 
 // store the graph
