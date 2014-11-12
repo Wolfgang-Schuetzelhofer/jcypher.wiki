@@ -19,6 +19,7 @@ JcQuery query = // create a query
 
 /** execute the query against a Neo4j database */
 JcQueryResult result = dbAccess.execute(query);
+// handle errors
 if (result.hasErrors())
    printErrors(result);
 ```
