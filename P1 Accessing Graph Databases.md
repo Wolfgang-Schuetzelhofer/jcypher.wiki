@@ -37,6 +37,9 @@ IDBAccess embedded =
    DBAccessFactory.createDBAccess(DBType.EMBEDDED, props);
 IDBAccess inMemory =
    DBAccessFactory.createDBAccess(DBType.IN_MEMORY, props);
+
+// For an overview about available properties please
+// have a look at the interface: DBProperties
 ```
 ***
 <table style="width: 100%">
