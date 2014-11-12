@@ -9,9 +9,10 @@
 
 ## Graph Model
 **JCypher** provides a generic **graph model**. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily navigate and manipulate graphs.
-<br/>On one hand a graph model is created if you execute a query (a **JCypher-Query-DSL** query) against a graph database.
+<br/>On the one hand a graph model is created if you execute a query (a **JCypher-Query-DSL** query) against a graph database.
 On the other hand you can create a graph model, starting with an empty one, completely by yourself.
 <br/>In either case you can modify and navigate the model, and you can store the modified model to the database.
+<br/>The root package for graph model related classes is `iot.jcypher.graph`.
 ```Java
 IDBAccess dbAccess = // create an IDBAccess
 JcQuery query = // create a query
@@ -34,7 +35,7 @@ query.setClauses(new IClause[] {
 JcQueryResult result = dbAccess.execute(query); 
 List<GrNode> actors = result.resultOf(actor);
 ```
-Elements of the graph model are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`, to be found in package `iot.jcypher.graph`.
+Elements of the graph model are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`.
 Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified). An element of the graph can be removed by calling method `remove()` on that element. With the next update to the graph database these elements will be removed from the database.
 
 Class `Graph` builds the container for graph elements. You can retrieve an instance of `Graph` either from a `GrNode` or a `GrRelation` or from the `JcQueryResult` by calling method `getGraph()`. Or you can create a new empty graph by calling the static method `Graph.create(dbAccess)`. If you have retrieved an instance of class `Graph`, you can use it to create new nodes and/or relations, and you can use it to update the underlying database with changes made on the graph model.
