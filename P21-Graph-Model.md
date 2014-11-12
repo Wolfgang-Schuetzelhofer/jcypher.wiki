@@ -50,7 +50,7 @@ GrNode laurence = actors.get(1);
 // modify a property
 laurence.getProperty("firstName").setValue("George");
 
-// get the Graph (container of the graph model)
+// retrieve the Graph (container of the graph model)
 Graph graph = result.getGraph();
 
 // store the modified graph
