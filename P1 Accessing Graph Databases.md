@@ -8,21 +8,13 @@
 
 ***
 
-## JCypher-Query-DSL
-builds the bottom level of abstraction provided by **JCypher** in order to access graph databases.
-<br/>**JCypher-Query-DSL** is a  'Native Java DSL (Domain Specific Language)' for the **Cypher Language**.(The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology').
-<br/>**JCypher-Query-DSL** provides a seamlessly integrated Graph-Query-Language for Java, which allows to fluently create, read, and edit expressions of the language.
-* "The Cypher Language is a declarative graph query language that allows for expressive and efficient querying and updating of the graph store." -> an excerpt from the Neo4J Manual on the Cypher Language. The graph store holds a 'Property Graph' upon which Cypher Expressions are designed. (For more information on the Cypher Language please have a look at the Neo4J Manual).
-* A 'Native Java DSL' basically is a fluent Java API, which allows to concatenate method calls in order to build complex language expressions. An example:
-<br/>`MATCH.node(director).property("name").value("Oliver Stone").relation().node(movie);` is a JCypher Expression which maps to the Cypher Expression:
-<br/>`MATCH (director{name:'Oliver Stone'})--(movie)`.
-<br/>Such a 'Native Java DSL' has a couple of advantages:
- * It seamlessly integrates with Java.
- * You don't need a special parser for the DSL.
- * You don't need a special language editor.
- * You can create an AST (Abstract Syntax Tree) on the fly.
- * Any Java IDE supports formulating the expressions by e.g. providing completion proposals out of the box.
-
+## Accessing Graph Databases
+JCypher provides database access in a uniform way to remote as well as to embedded graph databases (including in-memory databases).
+If you access graph databases at a 'low' level of abstraction, you work against a slim Interface: IDBaccess.
+Most importantly, IDBAccess provides to execute Query-DSL-Expressions against a graph database.
+You create instances of IDBAccess by means of the factory class DBAccessFactory. When creating an IDBAccess instance, you specify how to access the database (REMOTE, EMBEDDED, IN_MEMORY),
+and you specify which database to access (the location of the database) by means of a set of properties.
+The root package for database access related classes (at this level of abstraction) is iot.jcypher.database.
 ***
 <table style="width: 100%">
  <tr>
