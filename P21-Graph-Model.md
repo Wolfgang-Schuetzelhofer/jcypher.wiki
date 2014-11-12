@@ -60,6 +60,34 @@ List<JcError> errors = graph.store();
 if (!errors.isEmpty())
    printErrors(errors);
 ```
+You can start with a new (empty) graph model.
+```Java
+// create a new graph model
+Graph graph = Graph.create(dbAccess);
+
+// create a node
+GrNode matrix1 = graph.createNode();
+// add a label
+matrix1.addLabel("Movie");
+// add properties
+matrix1.addProperty("title", "The Matrix");
+matrix1.addProperty("year", "1999-03-31");
+
+// create another node
+GrNode keanu = graph.createNode();
+keanu.addLabel("Actor");
+keanu.addProperty("name", "Keanu Reeves");
+
+// create a relation
+GrRelation rel = graph.createRelation("ACTS_IN", keanu, matrix1);
+rel.addProperty("role", "Neo");
+
+// store the graph
+List<JcError> errors = graph.store();
+// handle errors
+if (!errors.isEmpty())
+   printErrors(errors);
+```
 ***
 <table style="width: 100%">
  <tr>
