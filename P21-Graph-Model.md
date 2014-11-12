@@ -34,6 +34,8 @@ query.setClauses(new IClause[] {
 JcQueryResult result = dbAccess.execute(query); 
 List<GrNode> actors = result.resultOf(actor);
 ```
+Elements of the graph model are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`, to be found in package `iot.jcypher.graph`.
+Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified).
 ***
 <table style="width: 100%">
  <tr>
