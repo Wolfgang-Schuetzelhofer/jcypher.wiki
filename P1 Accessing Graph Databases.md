@@ -8,13 +8,28 @@
 
 ***
 
-## Accessing Graph Databases
+## Accessing Graph Databases (Neo4J)
 **JCypher** provides database access in a uniform way to remote as well as to embedded graph databases (including in-memory databases).
 If you access graph databases at a 'low' level of abstraction, you work against a slim Interface: `IDBaccess`.
 Most importantly, `IDBAccess` provides to execute **Query-DSL-Expressions** against a graph database.
 You create instances of `IDBAccess` by means of the factory class `DBAccessFactory`. When creating an `IDBAccess` instance, you specify how to access the database (REMOTE, EMBEDDED, IN_MEMORY),
 and you specify which database to access (the location of the database) by means of a set of properties.
 The root package for database access related classes (at this level of abstraction) is `iot.jcypher.database`.
+```Java
+// properties for remote access and for embedded access
+// (no properties needed for in memory access)
+Properties props = new Properties();
+		
+// properties for remote access
+props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
+
+// properties for embedded access
+props.setProperty(DBProperties.DATABASE_DIR, "C:/NEO4J_DBS/01");
+		
+IDBAccess remote = DBAccessFactory.createDBAccess(DBType.REMOTE, props);
+IDBAccess embedded = DBAccessFactory.createDBAccess(DBType.EMBEDDED, props);
+IDBAccess inMemory = DBAccessFactory.createDBAccess(DBType.IN_MEMORY, props);
+```
 ***
 <table style="width: 100%">
  <tr>
