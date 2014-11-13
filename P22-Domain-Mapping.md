@@ -86,6 +86,26 @@ Person person =
    domainAccess.loadById(Object.class, -1, personId);
 ```
 **Note:** When you know the type of the domain object(s) to load, you specify it as the first parameter in the method call (see second call above). If you don't know the type, you can at any time use `Object.class`.
+```Java
+// All objects of the specified type or any subtype of it
+// will be loaded from the domain graph and returned in a list.
+// You can even use 'Object.class' in which case
+// all domain objects in the graph will be returned.
+// Again you can specify the resolution depth.
+// Additionally, you can specify an offset (parameter 3)
+// and a count (parameter 4) of objects to be returned
+// with respect to a list containing the total number of
+// objects of the specified type.
+// This feature provides the possibility to do pagination.
+// Offset 0 and count -1 will return a list of all objeccts
+// of the specified type.
+// To really make use of the pagination feature you need
+// to know the total number of objects of a certain type.
+// There is an interface method which
+// provides this information. We will see that soon.
+List<AbstractPerson> domainObjects =
+   domainAccess_3.loadByType(AbstractPerson.class, -1, 0, -1);
+```
 ***
 <table style="width: 100%">
  <tr>
