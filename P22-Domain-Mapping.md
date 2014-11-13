@@ -44,6 +44,24 @@ List<JcError> errors = domainAccess.store(person);
 if (errors.size() > 0)
 	// handle errors
 ```
+You can also store lists of domain objects.
+```Java
+List<Person> persons = // create a list of domain objects.
+
+// Store the list of domain object,
+List<JcError> errors = domainAccess.store(persons);
+if (errors.size() > 0)
+	// handle errors
+```
+For every domain object stored in the graph database you can retrieve a `SyncInfo` object, which you can ask for the object's id (i.e. the id of the node in the graph to which the object was mapped). Again you can retrieve the SyncInfo for a single domain object or for a list of domain objects.
+```Java
+// for a single domain object
+SyncInfo syncInfo = domainAccess.getSyncInfo(person);
+long personId = syncInfo.getId();
+
+// for a list of domain objects
+List<SyncInfo> syncInfos = domainAccess.getSyncInfos(persons);
+```
 ***
 <table style="width: 100%">
  <tr>
