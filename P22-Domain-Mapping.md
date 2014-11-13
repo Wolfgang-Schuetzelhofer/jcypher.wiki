@@ -20,6 +20,16 @@ String domainName = "PEOPLE-DOMAIN";
 IDomainAccess domainAccess =
    DomainAccessFactory.createDomainAccess(dbAccess, domainName);
 ```
+### Storing Domain Objects
+When you store a domain object in a graph database it is mapped as follows:
+* The domain object is mapped to a node of the graph (call this node n_0).
+* The node-label is derived from the domain object's type.
+* Every attribute of the domain object which is of simple type (String, Number, Boolean, Date) is mapped to a property of the node.
+* Every Attribute of the domain object which is of complex type is considered a domain object in turn and is appropriately mapped to a node (call this node n_1).
+* Node n_0 is then connected to node n_1 via a relation.
+
+In that way, starting with the first domain object, the entire object graph is navigated and appropriately stored to the graph database.
+Navigation stops at leafs (i.e. objects which have at most attributes of simple type) or when a loop (cycle) in the object graph is detected.
 ***
 <table style="width: 100%">
  <tr>
