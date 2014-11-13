@@ -110,6 +110,16 @@ Load by type:
 List<AbstractPerson> domainObjects =
    domainAccess_3.loadByType(AbstractPerson.class, -1, 0, -1);
 ```
+Retrieving the number of instances for a given type:
+```Java
+// You can query the total number of instances
+// of a certain type stored in the domain graph.
+// The number of stored instances of the specified type
+// and of all its subtypes is returned.
+// Note: Specifying 'Object.class' will therefore return the
+// total number of domain objects stored in the domain graph
+long num = domainAccess.numberOfInstancesOf(AbstractPerson.class);
+```
 ***
 <table style="width: 100%">
  <tr>
