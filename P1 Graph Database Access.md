@@ -8,7 +8,7 @@
 
 ***
 
-## Graph Database Access (Neo4J)
+## Graph Database Access
 **JCypher** provides database access in a uniform way to remote as well as to embedded graph databases (including in-memory databases).
 If you access graph databases at a 'low' level of abstraction, you work against a slim Interface: `IDBaccess`.
 Most importantly, `IDBAccess` provides to execute **Query-DSL-Expressions** against a graph database.
