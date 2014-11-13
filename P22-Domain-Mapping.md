@@ -53,7 +53,7 @@ List<JcError> errors = domainAccess.store(persons);
 if (errors.size() > 0)
 	// handle errors
 ```
-For every domain object stored in the graph database you can retrieve a `SyncInfo` object, which you can ask for the object's id (i.e. the id of the node in the graph to which the object was mapped). Again you can retrieve the SyncInfo for a single domain object or for a list of domain objects.
+For every domain object stored in the graph database you can retrieve a `SyncInfo` object, which you can ask for the object's id (i.e. the id of the node in the graph to which the object was mapped). Again you can retrieve the `SyncInfo` for a single domain object or for a list of domain objects.
 ```Java
 // for a single domain object
 SyncInfo syncInfo = domainAccess.getSyncInfo(person);
@@ -62,6 +62,26 @@ long personId = syncInfo.getId();
 // for a list of domain objects
 List<SyncInfo> syncInfos = domainAccess.getSyncInfos(persons);
 ```
+### Retrieveing Domain Objects
+When you want to retrieve domain objects from a domain stored in a graph database you currently have two ways to do it. You can retrieve domain objects by their ids (in case you know the ids), or you can retrieve domain objects by type.
+```Java
+long[] ids = // an array of domain object ids
+
+// Load a graph of domain objects from the graph database.
+// By means of the second parameter you can specify the resolution depth.
+// 0 would mean you only load simple attributes into the objects (i.e. attributes which have been stored
+// to a node property; strings, numbers, booleans, or dates).
+// Complex attributes are stored in separate nodes accessed via relations.
+// So with the second parameter you can specify how deep exactly the graph should be navigated
+// when loading objects.
+// -1 means resolution as deep as possible (until leafs of the graph,
+// i.e. objects which only have simple attributes, are reached or until a cycle (loop) is detected).
+List<Object> domainObjects = domainAccess.loadByIds(Person.class, -1, ids);
+
+// or you can do it for a single id
+Person person = domainAccess.loadById(Object.class, -1, personId);
+```
+**Note:** When you know the type of the domain object(s) to load, you specify it as the first parameter in the method call (see second call above). If you don't know the type, you can at any time use `Object.class`.
 ***
 <table style="width: 100%">
  <tr>
