@@ -35,7 +35,7 @@ Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_e
 
 
 **Content**
-* [Accessing Graph Databases](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Accessing Graph Databases)
+* [Graph Database Access](/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Graph Database Access)
 * [Query DSL Expressions](/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Query DSL Expressions)
 * [Package Structure](/Wolfgang-Schuetzelhofer/jcypher/wiki/P3 Package Structure)
 * [Code Snippets](/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Code Snippets)
@@ -55,6 +55,6 @@ With n1, n2, n3 integer values such that: n1 ... major release number, n2 ... mi
 
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Accessing Graph Databases">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Graph Database Access">Next</a></td>
  </tr>
 </table>
