@@ -108,7 +108,7 @@ Load by type:
 // There is an interface method which
 // provides this information. We will see that soon.
 List<AbstractPerson> domainObjects =
-   domainAccess_3.loadByType(AbstractPerson.class, -1, 0, -1);
+   domainAccess.loadByType(AbstractPerson.class, -1, 0, -1);
 ```
 Retrieving the number of instances for a given type:
 ```Java
