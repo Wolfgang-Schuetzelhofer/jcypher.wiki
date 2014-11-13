@@ -7,7 +7,7 @@
 </table>
 ***
 
-## Graph Model
+## Generic Graph Model
 **JCypher** provides a generic **graph model**. The model consists of nodes, relations, and paths, together with properties, labels, and types. While simple, the model allows to easily navigate and manipulate graphs.
 <br/>On the one hand a graph model is created if you execute a query (a **JCypher-Query-DSL** query) against a graph database.
 On the other hand you can create a graph model, starting with an empty one, completely from scratch.
