@@ -30,6 +30,20 @@ When you store a domain object in a graph database it is mapped as follows:
 
 In that way, starting with the first domain object, the entire object graph is navigated and appropriately stored to the graph database.
 Navigation stops at leafs (i.e. objects which have at most attributes of simple type) or when a loop (cycle) in the object graph is detected.
+```Java
+Person person = // create a domain object
+// Imagine the person has addresses, friends, parents,
+// is related to a company...
+// Starting with person you have an entire object graph
+
+IDomainAccess domainAccess = // create an IDomainAccess
+
+// Store the domain object,
+// the entire object graph is mapped to the graph database.
+List<JcError> errors = domainAccess.store(person);
+if (errors.size() > 0)
+	// handle errors
+```
 ***
 <table style="width: 100%">
  <tr>
