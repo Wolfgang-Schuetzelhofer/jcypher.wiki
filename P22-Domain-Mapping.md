@@ -68,11 +68,13 @@ When you want to retrieve domain objects from a domain stored in a graph databas
 long[] ids = // an array of domain object ids
 
 // Load a graph of domain objects from the graph database.
-// By means of the second parameter you can specify the resolution depth.
+// By means of the second parameter you can specify
+// the resolution depth.
 // 0 would mean you only load simple attributes into the objects
 // (i.e. attributes which have been stored
 // to a node property; strings, numbers, booleans, or dates).
-// Complex attributes are stored in separate nodes accessed via relations.
+// Complex attributes are stored in separate nodes
+// accessed via relations.
 // So with the second parameter you can specify how deep exactly
 // the graph should be navigated when loading objects.
 // -1 means resolution as deep as possible (until leafs of the graph,
@@ -86,6 +88,8 @@ Person person =
    domainAccess.loadById(Object.class, -1, personId);
 ```
 **Note:** When you know the type of the domain object(s) to load, you specify it as the first parameter in the method call (see second call above). If you don't know the type, you can at any time use `Object.class`.
+
+Load by type:
 ```Java
 // All objects of the specified type or any subtype of it
 // will be loaded from the domain graph and returned in a list.
