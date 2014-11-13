@@ -120,6 +120,8 @@ Retrieving the number of instances for a given type:
 // total number of domain objects stored in the domain graph
 long num = domainAccess.numberOfInstancesOf(AbstractPerson.class);
 ```
+### Querying Domain Information
+By means of the class `DomainInformation` you can retrieve general informations about one or more domains.
 ***
 <table style="width: 100%">
  <tr>
