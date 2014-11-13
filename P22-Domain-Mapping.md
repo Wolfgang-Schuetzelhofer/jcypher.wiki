@@ -76,7 +76,7 @@ long[] ids = // an array of domain object ids
 // So with the second parameter you can specify how deep exactly
 // the graph should be navigated when loading objects.
 // -1 means resolution as deep as possible (until leafs of the graph,
-// i.e. objects which only have simple attributes, are reached
+// i.e. objects which at most have simple attributes, are reached
 // or until a cycle (loop) is detected).
 List<Object> domainObjects =
    domainAccess.loadByIds(Person.class, -1, ids);
