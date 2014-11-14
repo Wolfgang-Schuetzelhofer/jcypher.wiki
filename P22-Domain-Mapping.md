@@ -142,11 +142,11 @@ List<DomainObjectType> types = di.getDomainObjectTypes();
 
 DomainObjectType type = types.get(0);
 
-// you can ask a DomaiObjectType for its type name
+// You can ask a DomainObjectType for its type name
 // i.e. the fully qualified name of the java type
 String typeName = type.getTypeName();
 
-//you can ask a DomaiObjectType for the
+// You can ask a DomainObjectType for the
 // label of nodes to which domain objects
 // of that type are mapped
 String label = type.getNodeLabel();
