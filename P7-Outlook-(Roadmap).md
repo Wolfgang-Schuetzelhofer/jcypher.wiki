@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Reduce Dependencies">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future-Zone">Next</a></td>
  </tr>
@@ -99,7 +99,7 @@ Note: The comments on future releases only contain the added features with respe
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Dependencies">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Reduce Dependencies">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future-Zone">Next</a></td>
  </tr>
