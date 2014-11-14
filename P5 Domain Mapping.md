@@ -67,7 +67,7 @@ When you want to retrieve domain objects from a domain stored in a graph databas
 ```Java
 long[] ids = // an array of domain object ids
 
-// Load a graph of domain objects from the graph database.
+// Load a list of domain objects from the graph database.
 // By means of the second parameter you can specify
 // the resolution depth.
 // 0 would mean you only load simple attributes into the objects
