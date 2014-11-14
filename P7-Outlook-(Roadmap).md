@@ -31,14 +31,6 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 2.0.0</td>
-  <td>- Some enhancements of the graph model will be added.
-<br/>- A generic mapping of complex Java object graphs to graph databases will be provided.
-<br/>This will be the first part implemented of the third level of abstraction for accessing graph databases.
-</td>
- </tr>
- <tr>
-  <td width="150px"></td>
   <td width="100px">Release 2.1.0</td>
   <td>- The interface to access Java object graphs (domain objects) stored in graph databases will be extended.
 </td>
