@@ -81,11 +81,11 @@ long[] ids = // an array of domain object ids
 // i.e. objects which at most have simple attributes, are reached
 // or until a cycle (loop) is detected).
 List<Object> domainObjects =
-   domainAccess.loadByIds(Person.class, -1, ids);
+   domainAccess.loadByIds(Object.class, -1, ids);
 
 // or you can do it for a single id
 Person person =
-   domainAccess.loadById(Object.class, -1, personId);
+   domainAccess.loadById(Person.class, -1, personId);
 ```
 **Note:** When you know the type of the domain object(s) to load, you specify it as the first parameter in the method call (see second call above). If you don't know the type, you can at any time use `Object.class`.
 
@@ -122,6 +122,40 @@ long num = domainAccess.numberOfInstancesOf(AbstractPerson.class);
 ```
 ### Querying Domain Information
 By means of the class `DomainInformation` you can retrieve general informations about one or more domains.
+```Java
+// the static method answers a list of names
+// of domains which have been stored to the
+// graph database.
+// the graph database is identified by the dbAccess parameter
+List<String> available =
+   DomainInformation.availableDomains(dbAccess);
+
+// create a DomainInformation object
+// for a distinct domain
+String domainName = "PEOPLE-DOMAIN"; 
+di = DomainInformation.forDomain(dbAccess, domainName);
+
+// retrieve a list of DomainObjectType(s)
+// of all domain objects that have been stored
+// in the domain
+List<DomainObjectType> types = di.getDomainObjectTypes();
+
+DomainObjectType type = types.get(0);
+
+// you can ask a DomaiObjectType for its type name
+// i.e. the fully qualified name of the java type
+String typeName = type.getTypeName();
+
+//you can ask a DomaiObjectType for the
+// label of nodes to which domain objects
+// of that type are mapped
+String label = type.getNodeLabel();
+
+// You can retrieve the java type (Class)
+// from a DomainObjectType.
+// Note: this may raise a ClassNotFoundException
+Class<?> jType = type.getType();
+```
 ***
 <table style="width: 100%">
  <tr>
