@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Home">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Graph Database Access">Next</a></td>
  </tr>
@@ -16,7 +16,7 @@ There is a distinct samples project which provides samples for JCypher. This is 
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Home">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P2 Graph Database Access">Next</a></td>
  </tr>
