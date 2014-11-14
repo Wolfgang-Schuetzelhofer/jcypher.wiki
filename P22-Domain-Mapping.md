@@ -48,7 +48,7 @@ You can also store lists of domain objects.
 ```Java
 List<Person> persons = // create a list of domain objects.
 
-// Store the list of domain object,
+// Store the list of domain objects,
 List<JcError> errors = domainAccess.store(persons);
 if (errors.size() > 0)
 	// handle errors
