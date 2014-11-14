@@ -11,16 +11,12 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Milestone<br/>Release 1.0.0</td>
+  <td width="100px">br/>Release 2.0.0</td>
   <td>Features:
-<br/>- <b>Fluent API to formulate JCypher expressions in order to query a Neo4J database.</b>
-<br/>- <b>Mapper from JCypher to Cypher.</b>
-<br/>- <b>Mapper to JSON.</b>
-<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)
-<br/>- <b>Access to Neo4j databases.</b> 
-<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database.
-<br/>- <b>A Graph Model as Query Result Model</b>
-<br/>Queries against the database result in an easily navigable and modifyable graph model.
+<br/>- <b>Access Neo4j databases in a uniform way no matter if the database is remote, embedded or in_memory.</b>
+<br/>- <b>Query-DSL: Fluent API to formulate JCypher expressions in order to query a Neo4J database.</b>
+<br/>- <b>Generic Graph Model</b> which is easily navigable and modifyable.
+<br/>- <b>Mapping of complex business domains to graph databases.</b>
 </td>
  </tr>
 </table>
@@ -59,6 +55,20 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 1.0.0</td>
+  <td>Features:
+<br/>- <b>Fluent API to formulate JCypher expressions in order to query a Neo4J database.</b>
+<br/>- <b>Mapper from JCypher to Cypher.</b>
+<br/>- <b>Mapper to JSON.</b>
+<br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)
+<br/>- <b>Access to Neo4j databases.</b> 
+<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database.
+<br/>- <b>A Graph Model as Query Result Model</b>
+<br/>Queries against the database result in an easily navigable and modifyable graph model.
+</td>
+ </tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 0.4.0</td>
   <td>Features:
 <br/>- <b>Fluent API to formulate JCypher expressions.</b>
