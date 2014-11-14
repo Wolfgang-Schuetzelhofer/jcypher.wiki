@@ -39,7 +39,8 @@ Person person = // create a domain object
 IDomainAccess domainAccess = // create an IDomainAccess
 
 // Store the domain object,
-// the entire object graph is mapped to the graph database.
+// the entire object graph rooted by the domain object
+// is mapped to the graph database.
 List<JcError> errors = domainAccess.store(person);
 if (errors.size() > 0)
 	// handle errors
