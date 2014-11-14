@@ -24,11 +24,11 @@
 
 * Additionally, JCypher provides database access in a uniform way to remote as well as to embedded databases (including in-memory databases).
 
-**Note:** The bottom level of abstraction (JCypher-Query-DSL) and the next level (generic graph model) as well as the uniform way to access Neo4J graph databases are included in **Release 1.0.0** of JCypher. The top level of abstraction for graph database access as well as 'Domain Queries' are currently under development and are subject to later releases of **JCypher**.
-<br/>Please have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P7-Outlook-(Roadmap)).
+**Release 2.0.0** features: Access to graph databases in a uniform way, JCypher-Query-DSL, a generic graph model, generic mapping of complex business domains. 'Domain Queries' are currently under development and are subject to later releases of JCypher.
+<br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P7-Outlook-(Roadmap)).
 
-Please have also a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
-<br/>Here you find  a plugin for the Eclipse IDE, which provides support for creating and editing JCypher-Query-DSL expressions.
+Please also have a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
+<br/>Here you find a plugin for the Eclipse IDE, which provides extended completion proposal support for JCypher-Query-DSL expressions.
 
 **Release Naming Strategy**
 <br/>Format: n1.n2.n3
