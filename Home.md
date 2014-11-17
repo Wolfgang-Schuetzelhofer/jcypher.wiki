@@ -2,14 +2,14 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>1.0.0</td>
+  <td>2.0.0</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/1.0.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.0.0">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned:<br/><b><u>17.11.2014</u></b></td>
-  <td>2.0.0</td>
+  <td>Upcoming Release, planned:<br/><b><u>Feb.2015</u></b></td>
+  <td>2.1.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
