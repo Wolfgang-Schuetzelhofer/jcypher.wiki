@@ -8,7 +8,7 @@
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned:<br/><b><u>Jan.2015</u></b></td>
+  <td>Upcoming Release, planned:<br/><b><u>Jan. 2015</u></b></td>
   <td>2.1.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
