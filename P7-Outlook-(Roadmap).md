@@ -32,14 +32,14 @@ Note: The comments on future releases only contain the added features with respe
  <tr>
   <td width="150px"><i>FUTURE</i></td>
   <td width="100px">Release 2.1.0</td>
-  <td>- The interface to access Java object graphs (domain objects) stored in graph databases will be extended.
+  <td>- A first implementation of 'Domain Queries' will be included.
+<br/>- It provides the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
 </td>
  </tr>
 <tr>
   <td width="150px"></td>
   <td width="100px">Release 2.X.0</td>
-  <td>- A first implementation of 'Domain Queries' will be included.
-<br/>- It provides the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
+  <td>- The 'Domain Query Language' will be extended step by step.
 </td>
  </tr>
 </table>
