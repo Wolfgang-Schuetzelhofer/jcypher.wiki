@@ -10,7 +10,7 @@ This section continues the **Future Zone**.
 With future releases JCypher will provide:
 <br/>**JCypher Domain Queries** - A powerful approach to analyse and query business domains.
 
-At a higher level of abstraction, JCypher provides (will provide) mapping of arbitrarily complex business domains to property graphs (Neo4J).
+At a higher level of abstraction, JCypher provides mapping of arbitrarily complex business domains to property graphs (Neo4J).
 Firstly, a default (generic) mapping is provided, which allows domain objects ('graphs' of pojos (plain old java objects)) to be stored to a graph database in a straight forward way.
 No additional configuration except for database access is needed. Simply construct your domain objects, instantiate a DomainAccess and call store(domainObjects) --> domainObjects is a list containing the objects you want to persist. The 'graph' of domain objects is mapped to and stored in the graph database.
 
