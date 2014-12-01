@@ -8,7 +8,7 @@
 ***
 ## Architectural Overview
 This section provides a high level overview of JCypher's architecture. It presents a diagram showing the core components of JCypher and how they interact, together with a textual description.
-Find the architural overview here.
+<br/>[You find the architural overview here.](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/docs/arch_overview.html)
 ***
 <table style="width: 100%">
  <tr>
