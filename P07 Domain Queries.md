@@ -28,6 +28,47 @@ You can formulate different types of expressions.
 
 ### Predicate Expressions
 They mostly express constraints on attributes of domain objects. Predicate expressions appear in form of WHERE clauses.
+```Java
+// create a DomainQuery object
+DomainQuery q = domainAccess.createQuery();
+// create a DomainObjectMatch for objects of type Person
+DomainObjectMatch<Person> smithsMatch = q.createMatch(Person.class);
+// define a predicate expression in form of a WHERE clause
+// which constrains the set of Persons
+q.WHERE(smithsMatch.atttribute("lastName")).EQUALS("Smith");
+```
+Once you have specified the query, you need to execute it.
+```Java
+// execute the query
+DomainQueryResult result = q.execute();
+```
+You obtain a `DomainQueryResult` which you can ask for the resulting sets of domain objects.
+```Java
+// retrieve the list of matching domain objects
+List<Person> smiths = result.resultOf(smithsMatch);
+```
+Consecutive WHERE clauses are 'AND-ed' by default.
+```Java
+DomainObjectMatch<Person> j_smithMatch = q.createMatch(Person.class);
+
+// Constrain the set of Persons to contain
+// John Smith only (lastName - Smith AND firstName - John)
+q.WHERE(j_smithMatch.atttribute("lastName")).EQUALS("Smith");
+q.WHERE(j_smithMatch.atttribute("firstName")).EQUALS("John");
+```
+If you want to 'OR' consecutive WHERE clauses you need to explicitly separate them by `OR();`.
+```Java
+DomainObjectMatch<Person> a_j_smithMatch = q.createMatch(Person.class);
+
+// Constrain the set of Persons to contain
+// Angelina and Jeremy Smith only
+q.WHERE(a_j_smithMatch.atttribute("lastName")).EQUALS("Smith");
+q.BR_OPEN();
+   q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Angelina");
+   q.OR();
+   q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Jeremy");
+q.BR_CLOSE();
+```
 ***
 <table style="width: 100%">
  <tr>
@@ -36,4 +77,3 @@ They mostly express constraints on attributes of domain objects. Predicate expre
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Reduce Dependencies">Next</a></td>
  </tr>
 </table>
-
