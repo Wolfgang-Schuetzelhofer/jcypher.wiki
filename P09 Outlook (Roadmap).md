@@ -11,19 +11,23 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">br/>Release 2.0.0</td>
+  <td width="100px">Release 2.1.0</td>
   <td>Features:
-<br/>- <b>Access Neo4j databases in a uniform way no matter if the database is remote, embedded or in_memory.</b>
-<br/>- <b>Query-DSL: Fluent API to formulate JCypher expressions in order to query a Neo4J database.</b>
-<br/>- <b>Generic Graph Model</b> which is easily navigable and modifyable.
-<br/>- <b>Mapping of complex business domains to graph databases.</b>
+<br/>- Access to Neo4j databases
+<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
+<br/>- Query-DSL
+<br/>Fluent API to formulate JCypher expressions in order to query a Neo4J database.
+<br/>- A Generic Graph Model which is easily navigable and modifyable.
+<br/>- Mapping of complex business domains to domain graphs.
+<br/>- Domain Queries Part 1 - Predicate Expressions
+<br/>Domain Queries provide the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.0.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.1.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -31,9 +35,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 2.1.0</td>
-  <td>- A first implementation of 'Domain Queries' will be included.
-<br/>- It provides the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
+  <td width="100px">Release 2.2.0</td>
+  <td>- Domain Queries - Navigation Expressions
 </td>
  </tr>
 <tr>
@@ -49,13 +52,13 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"><i>PAST</i></td>
   <td width="100px">Release 1.0.0</td>
   <td>Features:
-<br/>- <b>Fluent API to formulate JCypher expressions in order to query a Neo4J database.</b>
-<br/>- <b>Mapper from JCypher to Cypher.</b>
-<br/>- <b>Mapper to JSON.</b>
+<br/>- Fluent API to formulate JCypher expressions in order to query a Neo4J database.
+<br/>- Mapper from JCypher to Cypher.
+<br/>- Mapper to JSON.
 <br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)
-<br/>- <b>Access to Neo4j databases.</b> 
+<br/>- Access to Neo4j databases.
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database.
-<br/>- <b>A Graph Model as Query Result Model</b>
+<br/>- A Graph Model as Query Result Model
 <br/>Queries against the database result in an easily navigable and modifyable graph model.
 </td>
  </tr>
@@ -63,11 +66,11 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"></td>
   <td width="100px">Release 0.4.0</td>
   <td>Features:
-<br/>- <b>Fluent API to formulate JCypher expressions.</b>
-<br/>- <b>Mapper from JCypher to Cypher.</b>
-<br/>- <b>Mapper to JSON.</b>
+<br/>- Fluent API to formulate JCypher expressions.
+<br/>- Mapper from JCypher to Cypher.
+<br/>- Mapper to JSON.
 <br/>Includes automatic extraction of parameters (literals are automatically detected and wherever possible replaced with parameters in order to speed up queries in repeated scenarios)
-<br/>- <b>Access to Neo4j databases.</b> 
+<br/>- Access to Neo4j databases.
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database.</td>
  </tr>
  <tr>
