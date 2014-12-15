@@ -86,7 +86,7 @@ q.WHERE(a_smithMatch.atttribute("firstName")).EQUALS("Angelina");
 q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(
    a_smithMatch.atttribute("eyeColor"));
 ```
-You can specify intersections of two or more sets in a straight forward way.
+You can specify the intersection of two or more sets in a straight forward way.
 ```Java
 DomainObjectMatch<Person> set_1Match = q.createMatch(Person.class);
 DomainObjectMatch<Person> set_2Match = q.createMatch(Person.class);
