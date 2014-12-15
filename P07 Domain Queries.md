@@ -86,7 +86,7 @@ q.WHERE(a_smithMatch.atttribute("firstName")).EQUALS("Angelina");
 q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(
    a_smithMatch.atttribute("eyeColor"));
 ```
-You can specify intersections of two or more sets in astraight forward way.
+You can specify intersections of two or more sets in a straight forward way.
 ```Java
 DomainObjectMatch<Person> set_1Match = q.createMatch(Person.class);
 DomainObjectMatch<Person> set_2Match = q.createMatch(Person.class);
@@ -104,8 +104,8 @@ q.BR_CLOSE();
 // a set with all berghammers
 q.WHERE(set_2Match.atttribute("lastName")).EQUALS("Berghammer");
 		
-// the intersction of both set_1 and set_2
-// it will contain christa berghammer only
+// The intersction of both set_1 and set_2.
+// It will contain christa berghammer only.
 q.WHERE(intersectionMatch).IN(set_1Match);
 q.WHERE(intersectionMatch).IN(set_2Match);
 		
