@@ -57,6 +57,7 @@ q.WHERE(j_smithMatch.atttribute("lastName")).EQUALS("Smith");
 q.WHERE(j_smithMatch.atttribute("firstName")).EQUALS("John");
 ```
 If you want to 'OR' consecutive WHERE clauses you need to explicitly separate them by `OR();`.
+Additionally You may define blocks by using BR_OPEN (for bracket open) and BR_CLOSE (for bracket close). You can nest blocks arbitrarily deep.
 ```Java
 DomainObjectMatch<Person> a_j_smithMatch = q.createMatch(Person.class);
 
@@ -69,6 +70,20 @@ q.BR_OPEN();
    q.OR();
    q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Jeremy");
 q.BR_CLOSE();
+```
+You can specify predicates expressing dependencies between different domain objects.
+```Java
+DomainObjectMatch<Person> a_smithMatch = q.createMatch(Person.class);
+DomainObjectMatch<Person> eyeColorMatch = q.createMatch(Person.class);
+
+// Constrain the set of Persons to contain
+// Angelina Smith only
+q.WHERE(a_smithMatch.atttribute("lastName")).EQUALS("Smith");
+q.WHERE(a_smithMatch.stringAtttribute("firstName")).EQUALS("Angelina");
+		
+// Now constrain the set to be matched by 'eyeColorMatch'
+// to contain persons with the same eye color as Angelina Smith
+q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(a_smithMatch.atttribute("eyeColor"));
 ```
 ***
 <table style="width: 100%">
