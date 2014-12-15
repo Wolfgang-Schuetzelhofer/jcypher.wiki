@@ -62,6 +62,7 @@ DomainObjectMatch<Person> a_j_smithMatch = q.createMatch(Person.class);
 
 // Constrain the set of Persons to contain
 // Angelina and Jeremy Smith only
+// The WHERE clauses related to 'firstName' are 'OR-ed'
 q.WHERE(a_j_smithMatch.atttribute("lastName")).EQUALS("Smith");
 q.BR_OPEN();
    q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Angelina");
