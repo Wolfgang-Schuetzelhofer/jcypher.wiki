@@ -114,6 +114,23 @@ List<Person> set_1 = result.resultOf(set_1Match);
 List<Person> set_2 = result.resultOf(set_2Match);
 List<Person> intersection = result.resultOf(intersectionMatch);
 ```
+### Sorting Result Sets
+You can specify sorting for result sets.
+```Java
+// create a DomainQuery object
+q = domainAccess.createQuery();
+// create DomainObjectMatches
+DomainObjectMatch<Person> personsMatch = q.createMatch(Person.class);
+// Specify sorting for the result set.
+// First: All persons are sorted by their last name (ascending)
+// Second: Within the same last name, persons are sorted
+// by their first name (descending)
+q.ORDER(personsMatch).BY("lastName");
+q.ORDER(personsMatch).BY("firstName").DESCENDING();
+		
+result = q.execute();
+List<Person> sortedPersons = result.resultOf(personsMatch);
+```
 ***
 <table style="width: 100%">
  <tr>
