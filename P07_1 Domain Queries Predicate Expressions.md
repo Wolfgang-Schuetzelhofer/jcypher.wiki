@@ -115,7 +115,7 @@ List<Person> set_2 = result.resultOf(set_2Match);
 List<Person> intersection = result.resultOf(intersectionMatch);
 ```
 ### Sorting Result Sets and Pagination Support
-You can specify sorting for result sets. Additionally you can specify pagination in terms of offset and number of the returned domain objects with respect to their total count.
+You can specify sorting for result sets. Additionally you can specify pagination in terms of offset and number of the returned domain objects with respect to their total count. If you don't specify pagination, all matching domain objects will be returned.
 ```Java
 // create a DomainQuery object
 q = domainAccess.createQuery();
@@ -132,6 +132,13 @@ q.ORDER(personsMatch).BY("firstName").DESCENDING();
 		
 result = q.execute();
 List<Person> sortedPersons = result.resultOf(personsMatch);
+```
+After once having executed te query, you can simply change pagination and retrieve the appropriate result set once more.
+```Java
+// Change Pagination (offset + count)
+personsMatch.setPage(7, 3);
+// Again retrieve the result set
+sortedPersons = result.resultOf(personsMatch);
 ```
 ***
 <table style="width: 100%">
