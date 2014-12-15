@@ -137,7 +137,7 @@ After once having executed te query, you can simply change pagination and retrie
 ```Java
 // Change Pagination (offset + count)
 personsMatch.setPage(7, 3);
-// Again retrieve the result set
+// Retrieve the result set again.
 sortedPersons = result.resultOf(personsMatch);
 ```
 ***
