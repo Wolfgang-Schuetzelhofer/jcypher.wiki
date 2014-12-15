@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future Zone">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P9 Future Zone">Previous</a></td>
  </tr>
 </table>
 ***
@@ -35,6 +35,6 @@ JCypher provides (will provide) a powerful **'Domain Query Language'**, which st
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Future Zone">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P9 Future Zone">Previous</a></td>
  </tr>
 </table>
