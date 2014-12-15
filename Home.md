@@ -39,6 +39,6 @@ With n1, n2, n3 integer values such that: n1 ... major release number, n2 ... mi
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P0 Architectural Overview">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P01 Architectural Overview">Next</a></td>
  </tr>
 </table>
