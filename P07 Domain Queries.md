@@ -66,9 +66,9 @@ DomainObjectMatch<Person> a_j_smithMatch = q.createMatch(Person.class);
 // The WHERE clauses related to 'firstName' are 'OR-ed'
 q.WHERE(a_j_smithMatch.atttribute("lastName")).EQUALS("Smith");
 q.BR_OPEN();
-   q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Angelina");
+   q.WHERE(a_j_smithMatch.atttribute("firstName")).EQUALS("Angelina");
    q.OR();
-   q.WHERE(a_j_smithMatch.stringAtttribute("firstName")).EQUALS("Jeremy");
+   q.WHERE(a_j_smithMatch.atttribute("firstName")).EQUALS("Jeremy");
 q.BR_CLOSE();
 ```
 You can specify predicates expressing dependencies between different domain objects.
@@ -79,11 +79,39 @@ DomainObjectMatch<Person> eyeColorMatch = q.createMatch(Person.class);
 // Constrain the set of Persons to contain
 // Angelina Smith only
 q.WHERE(a_smithMatch.atttribute("lastName")).EQUALS("Smith");
-q.WHERE(a_smithMatch.stringAtttribute("firstName")).EQUALS("Angelina");
+q.WHERE(a_smithMatch.atttribute("firstName")).EQUALS("Angelina");
 		
 // Now constrain the set to be matched by 'eyeColorMatch'
 // to contain persons with the same eye color as Angelina Smith
 q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(a_smithMatch.atttribute("eyeColor"));
+```
+You can specify intersections of two or more sets in astraight forward way.
+```Java
+DomainObjectMatch<Person> set_1Match = q.createMatch(Person.class);
+DomainObjectMatch<Person> set_2Match = q.createMatch(Person.class);
+DomainObjectMatch<Person> intersectionMatch = q.createMatch(Person.class);
+// Constrain set_1 to
+// a set with all smiths and christa berghammer
+q.WHERE(set_1Match.atttribute("lastName")).EQUALS("Smith");
+q.OR();
+q.BR_OPEN();
+   q.WHERE(set_1Match.atttribute("lastName")).EQUALS("Berghammer");
+   q.WHERE(set_1Match.atttribute("firstName")).EQUALS("Christa");
+q.BR_CLOSE();
+		
+// Constrain set_2 to
+// a set with all berghammers
+q.WHERE(set_2Match.atttribute("lastName")).EQUALS("Berghammer");
+		
+// the intersction of both set_1 and set_2
+// it will contain christa berghammer only
+q.WHERE(intersectionMatch).IN(set_1Match);
+q.WHERE(intersectionMatch).IN(set_2Match);
+		
+result = q.execute();
+List<Person> set_1 = result.resultOf(set_1Match);
+List<Person> set_2 = result.resultOf(set_2Match);
+List<Person> intersection = result.resultOf(intersectionMatch);
 ```
 ***
 <table style="width: 100%">
