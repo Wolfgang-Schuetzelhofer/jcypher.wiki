@@ -140,6 +140,20 @@ personsMatch.setPage(7, 3);
 // Retrieve the result set again.
 sortedPersons = result.resultOf(personsMatch);
 ```
+In order to effectively work with pagination, you will want to know the total number of matching objects for a `DomainObjectMatch`.
+```Java
+// create a DomainQuery object
+q = domainAccess.createQuery();
+// create a DomainObjectMatch for objects of type Person
+DomainObjectMatch<Person> smithMatch = q.createMatch(Person.class);
+// define a predicate expression in form of a WHERE clause
+// which constrains the set of Persons
+q.WHERE(smithMatch.atttribute("lastName")).EQUALS("Smith");
+		
+// Retrieve the number of matching objects
+CountQueryResult countResult = q.executeCount();
+long numberOfSmiths = countResult.countOf(smithMatch);
+```
 ***
 <table style="width: 100%">
  <tr>
