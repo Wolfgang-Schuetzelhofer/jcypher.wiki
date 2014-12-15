@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Generic Graph Model">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Domain Queries">Next</a></td>
  </tr>
 </table>
 ***
@@ -162,6 +162,6 @@ Class<?> jType = type.getType();
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P4 Generic Graph Model">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Domain Queries">Next</a></td>
  </tr>
 </table>
