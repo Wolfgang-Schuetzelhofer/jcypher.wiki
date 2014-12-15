@@ -2,15 +2,15 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>2.0.0</td>
+  <td>2.1.0</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.0.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.1.0">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
   <td>Upcoming Release, planned:<br/><b><u>Jan. 2015</u></b></td>
-  <td>2.1.0</td>
-  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P7 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
+  <td>2.2.0</td>
+  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
 </table>
 **JCypher** provides seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
