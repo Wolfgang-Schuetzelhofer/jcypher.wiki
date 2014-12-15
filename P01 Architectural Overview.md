@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Getting Started">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P02 Getting Started">Next</a></td>
  </tr>
 </table>
 ***
@@ -14,6 +14,6 @@ This section provides a high level overview of JCypher's architecture. It presen
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P1 Getting Started">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P02 Getting Started">Next</a></td>
  </tr>
 </table>
