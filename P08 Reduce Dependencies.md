@@ -1,8 +1,8 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Domain Queries">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07 Domain Queries">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Next</a></td>
  </tr>
 </table>
 ***
@@ -23,8 +23,8 @@ In many cases you will not use all three kinds of database access in your projec
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P6 Domain Queries">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07 Domain Queries">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P8 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Next</a></td>
  </tr>
 </table>
