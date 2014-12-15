@@ -83,7 +83,8 @@ q.WHERE(a_smithMatch.atttribute("firstName")).EQUALS("Angelina");
 		
 // Now constrain the set to be matched by 'eyeColorMatch'
 // to contain persons with the same eye color as Angelina Smith
-q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(a_smithMatch.atttribute("eyeColor"));
+q.WHERE(eyeColorMatch.atttribute("eyeColor")).EQUALS(
+   a_smithMatch.atttribute("eyeColor"));
 ```
 You can specify intersections of two or more sets in astraight forward way.
 ```Java
