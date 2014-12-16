@@ -12,6 +12,9 @@
   <td>2.2.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
+<tr>
+  <td colspan="5"><a href="http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22net.iot-solutions.graphdb%22%20AND%20a%3A%22jcypher%22">Jcypher on Maven Central</a></td>
+ </tr>
 </table>
 **JCypher** provides seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
 * At the bottom level a 'Native Java DSL' called **JCypher-Query-DSL** allows to intuitively and comfortably formulate queries against graph databases. The DSL (Domain Specific Language) is implemented in form of a fluent Java API. The DSL is based on the Cypher language. Hence the name **JCypher**.  (The Cypher Language is developed as part of the Neo4J Graph Database by 'Neo Technology'). The DSL provides all the power and expressiveness of the Cypher language.
