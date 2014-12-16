@@ -133,7 +133,7 @@ q.ORDER(personsMatch).BY("firstName").DESCENDING();
 result = q.execute();
 List<Person> sortedPersons = result.resultOf(personsMatch);
 ```
-After once having executed te query, you can simply change pagination and retrieve the appropriate result set again.
+After once having executed the query, you can simply change pagination and retrieve the appropriate result set again.
 ```Java
 // Change Pagination (offset + count)
 personsMatch.setPage(7, 3);
