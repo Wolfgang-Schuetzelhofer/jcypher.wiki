@@ -8,11 +8,15 @@
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
+  <td colspan="2"></td>
+  <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
+ </tr>
+ <tr>
   <td>Upcoming Release, planned:<br/><b><u>Jan. 2015</u></b></td>
   <td>2.2.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
-<tr>
+ <tr>
   <td colspan="5"><a href="http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22net.iot-solutions.graphdb%22%20AND%20a%3A%22jcypher%22">Jcypher on Maven Central</a></td>
  </tr>
 </table>
