@@ -8,7 +8,7 @@
 ***
 ## Domain Queries
 ### Traversal Expressions
-Traversal expressions provide a means to navigate the entire 'Domain Object Graph'.
+Traversal expressions provide a means to navigate the entire graph of domain objects. Traversal expressions start with a `DomainObjectMatch` which identifies a set of domain objects.
 ***
 <table style="width: 100%">
  <tr>
