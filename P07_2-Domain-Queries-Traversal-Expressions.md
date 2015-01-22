@@ -8,6 +8,7 @@
 ***
 ## Domain Queries
 ### Traversal Expressions
+Traversal expressions provide a means to navigate the entire 'Domain Object Graph'.
 ***
 <table style="width: 100%">
  <tr>
