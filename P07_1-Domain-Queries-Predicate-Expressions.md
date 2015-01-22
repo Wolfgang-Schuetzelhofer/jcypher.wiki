@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P06 Domain Mapping">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_2 Domain Queries Traversal Expressions">Next</a></td>
  </tr>
 </table>
 ***
@@ -159,6 +159,6 @@ long numberOfSmiths = countResult.countOf(smithMatch);
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P06 Domain Mapping">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_2 Domain Queries Traversal Expressions">Next</a></td>
  </tr>
 </table>
