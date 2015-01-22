@@ -21,7 +21,7 @@ When you formulate a domain query, the goal is to retrieve one or more set(s) of
 DomainObjectMatch<Person> persons = q.createMatch(Person.class);
 ```
 A DomainObjectMatch specifies a type. The resulting set will contain domain objects of that type or of its subtypes respectively.
-DomainObjectMatch(es) can be created in multiple ways. The one shown above is the most basic one.
+`DomainObjectMatch(es)` can be created in multiple ways. The one shown above is the most basic one.
 If you don't specify anything else, the DomainObjectMatch will result in a set containing all domain objects of the appropriate type(s) found in the domain graph.
 Usually you will want to specify a couple of criteria in form of expressions, in order to select matching domain objects.
 You can formulate different types of expressions.
