@@ -107,6 +107,7 @@ q.WHERE(set_2Match.atttribute("lastName")).EQUALS("Berghammer");
 // The intersction of both set_1 and set_2.
 // It will contain christa berghammer only.
 q.WHERE(intersectionMatch).IN(set_1Match);
+   // q.OR()   // using an OR here would produce the union
 q.WHERE(intersectionMatch).IN(set_2Match);
 		
 result = q.execute();
