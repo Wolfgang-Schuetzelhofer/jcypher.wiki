@@ -9,7 +9,7 @@
 ## Domain Queries
 ### Traversal Expressions
 Traversal expressions provide a means to navigate the graph of domain objects. Traversal expressions start with a `DomainObjectMatch` which identifies a set of domain objects. These objects serve as root elements of paths through the object graph which are defined by the traversal expression. A Traversal expression then consist of one or more steps. Each step specifies a hop from object via attribute to object as part of the path through the object graph.
-<br/>Traversal expressions produce another `DomainObjectMatch`. It yields a set of domain objects which are the endpoints of the specified paths.
+<br/>A Traversal expression produces another `DomainObjectMatch`. It yields a set of domain objects which are the endpoints of the specified paths.
 
 Given, that an object of type `Person` has an attribute `addresses` which references a list of objects of type `Address`, then you can formulate the following traversal expression in order to retrieve these addresses:
 ```Java
@@ -47,7 +47,7 @@ DomainObjectMatch<Person> j_smithMatch ...
 // navigate forward via attribute 'area',
 // end matching objects of type Area
 // (these are the immediate areas referenced by addresses
-// e.g. cities, urban districts, villages, ...).
+// of 'John Smith' e.g. cities, urban districts, villages, ...).
 DomainObjectMatch<Area> immediateAreasMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses")
       .FORTH("area").TO(Area.class);
@@ -93,7 +93,7 @@ DomainObjectMatch<Person> residentsMatch =
       .TO(Person.class);
 ```
 Of course you can concatenate multiple backward steps and you can use `DISTANCE(.., ..)` on any of these steps.
-<br/>You also can combine forward and backward steps within a single traversal expression. Given that an object of type Person references another object of type Person via attribute friend. If you have selected a person and you want to know which other persons live at that person's friend's addresses, you can formulate:
+<br/>You also can combine forward and backward steps within a single traversal expression. Given that an object of type `Person` references another object of type `Person` via attribute `friend`. If you have selected a person and you want to know which other persons live at that person's friend's addresses, you can formulate:
 ```Java
 // A set of Persons containing
 // 'John Smith' only
