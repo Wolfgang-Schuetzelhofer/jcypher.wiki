@@ -52,6 +52,29 @@ DomainObjectMatch<Area> immediateAreasMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses")
       .FORTH("area").TO(Area.class);
 ```
+For every step in a traversal expression you can define the distance in terms of how many hops to take when navigating the domain graph along a given attribute. You can define a minimum number of hops (minDistance) and a maximum number of hops (maxDistance). This is optional and it defaults to one hop (minDistance = maxDistance = 1).
+If an object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`, then you can formulate:
+```Java
+// A set of Persons containing
+// 'John Smith' only - see query above
+DomainObjectMatch<Person> j_smithMatch ...
+
+// Start with the set containing 'John Smith',
+// navigate forward via attribute 'addresses'
+// navigate forward via attribute 'area',
+// navigate forward via attribute 'partOf'.
+// ( DISTANCE(1, -1) means that all areas reachable
+// from one hop up to an arbitrary number of hops
+// via attribute 'partOf' will be collected),
+// end matching objects of type Area
+// you have collected the entire areas hierarchy
+// starting at one area above the immediate areas
+// (see previos query)
+DomainObjectMatch<Area> immediateAreasMatch =
+   q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses")
+      .FORTH("area")
+      .FORTH("partOf").DISTANCE(1, -1).TO(Area.class);
+```
 ***
 <table style="width: 100%">
  <tr>
