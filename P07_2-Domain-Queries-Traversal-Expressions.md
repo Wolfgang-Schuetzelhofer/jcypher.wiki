@@ -112,6 +112,17 @@ DomainObjectMatch<Person> residentsMatch =
       .FORTH("addresses")
       .BACK("addresses").TO(Person.class);
 ```
+You can specify additional perdicate expressions on a `DomainObjectMatch` which was produced by a traversal expression.
+```Java
+DomainObjectMatch<Person> residentsMatch =
+   q.TRAVERSE_FROM(j_smithMatch).FORTH("friend")
+      .FORTH("addresses")
+      .BACK("addresses").TO(Person.class);
+// constrain residentsMatch to contain only persons
+// who's first name starts with 'J' 
+q.WHERE(residentsMatch.attribute("firstName")).LIKE("J.*");
+```
+Besides being able to specify arbitrarily complex predicate expressions on `DomainObjectMatch(es`) produced by traversal expressions, such `DomainObjectMatch(es)` can of course serve as starting points for other traversal expressions in turn.
 ***
 <table style="width: 100%">
  <tr>
