@@ -11,7 +11,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 2.1.0</td>
+  <td width="100px">Release 2.2.0</td>
   <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -21,13 +21,14 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Mapping of complex business domains to domain graphs.
 <br/>- Domain Queries Part 1 - Predicate Expressions
 <br/>Domain Queries provide the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
+<br/>- Domain Queries Part 2 - Traversal Expressions
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.1.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.2.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -35,8 +36,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 2.2.0</td>
-  <td>- Domain Queries - Navigation Expressions
+  <td width="100px">Release 2.3.0</td>
+  <td>- Domain Queries Part 3 - Collection Expressions
 </td>
  </tr>
 <tr>
@@ -50,6 +51,32 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 2.1.0</td>
+  <td>Features:
+<br/>- Access to Neo4j databases
+<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
+<br/>- Query-DSL
+<br/>Fluent API to formulate JCypher expressions in order to query a Neo4J database.
+<br/>- A Generic Graph Model which is easily navigable and modifyable.
+<br/>- Mapping of complex business domains to domain graphs.
+<br/>- Domain Queries Part 1 - Predicate Expressions
+<br/>Domain Queries provide the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
+</td>
+ </tr>
+<tr>
+  <td width="150px"></td>
+  <td width="100px">Release 2.0.0</td>
+  <td>Features:
+<br/>- Access to Neo4j databases
+<br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
+<br/>- Query-DSL
+<br/>Fluent API to formulate JCypher expressions in order to query a Neo4J database.
+<br/>- A Generic Graph Model which is easily navigable and modifyable.
+<br/>- Mapping of complex business domains to domain graphs.
+</td>
+ </tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 1.0.0</td>
   <td>Features:
 <br/>- Fluent API to formulate JCypher expressions in order to query a Neo4J database.
