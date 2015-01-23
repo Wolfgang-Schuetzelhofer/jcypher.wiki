@@ -69,7 +69,7 @@ DomainObjectMatch<Person> j_smithMatch ...
 // end matching objects of type Area
 // you have collected the entire areas hierarchy
 // starting at one area above the immediate areas
-// (see previos query)
+// (see previous query)
 DomainObjectMatch<Area> immediateAreasMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses")
       .FORTH("area")
