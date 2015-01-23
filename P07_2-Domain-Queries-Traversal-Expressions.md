@@ -11,7 +11,7 @@
 Traversal expressions provide a means to navigate the graph of domain objects. Traversal expressions start with a `DomainObjectMatch` which identifies a set of domain objects. These objects serve as root elements of paths through the object graph which are defined by the traversal expression.
 <br/>Traversal expressions produce another `DomainObjectMatch`. It yields a set of domain objects which are the endpoints of the specified paths.
 
-Given, that an object of type `Person` has an attribute `addresses` which references a list of objects of type `Address`, then you can formulate the following traversal expression in order to retrieve these addresses.
+Given, that an object of type `Person` has an attribute `addresses` which references a list of objects of type `Address`, then you can formulate the following traversal expression in order to retrieve these addresses:
 ```Java
 // create a DomainQuery object
 DomainQuery q = domainAccess.createQuery();
@@ -53,7 +53,7 @@ DomainObjectMatch<Area> immediateAreasMatch =
       .FORTH("area").TO(Area.class);
 ```
 For every step in a traversal expression you can define the distance in terms of how many hops to take when navigating the domain graph along a given attribute. You can define a minimum number of hops (minDistance) and a maximum number of hops (maxDistance). This is optional and it defaults to one hop (minDistance = maxDistance = 1).
-If an object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`, then you can formulate:
+If an object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`, a hierarchy of areas can exist in the domain object graph. E.g. area San Francisco is 'part of' area California is 'part of' Area USA is... You can formulate the following query:
 ```Java
 // A set of Persons containing
 // 'John Smith' only - see query above
