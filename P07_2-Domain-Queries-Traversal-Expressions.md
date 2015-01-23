@@ -8,7 +8,7 @@
 ***
 ## Domain Queries
 ### Traversal Expressions
-Traversal expressions provide a means to navigate the graph of domain objects. Traversal expressions start with a `DomainObjectMatch` which identifies a set of domain objects. These objects serve as root elements of paths through the object graph which are defined by the traversal expression.
+Traversal expressions provide a means to navigate the graph of domain objects. Traversal expressions start with a `DomainObjectMatch` which identifies a set of domain objects. These objects serve as root elements of paths through the object graph which are defined by the traversal expression. A Traversal expression then consist of one or more steps. Each step specifies a hop from object via attribute to object as part of the path through the object graph.
 <br/>Traversal expressions produce another `DomainObjectMatch`. It yields a set of domain objects which are the endpoints of the specified paths.
 
 Given, that an object of type `Person` has an attribute `addresses` which references a list of objects of type `Address`, then you can formulate the following traversal expression in order to retrieve these addresses:
@@ -74,6 +74,43 @@ DomainObjectMatch<Area> areasMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses")
       .FORTH("area")
       .FORTH("partOf").DISTANCE(1, -1).TO(Area.class);
+```
+You can also specify backward taversals. Imagine you have an address and you want to know all persons which live at that particular address. In a traditional approach you would have to collect all persons and then select those who reference the given address. In JCypher instead you specify a backward traversal. The big advantage, besides the simplicity of the expression, is that backward traversals are executed with the same performance as forward traversals.
+```Java
+// create a DomainObjectMatch for objects of type Address
+DomainObjectMatch<Address> addressMatch = q.createMatch(Address.class);
+		
+// Constrain the set of Addresses to contain
+// 'Market Street 20' only
+q.WHERE(addressMatch.atttribute("street")).EQUALS("Market Street");
+q.WHERE(addressMatch.atttribute("number")).EQUALS(20);
+		
+// Traverse backward, start with 'Market Street 20',
+// navigate attribute 'addresses',
+// end matching objects of type Person.
+DomainObjectMatch<Person> residentsMatch =
+   q.TRAVERSE_FROM(addressMatch).BACK("addresses")
+      .TO(Person.class);
+```
+Of course you can concatenate multiple backward steps and you can use `DISTANCE(.., ..)` on any of these steps.
+<br/>You also can combine forward and backward steps within a single traversal expression. Given that an object of type Person references another object of type Person via attribute friend. If you have selected a person and you want to know which other persons live at that person's friend's addresses, you can formulate:
+```Java
+// A set of Persons containing
+// 'John Smith' only
+DomainObjectMatch<Person> j_smithMatch ...
+
+// Start with the set containing 'John Smith',
+// navigate forward via attribute 'friend'
+// navigate forward via attribute 'addresses'
+// (now you have reached the friend's addresses)
+// navigate backward via attribute 'addresses'
+// end matching objects of type Person
+// you have collected all persons
+// living at the friend's addresses
+DomainObjectMatch<Person> residentsMatch =
+   q.TRAVERSE_FROM(j_smithMatch).FORTH("friend")
+      .FORTH("addresses")
+      .BACK("addresses").TO(Person.class);
 ```
 ***
 <table style="width: 100%">
