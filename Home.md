@@ -37,6 +37,8 @@
 **Release 2.2.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions. Domain Queries will be extended step by step in the upcoming releases of JCypher.
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)).
 
+There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
+
 Please also have a look at: https://github.com/Wolfgang-Schuetzelhofer/jcypher_eclipse/wiki.
 <br/>Here you find a plugin for the Eclipse IDE, which provides extended completion proposal support for JCypher-Query-DSL expressions.
 
