@@ -8,8 +8,8 @@
 ***
 ##Future Zone
 This section aims to serve as an incubator for new ideas as they evolve over time.
-<br/>On the one hand new ideas about future development directions of JCypher (after release 1.0.0).
-<br/>On the other hand general ideas about graph databases and how they might influence the way we architect, design, and implement our applications in the future.
+<br/>On the one hand new ideas about future development directions of JCypher.
+On the other hand general ideas about graph databases and how they might influence the way we architect, design, and implement our applications in the future.
 <br/>**Note:** This section will be edited regularly, the outlined ideas being elaborated in more detail.
 
 **Some general ideas concerning graph databases:**
