@@ -6,13 +6,17 @@
 ***
 ## Future Zone Continued
 This section continues the **Future Zone**.
-
+<table border="2px">
+ <tr>
+  <td>Content of this section will not be removed in the future, even if ideas have already been implemented in JCypher, or have been discarded. This will allow to trace ideas and how they evolve (have evolved) over time.</td>
+ </tr>
+</table>
 Starting with release 2.1.0 and stepwise extended with subsequent releases, JCypher provides:
 <br/>**Domain Queries** - A powerful approach to analyse and query business domains.
 
 At a higher level of abstraction, JCypher provides mapping of arbitrarily complex business domains to property graphs (Neo4J).
 Firstly, a default (generic) mapping is provided, which allows domain objects ('graphs' of pojos (plain old java objects)) to be stored to a graph database in a straight forward way.
-No additional configuration except for database access is needed. Simply construct your domain objects, instantiate a DomainAccess and call store(domainObjects) --> domainObjects is a list containing the objects you want to persist. The 'graph' of domain objects is mapped to and stored in the graph database.
+No additional configuration except for database access is needed. Simply construct your domain objects, instantiate a `DomainAccess` and call `store(domainObjects)` --> `domainObjects` is a list containing the objects you want to persist. The 'graph' of domain objects is mapped to and stored in the graph database.
 
 Additionally, configuration of how to map domain objects to elements (nodes, relations) of a graph database, by means of a 'Native Java DSL', is (will be) provided. That is especially useful, if you want to map a graph to a domain which did not originally create the graph.
 
