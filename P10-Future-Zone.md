@@ -11,6 +11,11 @@ This section aims to serve as an incubator for new ideas as they evolve over tim
 <br/>On the one hand new ideas about future development directions of JCypher.
 On the other hand general ideas about graph databases and how they might influence the way we architect, design, and implement our applications in the future.
 <br/>**Note:** This section will be edited regularly, the outlined ideas being elaborated in more detail.
+<table border="2px">
+ <tr>
+  <td>Content of this section will not be removed in the future, even if ideas have already been implemented in JCypher. This will allow to trace ideas and how they have evolved over time.</td>
+ </tr>
+</table>
 
 **Some general ideas concerning graph databases:**
 <br/>After some time working with Neo4j, I am convinced that graph databases are not only the best solution for storing and of course for retrieving
