@@ -21,10 +21,10 @@ No additional configuration except for database access is needed. Simply constru
 Additionally, configuration of how to map domain objects to elements (nodes, relations) of a graph database, by means of a 'Native Java DSL', is (will be) provided. That is especially useful, if you want to map a graph to a domain which did not originally create the graph.
 
 While a major advantage of the previously mentioned approach is the ability to easily persist and retrieve domain objects without the need to design and configure complex database schemas (as e.g. with relational databases),
-<br/>**the true power** comes from the fact that the 'graph' of domain objects is backed by a graph database (Neo4J).
+**the true power** comes from the fact that the 'graph' of domain objects is backed by a graph database (Neo4J).
 It allows to execute **powerful queries on your business domain** performing complex navigations of the object graph, because the queries are actually performed against the graph database.
 
-As a simple example think of an instance of a class `Person` which contains a list `addresses`, holding objects of type `Address`. To query a person for its addresses is straight forward and performant.
+As a simple example think of an instance of a class `Person` which contains a list `addresses`, holding objects of type `Address`. To query a person for its addresses is straight forward.
 <br/>But given you have an `Address` and you want to know all `Persons` who live at this `Address`, a traditional approach is of high complexity and mostly of poor performance.
 
 You would have to iterate over all `Persons` and test each one if it is related to the specific `Address` in order to collect those Persons.
