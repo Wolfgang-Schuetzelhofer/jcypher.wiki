@@ -13,7 +13,7 @@ On the other hand general ideas about graph databases and how they might influen
 <br/>**Note:** This section will be edited regularly, the outlined ideas being elaborated in more detail.
 <table border="2px">
  <tr>
-  <td>Content of this section will not be removed in the future, even if ideas have already been implemented in JCypher. This will allow to trace ideas and how they have evolved over time.</td>
+  <td>Content of this section will not be removed in the future, even if ideas have already been implemented in JCypher, or have been discarded. This will allow to trace ideas and how they (have) evolve(d) over time.</td>
  </tr>
 </table>
 
