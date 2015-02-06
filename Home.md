@@ -1,4 +1,4 @@
-# Welcome to the JCypher wiki
+# JCypher Documentation
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
