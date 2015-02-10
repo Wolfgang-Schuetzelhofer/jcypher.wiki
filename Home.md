@@ -22,7 +22,7 @@
  </tr>
 </table>
 **JCypher** provides seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
-<br/>To start top-down:
+<br/>Starting top-down:
 
 * At the topmost level of abstraction, JCypher allows to map [**complex business domains**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P06-Domain-Mapping) to graph databases. You can take an arbitrarily complex graph of domain objects (pojos (plain old java objects)) and store it in a straight forward way into a graph database for later retrieval. You do not need to modify your domain object classes in any way. You even do not add annotations. Moreover JCypher provides a default mapping so you don't have to write a single line of mapping code or of mapping configuration.
 
