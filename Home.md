@@ -1,4 +1,4 @@
-<a href="http://jcypher.iot-solutions.net">
+<a href="http://wolfgang-schuetzelhofer.github.io/jcypher/">
 ![](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/docs/jcypher_logo_3_long_1.png)</a>
 <table style="width: 100%">
  <tr>
