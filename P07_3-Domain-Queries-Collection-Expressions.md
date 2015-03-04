@@ -8,7 +8,9 @@
 ***
 ## Domain Queries
 ### Collection Expressions
-Collection expressions provide advanced operations on sets of domain objects. These operations are: **SELECT**, **REJECT**, and **COLLECT**.
+Collection expressions provide advanced operations on sets of domain objects. These operations are: **SELECT**, **REJECT**, and **COLLECT**. Each of these operations starts with a **source set** (i.e. a `DomainObjectMatch` which represents a set of domain objects). Each of these operations produces a **result set** (another `DomainObjectMatch` representing a set of domain obects). The result set is produced out of the source set.
+### Select
+A select expression produces a result set by selecting elements from the source set. The result set is always of the same type as the source set.
 ***
 <table style="width: 100%">
  <tr>
