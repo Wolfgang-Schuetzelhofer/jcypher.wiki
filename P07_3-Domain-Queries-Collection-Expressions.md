@@ -8,7 +8,7 @@
 ***
 ## Domain Queries
 ### Collection Expressions
-Collection expressions provide advanced operations on sets of domain objects.
+Collection expressions provide advanced operations on sets of domain objects. These operations are: **SELECT**, **REJECT**, and **COLLECT**.
 ***
 <table style="width: 100%">
  <tr>
