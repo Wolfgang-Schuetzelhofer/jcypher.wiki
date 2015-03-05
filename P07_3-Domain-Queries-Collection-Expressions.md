@@ -27,8 +27,8 @@ DomainQueryResult result = q.execute();
 // retrieve the list of matching domain objects
 List<Person> selectedPersonsList = result.resultOf(selectedPersons);
 ```
-Predicate expressions within the ELEMENTS part of the SELECT clause specify the selection. Just like with any predicate expressions, consecutive ones are 'AND-ed' by default. To 'OR' them, you have to explicitly separate them by an `OR()` statement. BR_OPEN and BR_CLOSE can be used to nest blocks of predicate expressions.
-<br/>**Important:** Predicate expressions within a SELECT clause must be specified either on the source set's `DomainObjectMatch` or on a `DomainObjectMatch` directly derived from the source set's by a traversal expression.
+Predicate expressions within the ELEMENTS part of the SELECT clause specify the selection. Like with any predicate expressions, consecutive ones are 'AND-ed' by default. To 'OR' them, you have to explicitly separate them by an `OR()` statement. BR_OPEN and BR_CLOSE can be used to nest blocks of predicate expressions.
+<br/>**Important:** Predicate expressions within a SELECT clause must be specified either on the source set's `DomainObjectMatch` or on a `DomainObjectMatch` directly derived by a traversal expression from the source set one's.
 ***
 <table style="width: 100%">
  <tr>
