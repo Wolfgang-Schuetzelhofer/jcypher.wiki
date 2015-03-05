@@ -57,7 +57,46 @@ DomainQueryResult result = q.execute();
 List<Person> onMarketStreet = result.resultOf(onMarketStreetMatch);
 ```
 The traversal expression can be arbitrarily complex.
-<br/>CONTAINS and COUNT are two operations of predicate expressions which are specifically designed for use in collection expressions. (In fact their usage is only valid within collection expressions). They serve to specify constraints on derived sets (derived by traversal expression).
+<br/>**CONTAINS** and **COUNT** are two operations of predicate expressions which are specifically designed for usage in collection expressions. (In fact their usage is only valid within collection expressions). They serve to specify constraints on derived sets (derived by traversal expression).
+<br/>Imagine you want to select all persons with addresses in europe.
+<br/>For the following snippet: An object of type `Address `references an objects of Type `Area` via attribute 'area'. An object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`. A hierarchy of areas exists in the domain object graph. E.g. area Vienna is 'part of' area Austria is 'part of' Area Europe.
+```Java
+// create a DomainQuery object
+DomainQuery q = domainAccess.createQuery();
+// Create a DomainObjectMatch for objects of type Person.
+// By default it will match all persons
+DomainObjectMatch<Person> personMatch = q.createMatch(Person.class);
+// Create a DomainObjectMatch for objects of type Area.
+DomainObjectMatch<Area> europeMatch = q.createMatch(Area.class);
+		
+// constrain the set of areas
+// to contain europe only
+q.WHERE(europeMatch.atttribute("name")).EQUALS("Europe");
+		
+// select all areas which are reachable
+// from all person's addresses by means
+// of a traversal expression
+DomainObjectMatch<Area> areasMatch =
+   q.TRAVERSE_FROM(personMatch).FORTH("addresses")
+   .FORTH("area")
+   .FORTH("partOf").DISTANCE(1, -1)
+   .TO(Area.class);
+
+// Select from all persons
+// those with addresses in europe
+DomainObjectMatch<Person> inEuropeMatch =
+   q.SELECT_FROM(personMatch).ELEMENTS(
+      q.WHERE(areasMatch).CONTAINS(europeMatch)
+   );
+		
+// execute the query
+result = q.execute();
+// retrieve the list of matching domain objects
+List<Person> inEurope = result.resultOf(inEuropeMatch);
+// you can retrieve the intermediate results as well
+List<Area> europe = result.resultOf(europeMatch);
+List<Area> areas = result.resultOf(areasMatch);
+```
 ***
 <table style="width: 100%">
  <tr>
