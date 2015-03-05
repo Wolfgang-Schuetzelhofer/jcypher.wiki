@@ -59,7 +59,7 @@ List<Person> onMarketStreet = result.resultOf(onMarketStreetMatch);
 The traversal expression can be arbitrarily complex.
 <br/>**CONTAINS** and **COUNT** are two operations of predicate expressions which are specifically designed for usage in collection expressions. (In fact their usage is only valid within collection expressions). They serve to specify constraints on derived sets (derived by traversal expression).
 <br/>Imagine you want to select all persons with addresses in europe.
-<br/>For the following snippet: An object of type `Address `references an objects of Type `Area` via attribute 'area'. An object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`. A hierarchy of areas exists in the domain object graph. E.g. area Vienna is 'part of' area Austria is 'part of' Area Europe.
+<br/>For the following snippet: An object of type `Address `references an object of Type `Area` via attribute 'area'. An object of type `Area` references another object of type `Area` (the area it is located in; eg. a city is located in a country) via attribute `partOf`. A hierarchy of areas exists in the domain object graph. E.g. area Vienna is 'part of' area Austria is 'part of' Area Europe.
 ```Java
 // create a DomainQuery object
 DomainQuery q = domainAccess.createQuery();
