@@ -56,6 +56,8 @@ DomainQueryResult result = q.execute();
 // retrieve the list of matching domain objects
 List<Person> onMarketStreet = result.resultOf(onMarketStreetMatch);
 ```
+The traversal expression can be arbitrarily complex.
+<br/>CONTAINS and COUNT are two operations of predicate expressions which are specifically designed for use in collection expressions. (In fact their usage is only valid within collection expressions).
 ***
 <table style="width: 100%">
  <tr>
