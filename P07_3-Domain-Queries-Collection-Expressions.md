@@ -92,12 +92,38 @@ DomainObjectMatch<Person> inEuropeMatch =
    );
 		
 // execute the query
-result = q.execute();
+DomainQueryResult result = q.execute();
 // retrieve the list of matching domain objects
 List<Person> inEurope = result.resultOf(inEuropeMatch);
 // you can retrieve the intermediate results as well
 List<Area> europeResult = result.resultOf(europe);
 List<Area> areas = result.resultOf(areasMatch);
+```
+**Using COUNT:**
+<br/>Think of selecting all persons who have exactly two addresses.
+```Java
+// create a DomainQuery object
+DomainQuery q = domainAccess.createQuery();
+// Create a DomainObjectMatch for objects of type Person.
+// By default it will match all persons
+DomainObjectMatch<Person> personMatch = q.createMatch(Person.class);
+		
+// select all person's addresses by means
+// of a traversal expression
+DomainObjectMatch<Address> addressMatch =
+   q.TRAVERSE_FROM(personMatch).FORTH("addresses").TO(Address.class);
+
+// Select from all persons those,
+// who have exactly two addresses
+DomainObjectMatch<Person> twoAddressesMatch =
+   q.SELECT_FROM(personMatch).ELEMENTS(
+      q.WHERE(addressMatch.COUNT()).EQUALS(2)
+   );
+		
+// execute the query
+DomainQueryResult result = q.execute();
+// retrieve the list of matching domain objects
+List<Person> twoAddresses = result.resultOf(twoAddressesMatch);
 ```
 ***
 <table style="width: 100%">
