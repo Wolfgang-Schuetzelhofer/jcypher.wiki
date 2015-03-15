@@ -50,8 +50,15 @@ Note: The comments on future releases only contain the added features with respe
 </tr>
 <tr>
   <td width="150px"></td>
+  <td width="100px">Release 2.5.0</td>
+  <td>- Support for Neo4j - 2.2.x
+  </td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 2.X.0</td>
-  <td>- The 'Domain Query Language' will be extended step by step.
+  <td>- New features as required from developing new scenarios.
+<br/>- Improvement of non-functional aspects (concurrency, performance, scalability, ...)
 </td>
  </tr>
 </table>
