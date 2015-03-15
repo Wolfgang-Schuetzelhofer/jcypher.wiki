@@ -38,8 +38,16 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"><i>FUTURE</i></td>
   <td width="100px">Release 2.3.0</td>
   <td>- Domain Queries Part 3 - Collection Expressions
-</td>
- </tr>
+  </td>
+</tr>
+<tr>
+  <td width="150px"></td>
+  <td width="100px">Release 2.4.0</td>
+  <td>- Domain Queries - Collection Expressions - UNION, INTERSECTION.
+<br/>- Improved support for multiple domains in a single database.
+<br/>- Domain Query concatenation.
+  </td>
+</tr>
 <tr>
   <td width="150px"></td>
   <td width="100px">Release 2.X.0</td>
