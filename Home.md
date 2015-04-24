@@ -13,7 +13,7 @@
   <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned:<br/><b><u>27. April 2015</u></b></td>
+  <td>Upcoming Release, planned:<br/><b><u>04. May 2015</u></b></td>
   <td>2.3.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
