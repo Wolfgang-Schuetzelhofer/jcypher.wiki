@@ -14,7 +14,7 @@
  </tr>
  <tr>
   <td>Upcoming Release, planned:<br/><b><u>04. May 2015</u></b></td>
-  <td>2.3.0</td>
+  <td>2.4.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
  <tr>
