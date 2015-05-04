@@ -11,7 +11,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 2.3.0</td>
+  <td width="100px">Release 2.4.0</td>
   <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -22,14 +22,15 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Domain Queries Part 1 - Predicate Expressions
 <br/>Domain Queries provide the power and expressiveness of queries on a graph database, while being formulated on domain objects or on types of domain objects respectively.
 <br/>- Domain Queries Part 2 - Traversal Expressions.
-<br/>- Domain Queries Part 3 - Collection Expressions (SELECT, REJECT, COLLECT).
+<br/>- Domain Queries Part 3 - Collection Expressions (SELECT, REJECT, COLLECT, UNION, INTERSECTION).
+<br/>- Improved support for multiple domains in a single database.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.3.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.4.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -37,15 +38,13 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 2.4.0</td>
-  <td>- Domain Queries - Collection Expressions - UNION, INTERSECTION.
-<br/>- Improved support for multiple domains in a single database.
-<br/>- Domain Query concatenation.
+  <td width="100px">Release 2.5.0</td>
+  <td>- Domain Query concatenation.
   </td>
 </tr>
 <tr>
   <td width="150px"></td>
-  <td width="100px">Release 2.5.0</td>
+  <td width="100px">Release 2.6.0</td>
   <td>- Support for Neo4j - 2.2.x
   </td>
 </tr>
@@ -61,6 +60,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 2.3.0</td>
+  <td>Features:
+<br/>- All features of Release 2.4.0 except collection expressions UNION and INTERSECTION
+<br/>- and except improved multi domain support.
+</td>
+ </tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 2.2.0</td>
   <td>Features:
 <br/>- Access to Neo4j databases
