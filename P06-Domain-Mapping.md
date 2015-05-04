@@ -35,7 +35,8 @@ Navigation stops at leafs (i.e. objects which have at most attributes of simple 
 ```Java
 // create an IDomainAccess
 IDomainAccess domainAccess =
-   DomainAccessFactory.createDomainAccess(dbAccess, domainName, DomainLabelUse.ALWAYS);
+   DomainAccessFactory.createDomainAccess(dbAccess, domainName,
+      DomainLabelUse.ALWAYS);
 ```
 You can store a single domain object or the object graph rooted by this object respectively in a straight forward way.
 ```Java
