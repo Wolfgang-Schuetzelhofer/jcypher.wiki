@@ -35,7 +35,7 @@
 
 * Additionally, JCypher provides [**database access in a uniform way**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P03-Graph-Database-Access) to remote as well as to embedded databases (including in-memory databases).
 
-**Release 2.3.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions. Domain Queries will further be extended in the upcoming releases of JCypher.
+**Release 2.4.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions. Domain Queries will further be extended in the upcoming releases of JCypher.
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)).
 
 There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
