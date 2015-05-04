@@ -31,6 +31,13 @@ When you store a domain object in a graph database it is mapped as follows:
 
 In that way, starting with the first domain object, the entire object graph is navigated and appropriately stored to the graph database.
 Navigation stops at leafs (i.e. objects which have at most attributes of simple type) or when a loop (cycle) in the object graph is detected.
+<br/>You can store multiple domain models in a single database. When you do that, all but the first domain are mapped so that every domain object has an additional label derived from the domain name. That is the default behaviour. If you want to have objects of the first domain also being stored with additional domain name labels, you have to use another factory method to create the `IDomainAccess`.
+```Java
+// create an IDomainAccess
+IDomainAccess domainAccess =
+   DomainAccessFactory.createDomainAccess(dbAccess, domainName, DomainLabelUse.ALWAYS);
+```
+You can store a single domain object or the object graph rooted by this object respectively in a straight forward way.
 ```Java
 Person person = // create a domain object
 // Imagine the person has addresses, friends, parents,
