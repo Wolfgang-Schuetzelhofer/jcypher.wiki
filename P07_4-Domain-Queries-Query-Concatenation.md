@@ -60,7 +60,7 @@ Then you can take one or more domain object(s) to be used as starting point(s) i
 ```Java
 // create a DomainQuery object
 DomainQuery q1 = domainAccess.createQuery();
-// create a DomainObjectMatch for the result of a previous query
+// create a DomainObjectMatch from the result of a previous query
 DomainObjectMatch<Address> m_streetMatch = q1.createMatchFor(m_street);
 		
 // Traverse backwards, start with the address resulting from
@@ -81,7 +81,7 @@ DomainQueryResult result1 = q1.execute();
 // (ordered ascending by firstName).
 List<Person> residents = result1.resultOf(residentsMatch);
 ```
-Note however, that results from one query to be used as starting point(s) of subsequent queries are stored as a list of ids (node ids) in memory. So if one query yields a large number of results, only to be used intermediately to start a subsequent query, this may lead to memory consumption problems.
+Note however, that results from one query to be used as starting point(s) for subsequent queries are stored as a list of ids (node ids) in memory. So if one query yields a large number of results, only to be used intermediately to start a subsequent query, this may lead to memory consumption problems.
 ***
 <table style="width: 100%">
  <tr>
