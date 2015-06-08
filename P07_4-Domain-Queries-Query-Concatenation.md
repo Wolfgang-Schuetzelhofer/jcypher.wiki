@@ -28,6 +28,18 @@ q.WHERE(j_smithMatch.atttribute("firstName")).EQUALS("John");
 DomainObjectMatch<Address> j_smith_AddressesMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses").TO(Address.class);
 ```
+Then you can use the DomainObjectMatch for these addresses 'j_smith_AddressesMatch' as starting point for a subsequent query.
+```Java
+// create a DomainQuery object
+DomainQuery q1 = domainAccess.createQuery();
+// now create a DomainObjectMatch for objects of type Address,
+// which is derived from a DomainObjectMatch of a previous query
+DomainObjectMatch<Address> addressesMatch =
+   q1.createMatchFrom(j_smith_AddressesMatch);
+
+// you can then go on with formulating this query
+// in order to retrieve further domain objects.
+```
 ***
 <table style="width: 100%">
  <tr>
