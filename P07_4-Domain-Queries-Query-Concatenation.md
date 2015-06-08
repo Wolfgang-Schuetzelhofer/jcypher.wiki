@@ -23,7 +23,7 @@ q.WHERE(j_smithMatch.atttribute("firstName")).EQUALS("John");
 		
 // Traverse forward, start with 'John Smith'
 // (j_smithMatch is constraint to match 'John Smith' only),
-// navigate attribute 'pointsOfContact',
+// navigate attribute 'addresses',
 // end matching objects of type Address.
 DomainObjectMatch<Address> j_smith_AddressesMatch =
    q.TRAVERSE_FROM(j_smithMatch).FORTH("addresses").TO(Address.class);
@@ -40,6 +40,48 @@ DomainObjectMatch<Address> addressesMatch =
 // you can then go on with formulating query expressions
 // using the newly created DomainObjectMatch.
 ```
+In another scenario you may have executed the first query from above.
+```Java
+// execute the query
+DomainQueryResult result = q.execute();
+// retrieve the list of matching domain objects
+// (i.e. all addresses of 'John Smith')
+List<Address> j_smith_Addresses = result.resultOf(j_smith_AddressesMatch);
+		
+/**
+ * You can work with the addresses retrieved
+ */
+// with m_street you have a distinct address at hand.
+// In the example provided with 'jcypher_samples'
+// this will be 'Market Street 20'
+Address m_street = j_smith_Addresses.get(0);
+```
+Then you can take one or more domain object(s) to be used as starting point(s) in subsequent queries.
+```Java
+// create a DomainQuery object
+DomainQuery q1 = domainAccess.createQuery();
+// create a DomainObjectMatch for the result of a previous query
+DomainObjectMatch<Address> m_streetMatch = q1.createMatchFor(m_street);
+		
+// Traverse backwards, start with the address resulting from
+// a previous query ('Market Street 20' in this case),
+// navigate backwards via attribute 'addresses',
+// end matching objects of type Person.
+DomainObjectMatch<Person> residentsMatch =
+   q1.TRAVERSE_FROM(m_streetMatch).BACK("addresses")
+      .TO(Person.class);
+// order the result by attribute 'firstName' ascending
+q1.ORDER(residentsMatch).BY("firstName");
+		
+// execute the query
+DomainQueryResult result1 = q1.execute();
+		
+// retrieve the list of matching domain objects.
+// It will contain all residents of 'Market Street 20'
+// (ordered ascending by firstName).
+List<Person> residents = result1.resultOf(residentsMatch);
+```
+Note however, that results from one query to be used as starting point(s) of subsequent queries are stored as a list of ids (node ids) in memory. So if one query yields a large number of results, only to be used intermediately to start a subsequent query, this may lead to memory consumption problems.
 ***
 <table style="width: 100%">
  <tr>
