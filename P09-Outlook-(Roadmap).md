@@ -41,6 +41,12 @@ Note: The comments on future releases only contain the added features with respe
 <tr>
   <td width="150px"><i>FUTURE</i></td>
   <td width="100px">Release 2.7.0</td>
+  <td>- Distinct transaction API (begin, commit, rollback), allowing to perform multiple queries and / or updates within a distinct unit of work.
+  </td>
+</tr>
+<tr>
+  <td width="150px"></td>
+  <td width="100px">Release 2.8.0</td>
   <td>- Generic domain model (a first step to open JCypher for access from different languages and environments).
   </td>
 </tr>
