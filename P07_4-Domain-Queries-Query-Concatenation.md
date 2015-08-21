@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.2 Domain Queries Collection Expressions 2">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Transactions">Next</a></td>
  </tr>
 </table>
 ***
@@ -87,6 +87,6 @@ Note however, that results from one query to be used as starting point(s) for su
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.2 Domain Queries Collection Expressions 2">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Reduce Dependencies">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P08 Transactions">Next</a></td>
  </tr>
 </table>
