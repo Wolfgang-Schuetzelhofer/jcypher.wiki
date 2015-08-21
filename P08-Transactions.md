@@ -7,6 +7,7 @@
 </table>
 ***
 ## Transaction Handling
+By default every database action performed via JCypher, no matter if a **Domain Query** execution, the call of a unit of **DSL Expressions**, or a change of the domain model updating the database via the `IDomainAccess` interface, is performed in a distinct transaction.
 ***
 <table style="width: 100%">
  <tr>
