@@ -6,6 +6,7 @@
  </tr>
 </table>
 ***
+## Transactions
 ***
 <table style="width: 100%">
  <tr>
