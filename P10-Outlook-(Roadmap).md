@@ -33,7 +33,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.6.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.7.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
