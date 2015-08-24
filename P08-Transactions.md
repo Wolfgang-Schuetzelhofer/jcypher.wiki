@@ -19,6 +19,9 @@ ITransaction tx = domainAccess.beginTX();
 After that you can perform any number of database actions. They are performed in the context of this transaction.
 <br/>**Note:**
 <br/>Transactions are thread confined (a transaction is bound to the thread which started the transaction) and can be nested as “flat nested transactions”. Flat nested transactions means that all nested transactions are added to the scope of the top level transaction. A nested transaction can mark the top level transaction for rollback, meaning the entire transaction will be rolled back. To only rollback changes made in a nested transaction is not possible.
+
+A transaction is closed by calling `close()` on the transaction. Depending on the failure state of the transaction it is either committed or rolled back. As long as you have never called `failure()` on the transaction after it was started, the transaction will stay in success state and be committed on close.
+<br/>As soon as you call `failure()` on a transaction, it moves to failure state and will be rolled back on close. Once you have called `failure()`, you can do nothing to bring the transaction back to success state.
 ***
 <table style="width: 100%">
  <tr>
