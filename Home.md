@@ -37,7 +37,7 @@
 
 **JCypher 2.6.0** works with **Neo4j 2.2.2**. What you need to consider if you want to access Neo4j databases prior to 2.2.2, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02-Getting-Started) section of this documentation.
 
-**Release 2.6.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation. JCypher 2.6.0 works with Neo4j 2.2.2 and supports basic authentication and authorization.
+**Release 2.7.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation. Support for Neo4j 2.2.2 including basic authentication and authorization.
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Outlook (Roadmap)).
 
 There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
