@@ -32,6 +32,7 @@ props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
 props.setProperty(DBProperties.DATABASE_DIR, "C:/NEO4J_DBS/01");
 
 /*** additional properties for in memory and embedded db access ********/
+/*** an excerpt from class DBProperties ********************************/
 /** OPTIONAL  e.g. "512M" */
 public static final String PAGECACHE_MEMORY = "pagecache_memory";
 /** OPTIONAL  e.g. "60" */
