@@ -17,7 +17,7 @@ and you specify which database to access (the location of the database) by means
 The root package for database access related classes (at this level of abstraction) is `iot.jcypher.database`.
 ```Java
 // properties for remote access and for embedded access
-// (no properties needed for in memory access)
+// (additional properties for in memory and embedded access are optional)
 Properties props = new Properties();
 
 /** Note: You can put properties for different types of database access
@@ -30,7 +30,16 @@ props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
 
 // properties for embedded access
 props.setProperty(DBProperties.DATABASE_DIR, "C:/NEO4J_DBS/01");
-		
+
+/*** additional properties for in memory and embedded db access ********/
+/** OPTIONAL  e.g. "512M" */
+public static final String PAGECACHE_MEMORY = "pagecache_memory";
+/** OPTIONAL  e.g. "60" */
+public static final String STRING_BLOCK_SIZE = "string_block_size";
+/** OPTIONAL  e.g. "300" */
+public static final String ARRAY_BLOCK_SIZE = "array_block_size";
+	
+// create an IDBAccess instance	
 IDBAccess remote =
    DBAccessFactory.createDBAccess(DBType.REMOTE, props);
 IDBAccess embedded =
