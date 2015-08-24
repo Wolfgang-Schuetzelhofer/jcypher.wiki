@@ -11,7 +11,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 2.6.0</td>
+  <td width="100px">Release 2.7.0</td>
   <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -26,6 +26,7 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Improved support for multiple domains in a single database.
 <br/>- Domain Query Concatenation.
 <br/>- Supports Neo4j 2.2.2 including basic authentication and authorization.
+<br/>- Transaction API.
 </td>
  </tr>
 </table>
@@ -40,19 +41,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 2.7.0</td>
-  <td>- Distinct transaction API (begin, commit, rollback), allowing to perform multiple queries and / or updates within a distinct unit of work.
-  </td>
-</tr>
-<tr>
-  <td width="150px"></td>
-  <td width="100px">Release 2.8.0</td>
+  <td width="100px">Release 3.0.0</td>
   <td>- Generic domain model (a first step to open JCypher for access from different languages and environments).
+<br/>This will be a major release.
   </td>
 </tr>
 <tr>
   <td width="150px"></td>
-  <td width="100px">Release 2.X.0</td>
+  <td width="100px">Release 3.X.0</td>
   <td>- New features as required from developing new scenarios.
 <br/>- Improvement of non-functional aspects (concurrency, performance, scalability, ...)
 </td>
@@ -62,9 +58,16 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 2.6.0</td>
+  <td>Features:
+<br/>- All features of Release 2.5.0 plus support for Neo4j 2.2.2 including basic authentication and authorization.
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 2.5.0</td>
   <td>Features:
-<br/>- All features of Release 2.4.0 plus Domain Query Conctaenation.
+<br/>- All features of Release 2.4.0 plus Domain Query Concatenation.
 </td>
 </tr>
 <tr>
