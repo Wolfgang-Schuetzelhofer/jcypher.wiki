@@ -22,6 +22,29 @@ After that you can perform any number of database actions. They are performed in
 
 A transaction is closed by calling `close()` on the transaction. Depending on the failure state of the transaction it is either committed or rolled back. As long as you have never called `failure()` on the transaction after it was started, the transaction will stay in success state and be committed on close.
 <br/>As soon as you call `failure()` on a transaction, it moves to failure state and will be rolled back on close. Once you have called `failure()`, you can do nothing to bring the transaction back to success state.
+```Java
+// add database actions
+   :
+
+// close the transaction;
+// it will be committed, because it was not marked as failed
+List<JcError> errors = tx.close();
+```
+Roll back a transaction:
+```Java
+// begin a transaction (a unit of work)
+ITransaction tx = domainAccess.beginTX();
+
+// add database actions
+   :
+
+// mark the transaction as failed
+tx.failure();
+
+// close the transaction;
+// it will be rolled back, because it was marked as failed
+List<JcError> errors = tx.close();
+```
 ***
 <table style="width: 100%">
  <tr>
