@@ -12,7 +12,7 @@
 <dependency>
   <groupId>net.iot-solutions.graphdb</groupId>
    <artifactId>jcypher</artifactId>
-   <version>2.6.0</version>
+   <version>2.7.0</version>
 </dependency>
 ```
 You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [2.5.0](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.5.0)) from there), or you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
