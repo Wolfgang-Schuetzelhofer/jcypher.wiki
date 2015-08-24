@@ -9,7 +9,7 @@
 ## Transaction Handling
 By default every database action performed via JCypher, no matter if a **Domain Query** execution, the call of a unit of **DSL Expressions**, or a change of the domain model updating the database via the `IDomainAccess` interface, is performed in a discrete transaction.
 
-Since release 2.7.0 JCypher provides a distinct transaction API.
+Since release 2.7.0 JCypher provides a distinct transaction API. You can handcraft an arbitrary number of database actions into a single unit of work. This unit of work can then be committed or rolled back in an atomic (all or nothing) kind of way.
 ***
 <table style="width: 100%">
  <tr>
