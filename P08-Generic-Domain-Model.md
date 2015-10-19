@@ -243,6 +243,18 @@ aPerson.setFieldValue("birthDate", birthDate);
 aPerson.setFieldValue("subjectType", subjectTypes.getEnumValue("NAT_PERSON"));
 aPerson.addListFieldValue("pointsOfContact", anAddress);
 ```
+You can then use IGenericDomainAccess to store generic domain objects to the graph database.
+```Java
+// Instantiate an IGenericDomainAccess
+IGenericDomainAccess genricDomainAccess =
+   DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
+
+// now store the newly created person
+List<JcError> errors = genricDomainAccess.store(aPerson);
+if (errors.size() > 0) {
+   // do something in case of errors
+}
+```
 ***
 <table style="width: 100%">
  <tr>
