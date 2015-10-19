@@ -74,7 +74,7 @@ List<DomainObject> j_smith_Addresses = result.resultOf(j_smith_AddressesMatch);
 ```
 One difference: A traversal expression ends in TO_GENERIC(..) instead of TO(..). This is because you specify the resulting type name instead of the type itself (remember that you normally don't have the domain object classes on your classpath when working with a generic model).
 ### Classes of the Generic Domain Model
-`DomainObject` represents objects of the generic domain model. It provides methods to access the fields of the domain object like
+`DomainObject` represents objects of the generic domain model. It provides methods to access the fields of the domain object like:
 ```Java
 /**
 * Get a field (attribute) value
