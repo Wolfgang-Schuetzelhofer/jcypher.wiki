@@ -202,6 +202,18 @@ DOType personType = personTypeBuilder.build();
 ```
 ### Retrieve types from a loaded Generic Domain Model
 Alternatively you can retrieve existing types from a generic domain model which was loaded from a graph database.
+```Java
+// Instantiate an IGenericDomainAccess
+IGenericDomainAccess genricDomainAccess =
+   DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
+		
+// retrieve an existing type
+DOType doType =
+   genricDomainAccess.getDomainObjectType("genericdomain.people.model.Person");
+```
+If you don't know a valid type name, you can consult the `DomainInformation`.
+```Java
+```
 ***
 <table style="width: 100%">
  <tr>
