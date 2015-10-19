@@ -113,6 +113,24 @@ Given you have a `DomainObject` 'j_smith' which you have retrieved by a query. (
 // ask the type of a generic domain object
 DOType doType = j_smith.getDomainObjectType();
 ```
+You can ask the domain object type (`DOType`) which kind of type it is.
+```Java
+// ask which kind of type the given type is
+Kind kind = doType.getKind();
+
+// Kind is an enum
+public enum Kind {
+ CLASS, ABSTRACT_CLASS, INTERFACE, ENUM
+}
+```
+You can ask the domain object type for it's super type and for the interfaces it implements.
+```Java
+// ask the type for it's super type
+DOType sType = doType.getSuperType();
+
+// ask the type for interfaces it implements
+List<DOType> interfaces = doType.getInterfaces();
+```
 ***
 <table style="width: 100%">
  <tr>
