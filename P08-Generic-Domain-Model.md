@@ -39,6 +39,8 @@ List<DomainObject> domainObjects =
 ```
 `DomainObject` represents an object of the generic model. We will have a closer look at the classes which make up the generic domain model later on.
 
+You also can perform domain queries which return a generic model. The queries are formulated in the same way you have already seen in the previous chapters about 'Domain Queries'.
+
 ***
 <table style="width: 100%">
  <tr>
