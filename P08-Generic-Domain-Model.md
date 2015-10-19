@@ -213,6 +213,11 @@ DOType doType =
 ```
 If you don't know a valid type name, you can consult the `DomainInformation`.
 ```Java
+// Create a DomainInformation object for a certain domain.
+DomainInformation di = DomainInformation.forDomain(dbAccess, domainName);
+				
+// Answer a list of names of DomainObjectTypes stored in the domain graph
+List<String> typeNames = di.getDomainObjectTypeNames();
 ```
 ***
 <table style="width: 100%">
