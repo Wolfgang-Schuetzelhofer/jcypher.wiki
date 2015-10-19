@@ -216,8 +216,29 @@ If you don't know a valid type name, you can consult the `DomainInformation`.
 // Create a DomainInformation object for a certain domain.
 DomainInformation di = DomainInformation.forDomain(dbAccess, domainName);
 				
-// Answer a list of names of DomainObjectTypes stored in the domain graph
+// Answer a list of names of DomainObjectTypes stored in the domain
 List<String> typeNames = di.getDomainObjectTypeNames();
+```
+### Instantiate a Generic Domain Object
+Having either retrieved or constructed generic domain object types (`DOType`), you can instantiate one or more generic domain objects (`DomainObject`) and fill their fields appropriately.
+```Java
+DOType addressType = ...;
+DOType personType = ...;
+
+// instantiate an address and set field values
+DomainObject anAddress = new DomainObject(addressType);
+anAddress.setFieldValue("street", "Market Street");
+anAddress.setFieldValue("number", 42);
+		
+// instantiate a person and set field values
+DomainObject aPerson = new DomainObject(personType);
+aPerson.setFieldValue("firstName", "Maxwell");
+aPerson.setFieldValue("lastName", "Smart");
+GregorianCalendar cal = new GregorianCalendar(1940, 0, 22);
+Date birthDate = cal.getTime();
+aPerson.setFieldValue("birthDate", birthDate);
+aPerson.setFieldValue("subjectType", subjectTypes.getEnumValue("NAT_PERSON"));
+aPerson.addListFieldValue("pointsOfContact", anAddress);
 ```
 ***
 <table style="width: 100%">
