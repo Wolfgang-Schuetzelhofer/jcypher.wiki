@@ -40,6 +40,38 @@ List<DomainObject> domainObjects =
 `DomainObject` represents an object of the generic model. We will have a closer look at the classes which make up the generic domain model later on.
 
 You also can perform domain queries which return a generic model. The queries are formulated in the same way you have already seen in the previous chapters about 'Domain Queries'.
+```Java
+// Instantiate an IGenericDomainAccess
+IGenericDomainAccess genricDomainAccess =
+   DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
+		
+// create a DomainQuery object
+GDomainQuery q = genricDomainAccess.createQuery();
+		
+// create a DomainObjectMatch for objects of type Person
+DomainObjectMatch<DomainObject> j_smithMatch =
+   q.createMatch("genericdomain.people.model.Person");
+
+// Constrain the set of Persons to contain
+// 'John Smith' only
+q.WHERE(j_smithMatch.atttribute("lastName")).EQUALS("Smith");
+q.WHERE(j_smithMatch.atttribute("firstName")).EQUALS("John");
+		
+// Traverse forward, start with 'John Smith'
+// (j_smithMatch is constraint to match 'John Smith' only),
+// navigate attribute 'pointsOfContact',
+// end matching objects of type Address.
+DomainObjectMatch<DomainObject> j_smith_AddressesMatch =
+   q.TRAVERSE_FROM(j_smithMatch).FORTH("pointsOfContact")
+      .TO_GENERIC("genericdomain.people.model.Address");
+		
+// execute the query
+DomainQueryResult result = q.execute();
+
+// retrieve the list of matching domain objects
+// (i.e. all addresses of 'John Smith')
+List<DomainObject> j_smith_Addresses = result.resultOf(j_smith_AddressesMatch);
+```
 
 ***
 <table style="width: 100%">
