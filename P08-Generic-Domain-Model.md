@@ -14,6 +14,7 @@ Here are some scenarios, which would highly profit from such a dynamic domain mo
 * Tools for accessing domain graphs usually want to explore a domain graph or a domain model in a reflective kind of way. They want to be able to explore without having access to the domain model's classes.
 * If you have access to a graph database with a stored domain graph, but you don't have access to the domain model classes, you still want to be able to work with the domain graph or the domain model respectively.
 * If you want to open JCypher for access from other languages and / or for remote access e.g. via a REST-API.
+
 ***
 <table style="width: 100%">
  <tr>
