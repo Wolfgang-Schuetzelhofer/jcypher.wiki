@@ -131,6 +131,21 @@ DOType sType = doType.getSuperType();
 // ask the type for interfaces it implements
 List<DOType> interfaces = doType.getInterfaces();
 ```
+You can ask the domain object type for it's fields or simple for the names of it's fields.
+```Java
+// ask the type for it's declared fields.
+List<DOField> declaredFields = doType.getDeclaredFields();
+		
+// ask the type for all it's fields (including those declared by super types).
+List<DOField> allFields = doType.getDeclaredFields();
+
+// ask the type for the names it's declared fields.
+List<String> declaredFieldNames = doType.getDeclaredFieldNames();
+				
+// ask the type for all it's fields names
+// (including those fields declared by super types).
+List<String> allFieldNames = doType.getDeclaredFieldNames();
+```
 ***
 <table style="width: 100%">
  <tr>
