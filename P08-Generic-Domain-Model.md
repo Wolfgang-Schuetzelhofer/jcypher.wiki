@@ -225,6 +225,9 @@ Having either retrieved or constructed generic domain object types (`DOType`), y
 DOType addressType = ...;
 DOType personType = ...;
 
+// that's an enum, see above
+DOType subjectTypes = ...;
+
 // instantiate an address and set field values
 DomainObject anAddress = new DomainObject(addressType);
 anAddress.setFieldValue("street", "Market Street");
