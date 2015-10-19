@@ -161,16 +161,20 @@ Then you can ask the `DOTypeBuilderFactory` to create one of three available bui
 <br/>The following code snippet shows how to dynamically construct a domain model which is very similar to the [PEOPLE-DOMAIN model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png) (or to a subset of that model) used in the [JCypher Samples Project](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki).
 ```Java
 // Construct the domain model
+
+// Construct the enum SubjectTypes
 DOEnumBuilder subjectTypesBuilder =
    tpf.createEnumBuilder("mydomain.model.SubjectTypes");
 subjectTypesBuilder.addEnumValue("NAT_PERSON");
 subjectTypesBuilder.addEnumValue("JUR_PERSON");
 DOType subjectTypes = subjectTypesBuilder.build();
 		
+// Construct the interface PointOfContact
 DOInterfaceBuilder pointOfContactBuilder =
    tpf.createInterfaceBuilder("mydomain.model.PointOfContact");
 DOType pointOfContact = pointOfContactBuilder.build();
-		
+	
+// Construct the class Address which implements PointOfContact	
 DOClassBuilder addressBuilder =
    tpf.createClassBuilder("mydomain.model.Address");
 addressBuilder.addInterface(pointOfContact);
@@ -178,6 +182,7 @@ addressBuilder.addField("street", String.class.getName());
 addressBuilder.addField("number", int.class.getName());
 DOType addressType = addressBuilder.build();
 		
+// Construct the abstract class Subject
 DOClassBuilder subjectTypeBuilder =
    tpf.createClassBuilder("mydomain.model.Subject");
 subjectTypeBuilder.setAbstract();
@@ -185,6 +190,7 @@ subjectTypeBuilder.addField("subjectType", subjectTypes.getName());
 subjectTypeBuilder.addListField("pointsOfContact", "mydomain.model.PointOfContact");
 DOType subject = subjectTypeBuilder.build();
 		
+// Construct the class Person as a subclass of Subject
 DOClassBuilder personTypeBuilder =
    tpf.createClassBuilder("mydomain.model.Person");
 personTypeBuilder.addField("firstName", String.class.getName());
