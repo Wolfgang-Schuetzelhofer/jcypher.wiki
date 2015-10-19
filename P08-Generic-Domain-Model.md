@@ -137,14 +137,14 @@ You can ask the domain object type for it's fields or simply for the names of it
 List<DOField> declaredFields = doType.getDeclaredFields();
 		
 // ask the type for all it's fields (including those declared by super types).
-List<DOField> allFields = doType.getDeclaredFields();
+List<DOField> allFields = doType.getFields();
 
-// ask the type for the names it's declared fields.
+// ask the type for the names of it's declared fields.
 List<String> declaredFieldNames = doType.getDeclaredFieldNames();
 				
 // ask the type for all it's fields names
 // (including those fields declared by super types).
-List<String> allFieldNames = doType.getDeclaredFieldNames();
+List<String> allFieldNames = doType.getFieldNames();
 ```
 You can retrieve a couple more informations from a domain object type (`DOType`). If you have asked a domain object type for it's fields, you can retrieve field specific information from those `DOField` objects.
 ### Dynamically Construct your own Domain Model
