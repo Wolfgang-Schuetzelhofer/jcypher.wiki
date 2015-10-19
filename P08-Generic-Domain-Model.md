@@ -73,7 +73,39 @@ DomainQueryResult result = q.execute();
 List<DomainObject> j_smith_Addresses = result.resultOf(j_smith_AddressesMatch);
 ```
 There is only one minor difference: A traversal expression ends in TO_GENERIC(..) instead of TO(..). This is because you specify the resulting type name instead of the type itself (remember that you normally don't have the domain object classes on your classpath when working with a generic model).
+### Classes of the Generic Domain Model
+`DomainObject` represents objects of the generic domain model. It provides methods to access the fields of the domain object like
+```Java
+/**
+* Get a field (attribute) value
+* @param fieldName
+* @return
+*/
+public Object getFieldValue(String fieldName)
 
+/**
+* Set a field (attribute) value
+* @param fieldName
+* @param value
+*/
+public void setFieldValue(String fieldName, Object value)
+
+/**
+* if the field is a list or array, answer the value at the given index.
+* @param fieldName
+* @param index
+* @return
+*/
+public Object getListFieldValue(String fieldName, int index)
+
+/**
+* Add a value to a list or array field
+* @param fieldName
+* @param value
+*/
+public void addListFieldValue(String fieldName, Object value)
+```
+to mention only a few. You will find a couple more accessor methods (you can look at the JavaDoc, the source code, or if using a Java IDE you of course will see all the additional methods).
 ***
 <table style="width: 100%">
  <tr>
