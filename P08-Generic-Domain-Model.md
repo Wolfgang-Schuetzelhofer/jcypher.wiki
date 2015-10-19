@@ -157,7 +157,7 @@ IGenericDomainAccess genricDomainAccess =
 // create a type builder factory
 DOTypeBuilderFactory tpf = genricDomainAccess.getTypeBuilderFactory();
 ```
-Then you can ask the `DOTypeBuilderFactory` to create one of three available builders, depending on what kind of type you are going to build: A `DOClassBuilder` (for constructing concrete and abstract classes), a `DOInterfaceBuilder` (for constructing interfaces), or a `DOEnumBuilder` (for constructing enums).
+Then you can ask the `DOTypeBuilderFactory` to create one of three available builders, depending on what kind of type you are going to build: A `DOClassBuilder` (for constructing concrete and abstract classes), a `DOInterfaceBuilder` (for constructing interfaces), or a `DOEnumBuilder` (for constructing enums). If you are finished specifying a type by means of a builder you simply call build() on that builder which will answer the appropriate domain object type (`DOType`).
 <br/>The following code snippet shows how to dynamically construct a domain model which is very similar to the [PEOPLE-DOMAIN model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png) (or to a subset of that model) used in the [JCypher Samples Project](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki).
 ```Java
 // Construct the domain model
