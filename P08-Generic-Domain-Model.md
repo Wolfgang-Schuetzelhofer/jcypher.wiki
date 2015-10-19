@@ -26,12 +26,14 @@ String domainName = "PEOPLE-DOMAIN";
 IGenericDomainAccess domainAccess =
    DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
 ```
-IGenericDomainAccess provides the same functionality as IDomainAcces but works on the 'generic domain model'. The code snippet below demonstrates how to retrieve domain objects by type.
+`IGenericDomainAccess` provides the same functionality as `IDomainAcces` but works on the 'generic domain model'. The code snippet below demonstrates how to retrieve domain objects by type.
 ```Java
 // You need to specify the fully qualified type name
 // Note: You cannot specify the type directly.
 // (Normally you don't have the domain object classes on your classpath
-// when working with a generic domain model)
+// when working with a generic domain model).
+// A list of 'DomainObject' instances is returned.
+// 'DomainObject' represents an object of the generic model.
 List<DomainObject> domainObjects =
    genricDomainAccess.loadByType("genericdomain.people.model.Person", -1, 0, -1);
 ```
