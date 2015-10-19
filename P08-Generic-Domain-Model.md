@@ -108,7 +108,7 @@ public void addListFieldValue(String fieldName, Object value)
 to mention only a few. You will find a couple more accessor methods (you can look at the JavaDoc, the source code, or if using a Java IDE you usually will see all the additional methods).
 
 You can ask a `DomainObject` for it's type (like you can ask a normal Java Object for it's class).
-Given you have a `DomainObject` 'j_smith' which you have retrieved by a query. (For this sampl 'j_smith' shall represent a `Person`).
+Given you have a `DomainObject` 'j_smith' which you have retrieved by a query:
 ```Java
 // ask the type of a generic domain object
 DOType doType = j_smith.getDomainObjectType();
