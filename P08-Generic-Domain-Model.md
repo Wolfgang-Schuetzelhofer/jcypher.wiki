@@ -158,7 +158,41 @@ IGenericDomainAccess genricDomainAccess =
 DOTypeBuilderFactory tpf = genricDomainAccess.getTypeBuilderFactory();
 ```
 Then you can ask the `DOTypeBuilderFactory` to create one of three available builders, depending on what kind of type you are going to build: A `DOClassBuilder` (for constructing concrete and abstract classes), a `DOInterfaceBuilder` (for constructing interfaces), or a `DOEnumBuilder` (for constructing enums).
-<br/>The following code snippet shows how to dynamically construct a domain model which is very similar to the [PEOPLE-DOMAIN model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png) (or to a subset of that model) used in the [JCypher Samples Project](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki)
+<br/>The following code snippet shows how to dynamically construct a domain model which is very similar to the [PEOPLE-DOMAIN model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png) (or to a subset of that model) used in the [JCypher Samples Project](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki).
+```Java
+// Construct the domain model
+DOEnumBuilder subjectTypesBuilder =
+   tpf.createEnumBuilder("mydomain.model.SubjectTypes");
+subjectTypesBuilder.addEnumValue("NAT_PERSON");
+subjectTypesBuilder.addEnumValue("JUR_PERSON");
+DOType subjectTypes = subjectTypesBuilder.build();
+		
+DOInterfaceBuilder pointOfContactBuilder =
+   tpf.createInterfaceBuilder("mydomain.model.PointOfContact");
+DOType pointOfContact = pointOfContactBuilder.build();
+		
+DOClassBuilder addressBuilder =
+   tpf.createClassBuilder("mydomain.model.Address");
+addressBuilder.addInterface(pointOfContact);
+addressBuilder.addField("street", String.class.getName());
+addressBuilder.addField("number", int.class.getName());
+DOType addressType = addressBuilder.build();
+		
+DOClassBuilder subjectTypeBuilder =
+   tpf.createClassBuilder("mydomain.model.Subject");
+subjectTypeBuilder.setAbstract();
+subjectTypeBuilder.addField("subjectType", subjectTypes.getName());
+subjectTypeBuilder.addListField("pointsOfContact", "mydomain.model.PointOfContact");
+DOType subject = subjectTypeBuilder.build();
+		
+DOClassBuilder personTypeBuilder =
+   tpf.createClassBuilder("mydomain.model.Person");
+personTypeBuilder.addField("firstName", String.class.getName());
+personTypeBuilder.addField("lastName", String.class.getName());
+personTypeBuilder.addField("birthDate", Date.class.getName());
+personTypeBuilder.setSuperType(subject);
+DOType personType = personTypeBuilder.build();
+```
 ***
 <table style="width: 100%">
  <tr>
