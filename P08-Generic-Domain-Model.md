@@ -37,6 +37,7 @@ IGenericDomainAccess domainAccess =
 List<DomainObject> domainObjects =
    genricDomainAccess.loadByType("genericdomain.people.model.Person", -1, 0, -1);
 ```
+`DomainObject` represents an object of the generic model. We will have a closer look at the classes which make up the generic domain model later on.
 
 ***
 <table style="width: 100%">
