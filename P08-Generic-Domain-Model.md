@@ -16,6 +16,16 @@ Here are some scenarios, which would highly profit from such a generic domain mo
 * If you want to open JCypher for access from other languages and / or for remote access e.g. via a REST-API.
 
 In order to work with generic domain models, JCypher provides a 'sibling interface' to `IDomainAccess` named `IGenericDomainAccess`. Instances of this interface can be retrieved by additional methods in `DomainAccessFactory`.
+```Java
+IDBAccess dbAccess = // create an IDBAccess
+
+// a domain name is required and must be unique within a database
+String domainName = "PEOPLE-DOMAIN";
+
+// create an IDomainAccess
+IGenericDomainAccess domainAccess =
+   DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
+```
 
 ***
 <table style="width: 100%">
