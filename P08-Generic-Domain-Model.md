@@ -200,6 +200,8 @@ personTypeBuilder.addField("birthDate", Date.class.getName());
 personTypeBuilder.setSuperType(subject);
 DOType personType = personTypeBuilder.build();
 ```
+### Retrieve types from a loaded Generic Domain Model
+Alternatively you can retrieve existing types from a generic domain model which was loaded from a graph database.
 ***
 <table style="width: 100%">
  <tr>
