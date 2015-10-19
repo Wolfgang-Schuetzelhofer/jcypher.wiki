@@ -187,7 +187,8 @@ DOClassBuilder subjectTypeBuilder =
    tpf.createClassBuilder("mydomain.model.Subject");
 subjectTypeBuilder.setAbstract();
 subjectTypeBuilder.addField("subjectType", subjectTypes.getName());
-subjectTypeBuilder.addListField("pointsOfContact", "mydomain.model.PointOfContact");
+subjectTypeBuilder.addListField("pointsOfContact",
+   "mydomain.model.PointOfContact");
 DOType subject = subjectTypeBuilder.build();
 		
 // Construct the class Person as a subclass of Subject
