@@ -158,6 +158,7 @@ IGenericDomainAccess genricDomainAccess =
 DOTypeBuilderFactory tpf = genricDomainAccess.getTypeBuilderFactory();
 ```
 Then you can ask the `DOTypeBuilderFactory` to create one of three available builders, depending on what kind of type you are going to build: A `DOClassBuilder` (for constructing concrete and abstract classes), a `DOInterfaceBuilder` (for constructing interfaces), or a `DOEnumBuilder` (for constructing enums).
+<br/>The following code snippet shows how to dynamically construct a domain model which is very similar to the model (or to a subset of the model) used in the [JCypher Samples Project](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki)
 ***
 <table style="width: 100%">
  <tr>
