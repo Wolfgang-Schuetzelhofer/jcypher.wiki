@@ -150,6 +150,9 @@ di = DomainInformation.forDomain(dbAccess, domainName);
 // in the domain
 List<DomainObjectType> types = di.getDomainObjectTypes();
 
+// you can also retrieve a list of names of DomainObjectTypes
+List<String> typeNames = di.getDomainObjectTypeNames();
+
 DomainObjectType type = types.get(0);
 
 // You can ask a DomainObjectType for its type name
