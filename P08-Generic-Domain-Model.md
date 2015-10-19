@@ -8,6 +8,12 @@
 ***
 ## Generic Domain Model
 ## (In preparation for JCypher Release 3.0.0)
+The domain model, i.e. the model of a domain graph (graph of Java objects) which is stored to / retrieved from a Neo4j graph database by means of JCypher 'Domain Mapping' or JCypher 'Domain Queries' respectively, is specified by those object's classes.
+<br/>If you don't have access to these Java classes, a generic- (or maybe better a dynamic-) domain model comes in handy. 
+Here are some scenarios, which would highly profit from such a dynamic domain model:
+* Tools for accessing domain graphs usually want to explore a domain graph or a domain model in a reflective kind of way. They want to be able to explore without having access to the domain model's classes.
+* If you have access to a graph database with a stored domain graph, but you don't have access to the domain model classes, you still want to be able to work with the domain graph or the domain model respectively.
+* If you want to open JCypher for access from other languages and / or for remote access e.g. via a REST-API.
 ***
 <table style="width: 100%">
  <tr>
