@@ -148,7 +148,16 @@ List<String> allFieldNames = doType.getDeclaredFieldNames();
 ```
 You can retrieve a couple more informations from a domain object type (`DOType`). If you have asked a domain object type for it's fields, you can retrieve field specific information from those `DOField` objects.
 ### Dynamically Construct your own Domain Model
-You not only can explore or modify a domain object (get / set field values) and explore it's structure by means of DOType and DOField, but you also can dynamically construct your own generic domain model.
+You not only can explore or modify a domain object (get / set field values) and explore it's structure by means of `DOType` and `DOField`, but you also can dynamically construct your own generic domain model. You start with retrieving a `DOTypeBuilderFactory`.
+```Java
+// Instantiate an IGenericDomainAccess
+IGenericDomainAccess genricDomainAccess =
+   DomainAccessFactory.createGenericDomainAccess(dbAccess, domainName);
+		
+// create a type builder factory
+DOTypeBuilderFactory tpf = genricDomainAccess.getTypeBuilderFactory();
+```
+Then you can ask the `DOTypeBuilderFactory` to create one of three available builders, depending on what kind of type you are going to build: A `DOClassBuilder` (for constructing concrete and abstract classes), a `DOInterfaceBuilder` (for constructing interfaces), or a `DOEnumBuilder` (for constructing enums).
 ***
 <table style="width: 100%">
  <tr>
