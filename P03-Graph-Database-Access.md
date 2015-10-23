@@ -3,6 +3,8 @@
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P02 Getting Started">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P04 Query DSL Expressions">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
 
@@ -64,5 +66,7 @@ IDBAccess remote =
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P02 Getting Started">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P04 Query DSL Expressions">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
