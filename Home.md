@@ -3,9 +3,9 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>2.7.1</td>
+  <td>3.0.0</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.7.1">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.0.0">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
@@ -13,8 +13,8 @@
   <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned:<br/><b><u>October 2015</u></b></td>
-  <td>3.0.0</td>
+  <td>Upcoming Release, planned:<br/><b><u>November 2015</u></b></td>
+  <td>3.1.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P10 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
  <tr>
@@ -35,9 +35,9 @@
 
 * Additionally, JCypher provides [**database access in a uniform way**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P03-Graph-Database-Access) to remote as well as to embedded databases (including in-memory databases).
 
-**JCypher 2.7.1** works with **Neo4j 2.2.2** (support for Neo4j 2.2.2 started with release 2.6.0). What you need to consider if you want to access Neo4j databases prior to 2.2.2, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02-Getting-Started) section of this documentation.
+**JCypher 3.0.0** was developed and works with **Neo4j 2.2.2** (support for Neo4j 2.2.2 started with release 2.6.0). What you need to consider if you want to access Neo4j databases prior to 2.2.2, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02-Getting-Started) section of this documentation.
 
-**Release 2.7.1** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation. Support for Neo4j 2.2.2 including basic authentication and authorization.
+**Release 3.0.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation; Support for Neo4j 2.2.2 including basic authentication and authorization; Transaction API; Generic Domain Model
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P11 Outlook (Roadmap)).
 
 There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
