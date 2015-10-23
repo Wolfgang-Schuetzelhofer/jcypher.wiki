@@ -3,6 +3,8 @@
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_4 Domain Queries Query Concatenation">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Transactions">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
 ***
@@ -264,5 +266,7 @@ if (errors.size() > 0) {
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_4 Domain Queries Query Concatenation">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P09 Transactions">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
