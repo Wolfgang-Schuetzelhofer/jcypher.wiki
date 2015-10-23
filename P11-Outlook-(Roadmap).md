@@ -11,9 +11,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 2.7.1</td>
-  <td>Fixes: please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
-<br/>Features: Same as release 2.7.0
+  <td width="100px">Release 3.0.0</td>
+  <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
 <br/>- Query-DSL
@@ -28,13 +27,14 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Domain Query Concatenation.
 <br/>- Supports Neo4j 2.2.2 including basic authentication and authorization.
 <br/>- Transaction API.
+<br/>- Generic Domain Model.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/2.7.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.0.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -42,9 +42,9 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 3.0.0</td>
-  <td>- Generic domain model (a first step to open JCypher for access from different languages and environments).
-<br/>This will be a major release.
+  <td width="100px">Release 3.1.0</td>
+  <td>- Concurrency support for multithreaded domain access from a single client.
+<br/>- Concurrency support for multi client access to the graph database.
   </td>
 </tr>
 <tr>
@@ -59,6 +59,13 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 2.7.1</td>
+  <td>Features:
+<br/>- Same features and usage as 2.7.0 + bug fixes. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 2.7.0</td>
   <td>Features:
 <br/>- All features of Release 2.6.0 plus Transaction API.
