@@ -3,6 +3,8 @@
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P04 Query DSL Expressions">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P06 Domain Mapping">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
 ***
@@ -96,5 +98,7 @@ if (!errors.isEmpty())
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P04 Query DSL Expressions">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P06 Domain Mapping">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
