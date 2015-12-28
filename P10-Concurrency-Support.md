@@ -9,4 +9,5 @@
 </table>
 ***
 ## Concurrency Support
+## (under development, will be released with JCypher 3.1.0)
 By default
