@@ -17,7 +17,7 @@ When multiple clients try to concurrently write data to the database, you have t
 Imagine you have two database clients.
 Client 1 reads data from the db, client 2 reads data from the db.
 Next client 1 modifies data in the db and after that client 2 tries to modify the same data.
-JCypher, by means of optimistic locking, will detect the conflict and will avoid that client 2 stores the data and possibly leave inconsistent data in the database.
+JCypher, by means of optimistic locking, will detect the conflict and will avoid that client 2 stores the data and possibly leaves inconsistent data in the database.
 Instead client two will return an error (an optimistic locking error).
 Internally JCypher uses version information on every node and relation to provide optimistic locking.
 
