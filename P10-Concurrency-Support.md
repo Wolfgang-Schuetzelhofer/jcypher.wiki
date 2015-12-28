@@ -8,8 +8,8 @@
  </tr>
 </table>
 ***
-## Concurrency Support
-## (under development, will be released with JCypher 3.1.0)
+## Concurrency Support (will be released with JCypher 3.1.0)
+### Consistency on Writing Data
 When multiple clients access a database concurrently, you need mechanisms to ensure data consistency.
 When multiple clients try to concurrently write data to the database, you have to avoid that inconsistent data are being stored in the database.
 <br/>In order to ascertain consistent data in the graph database, JCypher provides a mechanism called **optimistic locking**.
@@ -34,6 +34,8 @@ IGenericDomainAccess gda = DomainAccessFactory
 Graph g = Graph.create(dbAccess)
    .setLockingStrategy(Locking.OPTIMISTIC)
 ```
+### Currentness on Reading Data
+If you read data by performing a domain query against a graph database, in the time between creating an IDomainAccess (or an IGenericDomainAccess) and between performing the query, another client may not only have modified the data you are querying (which is no real issue for data currentness), but it may have changed (extended) the underlying domain model (e.g. by storing instances of a domain class which was not stored previously). Note: The meta information, i.e. the information about the stored domain model, is expanded dynamically as new domain objects are stored.
 ***
 <table style="width: 100%">
  <tr>
