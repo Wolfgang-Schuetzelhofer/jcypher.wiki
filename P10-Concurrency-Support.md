@@ -20,6 +20,20 @@ Next client 1 modifies data in the db and after that client 2 tries to modify th
 JCypher, by means of optimistic locking, will detect the conflict and will avoid that client 2 stores the data and possibly leave inconsistent data in the database.
 Instead client two will return an error (an optimistic locking error).
 Internally JCypher uses version information on every node and relation to provide optimistic locking.
+
+By default, optimistic locking is switched off. You can activate optimistic locking by setting a locking strategy on either an `IDomainAccess` (or an `IGenericDomainAccess`) when working with complex domain models, or on a `Graph` (`iot.jcypher.graph.Graph`), when working at the level of the generic graph model respectively.
+```Java
+IDomainAccess da = DomainAccessFactory
+   .createDomainAccess(dbAccess,domainName)
+      .setLockingStrategy(Locking.OPTIMISTIC);
+
+IGenericDomainAccess gda = DomainAccessFactory
+   .createGenericDomainAccess(dbAccess, domainName)
+      .setLockingStrategy(Locking.OPTIMISTIC);
+
+Graph g = Graph.create(dbAccess)
+   .setLockingStrategy(Locking.OPTIMISTIC)
+```
 ***
 <table style="width: 100%">
  <tr>
