@@ -35,7 +35,10 @@ Graph g = Graph.create(dbAccess)
    .setLockingStrategy(Locking.OPTIMISTIC)
 ```
 ### Currentness on Reading Data
-If you read data by performing a domain query against a graph database, in the time between creating an IDomainAccess (or an IGenericDomainAccess) and between performing the query, another client may not only have modified the data you are querying (which is no real issue for data currentness), but it may have changed (extended) the underlying domain model (e.g. by storing instances of a domain class which was not stored previously). Note: The meta information, i.e. the information about the stored domain model, is expanded dynamically as new domain objects are stored.
+If you read data by performing a domain query against a graph database, in the time between creating an IDomainAccess (or an IGenericDomainAccess) and between performing the query, another client may not only have modified the data you are querying (which is no real issue for data currentness), but it may have changed (extended) the underlying domain model (e.g. by storing instances of a domain class which had not been stored before). Note: The meta information, i.e. the information about the stored domain model, is expanded dynamically as new domain objects are persisted.
+<br/>In the latter case mentioned above, the query to be performed is not complete with respect to the changed domain model, and hence will not produce the correct result.
+
+In such a case, JCypher will detect the domain model change, re-create the domain query based on the changed model, and perform the now corrected query in order to retrieve current data from the graph database.
 ***
 <table style="width: 100%">
  <tr>
