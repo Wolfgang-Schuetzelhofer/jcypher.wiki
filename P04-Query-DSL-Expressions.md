@@ -170,6 +170,20 @@ clauses = new IClause[]
    MATCH (director{name:'Oliver Stone'})--(movie)
 ```
 * **UNION** - combine results from multiple queries.
+* **CASE** - is a generic conditional expression, similar to if/else statements in other languages. It comes together with
+<br/>* **WHEN**, **ELSE**, and **END**.
+```Java
+MATCH.node(n).label("Person"),
+WHERE.valueOf(n.property("lastName")).EQUALS("Smith"),
+CASE.result(),
+WHEN.valueOf(n.property("firstName")).EQUALS("John"),
+   ...,
+WHEN.valueOf(n.property("firstName")).EQUALS("Angelina"),
+   ...,
+ELSE.perform(),
+   ...,
+END.caseXpr()
+```
 * **CREATE_INDEX** - create an index on a property for all nodes that have a certain label.
 * **DROP_INDEX** - drop an index on all nodes that have a certain label.
 * **USING** - give an index hint to force using a specific starting point.
