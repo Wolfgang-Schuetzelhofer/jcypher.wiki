@@ -39,6 +39,7 @@ If you read data by performing a domain query against a graph database, in the t
 <br/>In the latter case mentioned above, the query to be performed is not complete with respect to the changed domain model, and hence will not produce the correct result.
 
 In such a case, JCypher will detect the domain model change, re-create the domain query based on the changed model, and perform the now corrected query in order to retrieve current data from the graph database.
+<br/>**Note:** Currentness on reading data is provided independently of the selected locking strategy. The selected locking strategy only influences consistency of data when writing to the db.
 ***
 <table style="width: 100%">
  <tr>
