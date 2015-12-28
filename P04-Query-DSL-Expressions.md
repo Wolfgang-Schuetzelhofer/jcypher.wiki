@@ -132,6 +132,10 @@ The supported clauses are:
 <br/>For MATCH and OPTIONAL_MATCH on the other hand, WHERE adds constraints to the patterns described. It should not be seen as a filter after the matching is finished.
 * **CREATE** - creates graph elements (nodes and relations).
 * **CREATE_UNIQUE** - is in the middle of MATCH and CREATE. It will match what it can, and create what is missing.
+* **MERGE** - ensures that a pattern exists in the graph. Either the pattern already exists, or it needs to be created.
+<br/>MERGE either matches existing elements and binds them, or it creates new data and binds that. It’s like a combination of MATCH and CREATE that additionally allows you to specify what happens if the data was matched or created. This is done by:
+<br/>* **ON_CREATE.SET(...)**, **ON_CREATE.REMOVE(...)**, **ON_CREATE.DELETE(...)** - which work like their counterparts in DO..() see below. or by:
+<br/>* **ON_MATCH.SET(...)**, **ON_MATCH.REMOVE(...)**, **ON_MATCH.DELETE(...)** - also working like their DO..() counterparts.
 * **DO** - lets you modify elements of the graph. DO comes in 3 different flavors.
 <br/>* **DO.SET(...)** - update labels on nodes and properties on nodes and relations.
 <br/>* **DO.REMOVE(...)** - remove labels from nodes and properties from nodes and relations.
