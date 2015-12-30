@@ -13,7 +13,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 3.0.0</td>
+  <td width="100px">Release 3.1.0</td>
   <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -30,6 +30,7 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Supports Neo4j 2.2.2 including basic authentication and authorization.
 <br/>- Transaction API.
 <br/>- Generic Domain Model.
+<br/>- Concurrency support for multi client access to the graph database - optimistic locking
 </td>
  </tr>
 </table>
@@ -44,9 +45,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 3.1.0</td>
+  <td width="100px">Release 3.2.0</td>
   <td>- Concurrency support for multithreaded domain access from a single client.
-<br/>- Concurrency support for multi client access to the graph database.
+  </td>
+</tr>
+<tr>
+  <td width="150px"></td>
+  <td width="100px">Release 3.3.0</td>
+  <td>- JSON-Facade in preparation to provide remote access to JCypher.
   </td>
 </tr>
 <tr>
@@ -61,9 +67,16 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 3.0.0</td>
+  <td>Features:
+<br/>- All features of Release 2.7.1 plus Generic Domain Model. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 2.7.1</td>
   <td>Features:
-<br/>- Same features and usage as 2.7.0 + bug fixes. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+<br/>- All features of Release 2.7.0 plus bug fixes.
 </td>
 </tr>
 <tr>
