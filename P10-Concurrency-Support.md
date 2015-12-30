@@ -8,7 +8,7 @@
  </tr>
 </table>
 ***
-## Concurrency Support (will be released with JCypher 3.1.0)
+## Concurrency Support
 ### Consistency on Writing Data
 When multiple clients access a database concurrently, you need mechanisms to ensure data consistency.
 When multiple clients try to concurrently write data to the database, you have to avoid that inconsistent data are being stored in the database.
