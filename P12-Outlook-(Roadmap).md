@@ -47,6 +47,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"><i>FUTURE</i></td>
   <td width="100px">Release 3.2.0</td>
   <td>- Concurrency support for multithreaded domain access from a single client.
+  <br/>- Update to Neo4j 2.3.1.
   </td>
 </tr>
 <tr>
