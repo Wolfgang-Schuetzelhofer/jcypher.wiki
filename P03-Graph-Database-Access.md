@@ -53,7 +53,7 @@ IDBAccess inMemory =
 // For an overview about available properties please
 // have a look at the interface: DBProperties
 ```
-Since JCypher release 2.6.0, which works with Neo4j 2.2.2, basic authentication and authorization by means of userid and password are supported. If auth is enabled on a remote database, you have to invoke a different factory method to create an `IDBAccess`.
+Since JCypher release 2.6.0, basic authentication and authorization by means of userid and password are supported. If auth is enabled on a remote database, you have to invoke a different factory method to create an `IDBAccess`.
 ```Java
 String userId = ...;
 String passWord = ...;
