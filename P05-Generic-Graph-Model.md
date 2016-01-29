@@ -38,6 +38,8 @@ query.setClauses(new IClause[] {
 JcQueryResult result = dbAccess.execute(query); 
 List<GrNode> actors = result.resultOf(actor);
 ```
+**Note:** An additional method of `JcQueryResult` is `resultMapListOf(JcPrimitive... key)`, which returns a list of lteral maps. As with the other result methods, every argument used in the `resultMapListOf(...)` method must have been declared in the context of the query and must have been listed in one of the RETURN clauses. A literal map as contained in such a list is a map of key/value pairs. The values can only be literals (primitive values). To access such a value, you can use the appropriate key (one of those used when invoking the `resultMapListOf(...)`), or you can use that key's name (i.e. the name you provided when creating the `JcPrimitive`).
+
 Elements of the graph model are: `GrNode, GrRelation, GrPath, GrProperty, GrLabel`.
 Elements of the graph model returned by a query can be modified (i.e. labels and properties can be added or removed from nodes or relations, properties can be modified). An element of the graph can be removed by calling method `remove()` on that element. With the next update to the graph database such elements will be removed from the database.
 
