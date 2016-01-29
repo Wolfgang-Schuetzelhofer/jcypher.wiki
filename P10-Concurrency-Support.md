@@ -56,6 +56,7 @@ IDomainAccess domainAccess =
    IDomainAccessFactory.INSTANCE_SYNCHRONIZED
       .createDomainAccess(dbAccess, domainName);
 ```
+This will return a thread-safe instance of `IDomainAccess`.
 To retrieve the same `IDomainAccess` instance (not thread-safe) as with the `DomainAccessFactory` class, you use the interface as follows:
 ```Java
 // create an IDomainAccess
