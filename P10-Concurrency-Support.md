@@ -9,6 +9,7 @@
 </table>
 ***
 ## Concurrency Support
+### 1. Concurrent Access to the Database
 ### Consistency on Writing Data
 When multiple clients access a database concurrently, you need mechanisms to ensure data consistency.
 When multiple clients try to concurrently write data to the database, you have to avoid that inconsistent data are being stored in the database.
@@ -40,6 +41,15 @@ If you read data by performing a domain query against a graph database, in the t
 
 In such a case, JCypher will detect the domain model change, re-create the domain query based on the changed model, and perform the now corrected query in order to retrieve current data from the graph database.
 <br/>**Note:** Currentness on reading data is provided independently of the selected locking strategy. The selected locking strategy only influences consistency of data when writing to the db.
+### 2. Thread-Safe Invocation of 'IDomainAccess'
+When you work with domain models and domain objects using JCypher, your central access point to a domain is an instance of `IDomainAccess` (or `IGenericDomainAccess` respectively). Remember how you acquired such an instance using `DomainAccessFactory`:
+```Java
+// create an IDomainAccess
+IDomainAccess domainAccess =
+   DomainAccessFactory.createDomainAccess(dbAccess, domainName);
+```
+The `IDomainAccess` instance you acqired in that way however is not thread-safe. In a multithreaded environment you have to synchronize the access by yourself.
+JCypher provides an alternative way to create `IDomainAccess` or `IGenericDomainAccess` instances, namely the interface `IDomainAccessFactory`.
 ***
 <table style="width: 100%">
  <tr>
