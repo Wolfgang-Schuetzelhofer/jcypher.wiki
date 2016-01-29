@@ -22,6 +22,13 @@
 <br/><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples">JCypher Samples Project on GitHub</a></td>
  </tr>
 </table>
+<table style="width: 100%">
+ <tr>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P01 Architectural Overview">Next</a></td>
+  <td></td>
+  <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
+ </tr>
+</table>
 **JCypher** provides seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
 <br/>Starting top-down:
 
