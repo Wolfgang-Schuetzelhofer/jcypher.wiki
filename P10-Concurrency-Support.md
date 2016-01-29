@@ -50,6 +50,22 @@ IDomainAccess domainAccess =
 ```
 The `IDomainAccess` instance you acquire in that way however is not thread-safe. In a multithreaded environment you have to synchronize the access by yourself.
 JCypher provides an alternative way to create `IDomainAccess` or `IGenericDomainAccess` instances, namely the interface `IDomainAccessFactory`. Here is how you use it:
+```Java
+// create a thread-safe IDomainAccess
+IDomainAccess domainAccess =
+   IDomainAccessFactory.INSTANCE_SYNCHRONIZED
+      .createDomainAccess(dbAccess, domainName);
+```
+To retrieve the same `IDomainAccess` instance (not thread-safe) as with the `DomainAccessFactory` class, you use the interface as follows:
+```Java
+// create an IDomainAccess
+IDomainAccess domainAccess =
+   IDomainAccessFactory.INSTANCE
+      .createDomainAccess(dbAccess, domainName);
+```
+By providing `IDomainAccessFactory`, the previous way using class `DomainAccessFactory` has become obsolete. Nevertheless `DomainAccessFactory` will stay available for backward compatibility.
+
+**Note:** Domain queries you create by using the thread-safe IDomainAccess are also thread-safe.
 ***
 <table style="width: 100%">
  <tr>
