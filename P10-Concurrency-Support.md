@@ -66,7 +66,7 @@ IDomainAccess domainAccess =
 ```
 By providing `IDomainAccessFactory`, the previous way using class `DomainAccessFactory` has become obsolete. Nevertheless `DomainAccessFactory` will stay available for backward compatibility.
 
-**Note:** Domain queries you create by using the thread-safe IDomainAccess are also thread-safe.
+**Note:** Domain queries you create by using the thread-safe `IDomainAccess` are also thread-safe. But your domain objects, as they simply are pojos are not, and you have to make sure that you don't corrupt data by multithreaded access to those domain objects.
 ***
 <table style="width: 100%">
  <tr>
