@@ -48,8 +48,8 @@ When you work with domain models and domain objects using JCypher, your central 
 IDomainAccess domainAccess =
    DomainAccessFactory.createDomainAccess(dbAccess, domainName);
 ```
-The `IDomainAccess` instance you acqired in that way however is not thread-safe. In a multithreaded environment you have to synchronize the access by yourself.
-JCypher provides an alternative way to create `IDomainAccess` or `IGenericDomainAccess` instances, namely the interface `IDomainAccessFactory`.
+The `IDomainAccess` instance you acquire in that way however is not thread-safe. In a multithreaded environment you have to synchronize the access by yourself.
+JCypher provides an alternative way to create `IDomainAccess` or `IGenericDomainAccess` instances, namely the interface `IDomainAccessFactory`. Here is how you use it:
 ***
 <table style="width: 100%">
  <tr>
