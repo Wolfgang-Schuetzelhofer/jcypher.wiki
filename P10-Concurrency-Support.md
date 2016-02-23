@@ -11,9 +11,8 @@
 ## Concurrency Support
 ### 1. Concurrent Access to the Database
 ### Consistency on Writing Data
-When multiple clients access a database concurrently, you need mechanisms to ensure data consistency.
-When multiple clients try to concurrently write data to the database, you have to avoid that inconsistent data are being stored in the database.
-<br/>In order to ascertain consistent data in the graph database, JCypher provides a mechanism called **optimistic locking**.
+When multiple clients access a database concurrently, you need a mechanism to ensure data consistency.
+<br/>The appropriate mechanism provided by JCypher is called **optimistic locking**.
 <br/>How does it work?
 Imagine you have two database clients.
 Client 1 reads data from the db, client 2 reads data from the db.
