@@ -32,7 +32,7 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Transaction API.
 <br/>- Generic Domain Model.
 <br/>- Concurrency support for multi client access to the graph database - optimistic locking.
-<br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' an domain queries.
+<br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries.
 <br/>- Support for Neo4j 2.3.1
 </td>
  </tr>
@@ -66,7 +66,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px"><i>PAST</i></td>
   <td width="100px">Release 3.2.0</td>
   <td>Features:
-<br/>- All features of Release 3.1.0 plus Concurrency support - thread-safe invocation of 'IDomainAccess' an domain queries, support for Neo4j 2.3.1.
+<br/>- All features of Release 3.1.0 plus Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries, support for Neo4j 2.3.1.
 </td>
 </tr>
 <tr>
