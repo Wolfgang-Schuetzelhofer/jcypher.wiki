@@ -13,8 +13,9 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 3.2.0</td>
-  <td>Features:
+  <td width="100px">Release 3.2.1</td>
+  <td>Fixed: NullpointerException in ResultHandler in certain query scenarios.
+<br/>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
 <br/>- Query-DSL
@@ -63,6 +64,13 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 3.2.0</td>
+  <td>Features:
+<br/>- All features of Release 3.1.0 plus Concurrency support - thread-safe invocation of 'IDomainAccess' an domain queries, support for Neo4j 2.3.1.
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 3.1.0</td>
   <td>Features:
 <br/>- All features of Release 3.0.0 plus Concurrency support - multi client access to the database, optimistic locking
