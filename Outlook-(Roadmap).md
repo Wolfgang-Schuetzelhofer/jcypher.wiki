@@ -1,8 +1,8 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P11 Reduce Dependencies">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Reduce Dependencies">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P13 Future-Zone">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Future-Zone">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -215,9 +215,9 @@ Note: The comments on future releases only contain the added features with respe
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P11 Reduce Dependencies">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Reduce Dependencies">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P13 Future-Zone">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Future-Zone">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
