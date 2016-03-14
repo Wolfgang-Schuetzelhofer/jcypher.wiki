@@ -1,8 +1,8 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P10 Concurrency Support">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Concurrency Support">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P12 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -25,9 +25,9 @@ In many cases you will not use all three kinds of database access in your projec
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P10 Concurrency Support">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Concurrency Support">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P12 Outlook (Roadmap)">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
