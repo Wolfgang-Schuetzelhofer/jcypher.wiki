@@ -3,9 +3,9 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>3.2.0</td>
+  <td>3.2.1</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.2.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.2.1">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
