@@ -1,6 +1,6 @@
 <div><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki"><b>Home</b><img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px"></img></a></div>
 <div><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P01%20Architectural%20Overview"><b>Architectural Overview</b></a></div>
-[**Getting Started**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02%20Getting%20Started)  
+[**Getting Started**<img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="30px"/>](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02%20Getting%20Started)  
 [**Graph Database Access**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P03%20Graph%20Database%20Access)  
 [**Query DSL Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P04%20Query%20DSL%20Expressions)  
 [**Generic Graph Model**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P05%20Generic%20Graph%20Model)  
