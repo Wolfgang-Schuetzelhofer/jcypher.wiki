@@ -1,8 +1,8 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.1 Domain Queries Collection Expressions 1">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Collection Expressions 1">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_4 Domain Queries Query Concatenation">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Query Concatenation">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -75,9 +75,9 @@ List<Person> have2Siblings = result.resultOf(have2SiblingsMatch);
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.1 Domain Queries Collection Expressions 1">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Collection Expressions 1">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_4 Domain Queries Query Concatenation">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Query Concatenation">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
