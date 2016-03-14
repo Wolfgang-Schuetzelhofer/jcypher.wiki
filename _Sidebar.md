@@ -1,5 +1,4 @@
 <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki"><b>Home</b></a><br/>
-[**Home**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki)  
 [**Architectural Overview**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P01%20Architectural%20Overview)  
 [**Getting Started**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02%20Getting%20Started)  
 [**Graph Database Access**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P03%20Graph%20Database%20Access)  
