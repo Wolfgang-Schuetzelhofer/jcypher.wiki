@@ -7,7 +7,7 @@
 [**Domain Mapping**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P06%20Domain%20Mapping)  
 [**Domain Queries Predicate Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_1%20Domain%20Queries%20Predicate%20Expressions)  
 [**Domain Queries Traversal Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_2%20Domain%20Queries%20Traversal%20Expressions)  
-[**Domain Queries Collection Expressions 1**<img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="30px"/>](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.1%20Domain%20Queries%20Collection%20Expressions%201)  
+[**Domain Queries Collection Expressions 1**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.1%20Domain%20Queries%20Collection%20Expressions%201)<img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="30px"/>  
 [**Domain Queries Collection Expressions 2**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_3.2%20Domain%20Queries%20Collection%20Expressions%202)  
 [**Domain Queries Query Concatenation**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_4%20Domain%20Queries%20Query%20Concatenation)  
 [**Generic Domain Model**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P08%20Generic%20Domain%20Model)  
