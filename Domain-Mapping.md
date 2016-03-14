@@ -1,8 +1,8 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P05 Generic Graph Model">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Graph Model">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_1 Domain Queries Predicate Expressions">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Predicate Expressions">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -175,9 +175,9 @@ Class<?> jType = type.getType();
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P05 Generic Graph Model">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Graph Model">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P07_1 Domain Queries Predicate Expressions">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Predicate Expressions">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
