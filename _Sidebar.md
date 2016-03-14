@@ -1,5 +1,5 @@
-<a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki"><b>Home</b></a><br/>
-[**Architectural Overview**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P01%20Architectural%20Overview)  
+<div><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki"><b>Home</b></a></div>
+<div style='padding-top: .5em'><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P01%20Architectural%20Overview"><b>Architectural Overview</b></a></div>
 [**Getting Started**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P02%20Getting%20Started)  
 [**Graph Database Access**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P03%20Graph%20Database%20Access)  
 [**Query DSL Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/P04%20Query%20DSL%20Expressions)  
