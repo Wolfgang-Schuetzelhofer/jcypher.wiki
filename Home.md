@@ -15,7 +15,7 @@
  <tr>
   <td>Upcoming Release, planned:<br/><b><u>March 2016</u></b></td>
   <td>3.3.0</td>
-  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/P12 Outlook (Roadmap)">Outlook (Roadmap)</a></td>
+  <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
  <tr>
   <td colspan="5"><a href="http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22net.iot-solutions.graphdb%22%20AND%20a%3A%22jcypher%22">JCypher on Maven Central</a>
