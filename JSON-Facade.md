@@ -21,15 +21,17 @@ A project [**JCypher-Server**](https://github.com/Wolfgang-Schuetzelhofer/jcyphe
 IDBAccess dbAccess = ...
 
 // instantiate a JSONDBFacade
-// setPrettyFormat is optional
+// setPrettyFormat(..) is optional
 JSONDBFacade dbFacade = new JSONDBFacade(dbAccess)
    .setPrettyFormat(Format.PRETTY_1);
 
 // query the domains available in the database
 String domains = dbFacade.getDomains();
 ```
-This will return a JSON array containig a list of domain names.
+This will return a JSON array containig a list of domain names.  
+For example:
 ```json
+["PEOPLE-DOMAIN", "SALES-DOMAIN"]
 ```
 ***
 <table style="width: 100%">
