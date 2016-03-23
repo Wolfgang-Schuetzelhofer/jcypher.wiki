@@ -14,7 +14,22 @@ This for example allows to implement a server running JCypher in a way, that the
 A project [**JCypher-Server**](https://github.com/Wolfgang-Schuetzelhofer/jcypher-server), which utilizes this approach is currently under development.  
 
 **Note:** JSON Facades will provide access to all of JCypher's features concerning **Domain Mapping** and **Domain Query**. However that's not the case right now. JSON Facades will grow in functionality over the next couple of releases. In fact, requirements for JSON Facades are currently driven by the previously mentioned project JCypher-Server.
+### JSONDBFacade
+(iot.jcypher.facade.JSONDBFacade)
 ```Java
+// create an IDBAccess instance
+IDBAccess dbAccess = ...
+
+// instantiate a JSONDBFacade
+// setPrettyFormat is optional
+JSONDBFacade dbFacade = new JSONDBFacade(dbAccess)
+   .setPrettyFormat(Format.PRETTY_1);
+
+// query the domains available in the database
+String domains = dbFacade.getDomains();
+```
+This will return a JSON array containig a list of domain names.
+```json
 ```
 ***
 <table style="width: 100%">
