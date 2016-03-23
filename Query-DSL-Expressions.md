@@ -140,6 +140,7 @@ The supported clauses are:
 <br/>* **DO.SET(...)** - update labels on nodes and properties on nodes and relations.
 <br/>* **DO.REMOVE(...)** - remove labels from nodes and properties from nodes and relations.
 <br/>* **DO.DELETE(...)** - delete graph elements (nodes and relations).
+<br/>* **DO.DETACH_DELETE(...)** - delete nodes, before deleting those nodes, delete all relations which are attached to them.
 * **FOR_EACH** - allows to update elements in a collection ( a path, or a collection created by aggregation).
 ```Java
 FOR_EACH.element(n).IN_nodes(p)
