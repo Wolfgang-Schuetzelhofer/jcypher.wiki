@@ -13,9 +13,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 3.2.1</td>
-  <td>Fixed: NullpointerException in ResultHandler in certain query scenarios.
-<br/>Features:
+  <td width="100px">Release 3.3.0</td>
+  <td>Features:
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
 <br/>- Query-DSL
@@ -34,13 +33,14 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Concurrency support for multi client access to the graph database - optimistic locking.
 <br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries.
 <br/>- Support for Neo4j 2.3.1
+<br/>- JSON Facade in preparation to access JCypher features from other, possibly remote systems.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.2.1">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.3.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -48,8 +48,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 3.3.0</td>
-  <td>- JSON-Facade in preparation to provide remote access to JCypher.
+  <td width="100px">Release 3.4.0</td>
+  <td>- Store domain queries with the domain model.
   </td>
 </tr>
 <tr>
@@ -64,6 +64,13 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 3.2.1</td>
+  <td>Features:
+<br/>- All features of Release 3.2.0 plus Fix: NullpointerException in ResultHandler in certain query scenarios.
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 3.2.0</td>
   <td>Features:
 <br/>- All features of Release 3.1.0 plus Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries, support for Neo4j 2.3.1.
