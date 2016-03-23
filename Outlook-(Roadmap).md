@@ -33,7 +33,7 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Concurrency support for multi client access to the graph database - optimistic locking.
 <br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries.
 <br/>- Support for Neo4j 2.3.1
-<br/>- JSON Facade in preparation to access JCypher features from other, possibly remote systems.
+<br/>- JSON Facade in preparation to access JCypher features from other, possibly remote, systems.
 </td>
  </tr>
 </table>
