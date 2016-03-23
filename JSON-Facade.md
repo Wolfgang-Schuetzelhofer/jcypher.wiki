@@ -15,7 +15,7 @@ A project [**JCypher-Server**](https://github.com/Wolfgang-Schuetzelhofer/jcyphe
 
 **Note:** JSON Facades will provide access to all of JCypher's features concerning **Domain Mapping** and **Domain Query**. However that's not the case right now. JSON Facades will grow in functionality over the next couple of releases. In fact, requirements for JSON Facades are currently driven by the previously mentioned project JCypher-Server.
 ### JSONDBFacade
-(iot.jcypher.facade.JSONDBFacade)
+(iot.jcypher.facade.JSONDBFacade) provides information about domains contained in a graph database.
 ```Java
 // create a database access
 IDBAccess dbAccess = ...
@@ -34,7 +34,7 @@ For example:
 ["PEOPLE-DOMAIN", "SALES-DOMAIN"]
 ```
 ### JSONDomainFacade
-(iot.jcypher.facade.JSONDomainFacade) returns a JSON representation of a domain model.
+(iot.jcypher.facade.JSONDomainFacade) provides JSON representations of a domain models.
 ```Java
 // create a database access
 IDBAccess dbAccess = ...
