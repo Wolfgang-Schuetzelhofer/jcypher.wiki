@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Query Concatenation">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Transactions">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/JSON-Facade">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -265,7 +265,7 @@ if (errors.size() > 0) {
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Query Concatenation">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Transactions">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/JSON-Facade">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
