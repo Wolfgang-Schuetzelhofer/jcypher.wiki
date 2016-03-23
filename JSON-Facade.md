@@ -54,7 +54,7 @@ String model = domainFacade.getDomainModel();
 ```
 This will return a JSON representation of a domain model.  
 For an example look at [**this model of the 'PEOPLE-DOMAIN'**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/json/domainmodel.json)  
-The returned string represents a JSON object containing the domain name and a list of domain object types. A domain object type can be either an Interface, an Abstract-Class, a concrete Class, or an Enumeration. 
+The returned string represents a JSON object containing the domain name and a list of domain object types. A domain object type can be either an `Interface`, an `Abstract-Class`, a concrete `Class`, or an `Enumeration`. Every domain object type is represented by a JSON object in turn, which contains all relevant meta information like: The type's fully qualified name, all fields (with name and type), the supertype, the implemented interface(s)...
 ***
 <table style="width: 100%">
  <tr>
