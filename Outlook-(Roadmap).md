@@ -13,8 +13,10 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px"><i><u>PRESENT</u></i></td>
-  <td width="100px">Release 3.3.0</td>
-  <td>Features:
+  <td width="100px">Release 3.3.1</td>
+  <td><b>Fixes:</b> Illegal use of parameter-sets with MERGE, now using simple parameters.
+- Added support for all Collection sub classes in domain model.
+<br/><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
 <br/>- Query-DSL
@@ -40,7 +42,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.3.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.3.1">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -64,6 +66,13 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px"><i>PAST</i></td>
+  <td width="100px">Release 3.3.0</td>
+  <td>Features:
+<br/>- All features of Release 3.2.1 plus JSON Facade in preparation to access JCypher features from other, possibly remote, systems.
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 3.2.1</td>
   <td>Features:
 <br/>- All features of Release 3.2.0 plus Fix: NullpointerException in ResultHandler in certain query scenarios.
