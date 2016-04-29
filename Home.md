@@ -3,9 +3,9 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>3.3.1</td>
+  <td>3.4.0-M01</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.3.1">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.0-M01">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
@@ -42,19 +42,20 @@
 
 * Additionally, JCypher provides [**database access in a uniform way**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Graph-Database-Access) to remote as well as to embedded databases (including in-memory databases).
 
-**JCypher 3.3.1** was developed and tested with **Neo4j 2.3.1** (support for Neo4j 2.2.x started with release 2.6.0). What you need to consider if you want to access Neo4j databases prior to 2.2.x, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Getting-Started) section of this documentation.
+**JCypher 3.4.0-M01** was developed and tested with **Neo4j 2.3.2** (support for Neo4j 2.2.x started with release 2.6.0). What you need to consider if you want to access Neo4j databases prior to 2.2.x, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Getting-Started) section of this documentation.
 
-**Release 3.3.1** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation; Support for Neo4j 2.2.x including basic authentication and authorization; Transaction API; Generic Domain Model; Concurrency Support; JSON Facade.
+**Release 3.4.0-M01** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation; Support for Neo4j 2.2.x including basic authentication and authorization; Transaction API; Generic Domain Model; Concurrency Support; JSON Facade.
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)).
 
 There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
 
 **Release Naming Strategy**
-<br/>Format: n1.n2.n3
+<br/>Format: **n1.n2.n3[-Mxx]**
 With n1, n2, n3 integer values such that: n1 ... major release number, n2 ... minor release number, n3 ... fix release number.
 <br/>n1 changes when new major features are added.
 <br/>n2 changes when existing features are enhanced or minor features are added.
 <br/>n3 changes when problem- or bug fixes are added.
+<br/>[-Mxx] optional milestone release info.
 ***
 <table style="width: 100%">
  <tr>
