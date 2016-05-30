@@ -112,13 +112,13 @@ DomainObjectMatch<Person> smithsInEuropeMatch = qLoader
 List<Person> smithInEurope = result.resultOf(smithsInEuropeMatch);
 ```
 ### Retrieve a List of Persisted Query Names
-You can retrieve a list of names of all persisted queries of a domain.
+You can retrieve the list of names of all persisted queries of a domain.
 ```Java
 // create a domain access
 IDomainAccess domainAccess = DomainAccessFactory
    .createDomainAccess(dbAccess, domainName);
-// get the names of stored queries
-List<String> names = domainAccess .getStoredQueryNames();
+// get the names of persisted queries
+List<String> names = domainAccess.getStoredQueryNames();
 ```
 ***
 <table style="width: 100%">
