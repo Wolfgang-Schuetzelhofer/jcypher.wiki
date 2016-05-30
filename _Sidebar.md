@@ -4,8 +4,7 @@
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Graph Database Access**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Graph%20Database%20Access)  
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Query DSL Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Query%20DSL%20Expressions)  
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Query DSL with Parameters**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Query%20DSL%20with%20Parameters)  
-<img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>
-[**Generic Graph Model**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic%20Graph%20Model)  
+<img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Generic Graph Model**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic%20Graph%20Model)  
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Domain Mapping**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain%20Mapping)  
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Domain Queries Predicate Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain%20Queries%20Predicate%20Expressions)  
 <img src="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/gh-pages/empty.png" height="20px" width="0px"/>[**Domain Queries Traversal Expressions**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain%20Queries%20Traversal%20Expressions)  
