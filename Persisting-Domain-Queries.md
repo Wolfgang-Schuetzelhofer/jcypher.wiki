@@ -17,6 +17,9 @@ You can store a domain query after you have created and completely specified the
 Some sample code:  
 First we create a query (the code refers to the [JCypher sample](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki) project's [model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png)).
 ```Java
+// create a domain access
+IDomainAccess domainAccess = DomainAccessFactory.createDomainAccess(dbAccess, domainName);
+
 /****** Select all Persons with lastName Smith who have Addresses in Europe ****/
 // create a DomainQuery object
 DomainQuery q = domainAccess.createQuery();
@@ -41,6 +44,32 @@ DomainObjectMatch<Area> smithAreasMatch =
 DomainObjectMatch<Person> smithsInEuropeMatch = q.SELECT_FROM(smithsMatch).ELEMENTS(
 	q.WHERE(smithAreasMatch).CONTAINS(europeMatch)
 );
+```
+To store a query you use the `QueryPersistor`.
+```Java
+// Create a query persistor
+QueryPersistor qPersistor = domainAccess.createQueryPersistor(q);
+```
+You can augment a query you want to persist by giving names to `DomainObjectMatch`es. That provides for easier reuse of a stored query, and also provides for better readability of a string representation of a stored query.
+```Java
+// Augment DomainObjectMatches by assigning them with meaningful names.
+// In that way stored queries are easier to reuse and to read.
+qPersistor.augment(smithsMatch, "smiths")
+   .augment(smithsInEuropeMatch, "smithsInEurope")
+   .augment(europeMatch, "europe")
+   .augment(smithAreasMatch, "smithAreas");
+```
+Finally you store the query giving it a unique name within the domain.
+```Java
+// Store the domain query.
+// A domain query must have a unique name within a domain.
+qPersistor.storeAs("Smiths_In_Europe");
+```
+Note: You can do the same thing using generic domain models and generic domain queries. The only difference is that you start with an `IGenericDomainAccess` instead of an `IDomainAccess`.
+```Java
+// create a generic domain access
+IGenericDomainAccess domainAccess = DomainAccessFactory
+   .createGenericDomainAccess(dbAccess, domainName);
 ```
 ***
 <table style="width: 100%">
