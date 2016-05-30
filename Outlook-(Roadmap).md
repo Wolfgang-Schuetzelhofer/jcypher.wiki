@@ -12,8 +12,8 @@
 Note: The comments on future releases only contain the added features with respect to the previous release (not a complete description of the release contents).
 <table style="width: 100%">
  <tr>
-  <td width="150px"><i>PRESENT</i></td>
-  <td width="100px">Release 3.4.0-M01</td>
+  <td width="150px" valign="top"><i>PRESENT</i></td>
+  <td width="100px" valign="top">Release 3.4.0</td>
   <td><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -34,22 +34,24 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries.
 <br/>- Support for Neo4j 2.3.1
 <br/>- JSON Facade in preparation to access JCypher features from other, possibly remote, systems.
+<br/>- Store domain queries with the domain.
+<br/>- Use parameters with Query DSL Expressions.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.3.1">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
 ***
 <table style="width: 100%">
 <tr>
-  <td width="150px"><i>FUTURE</i></td>
-  <td width="100px">Release 3.4.0</td>
-  <td>- Store domain queries with the domain model.
+  <td width="150px" valign="top"><i>FUTURE</i></td>
+  <td width="100px">Release 3.5.0</td>
+  <td>- Support for Neo4j 3.0
   </td>
 </tr>
 <tr>
@@ -63,7 +65,14 @@ Note: The comments on future releases only contain the added features with respe
 ***
 <table style="width: 100%">
 <tr>
-  <td width="150px"><i>PAST</i></td>
+  <td width="150px" valign="top"><i>PAST</i></td>
+  <td width="100px">Release 3.4.0-M01</td>
+  <td>Features:
+<br/>- All features of Release 3.3.1 plus extensions to the Query-DSL API. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px"></td>
   <td width="100px">Release 3.3.1</td>
   <td>Features:
 <br/>- All features of Release 3.3.0 plus fixes. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
