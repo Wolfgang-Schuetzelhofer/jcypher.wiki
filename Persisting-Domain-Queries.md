@@ -83,7 +83,7 @@ QueryLoader<DomainQuery> qLoader = domainAccess.createQueryLoader("Smiths_In_Eur
 // load the query
 DomainQuery qloaded = qLoader.load();
 ```
-The generic variant:
+Or the generic variant:
 ```Java
 // create a generic domain access
 IGenericDomainAccess domainAccess = DomainAccessFactory
@@ -92,6 +92,21 @@ IGenericDomainAccess domainAccess = DomainAccessFactory
 QueryLoader<GDomainQuery> qLoader = domainAccess.createQueryLoader("Smiths_In_Europe");
 // load the generic query
 GDomainQuery qloaded = qLoader.load();
+```
+Execute the query, retrieve the result you are interested in.
+```Java
+// execute the query
+DomainQueryResult result = qloaded.execute();
+		
+// get the DomainObjectMatch you are interested in.
+// See how handy it comes in, that you have given a name
+// to the DomainObjectMatch (you have augmented it).
+DomainObjectMatch<?> smithsInEuropeM = qLoader.getDomainObjectMatch("smithsInEurope");
+// or if you know the type.
+DomainObjectMatch<Person> smithsInEuropeMatch = qLoader.getDomainObjectMatch("smithsInEurope", Person.class);
+
+// retrieve the list of matching domain objects
+List<Person> smithInEurope = result.resultOf(smithsInEuropeMatch);
 ```
 ***
 <table style="width: 100%">
