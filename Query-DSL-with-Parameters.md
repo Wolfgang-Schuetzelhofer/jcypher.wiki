@@ -9,6 +9,9 @@
 </table>
 ***
 ## Query DSL with Parameters
+You can use parameters (`JcQueryParameter`) with DSL expressions. This allows to reuse Query DSL Expressions with different values for the specified parameters.
+
+**Note:** Don't confuse this with 'Parameterized CYPHER expressions'. 'Parameterized CYPHER Expressions' are generated in the background whenever the use of parameters with CYPHER is possible. This allows Neo4J to optimize queries.
 ***
 <table style="width: 100%">
  <tr>
