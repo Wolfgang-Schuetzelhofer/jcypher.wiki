@@ -11,7 +11,7 @@
 ## Query DSL with Parameters
 You can use parameters (`JcQueryParameter`) with DSL expressions. This allows to reuse Query DSL Expressions with different values for the specified parameters.
 
-**Note:** Don't confuse this with 'Parameterized CYPHER expressions'. 'Parameterized CYPHER Expressions' are generated in the background whenever the use of parameters with CYPHER is possible. This allows Neo4J to optimize queries.
+**Note:** Don't confuse this with 'Parameterized CYPHER Expressions'. 'Parameterized CYPHER Expressions' are generated in the background whenever the use of parameters with CYPHER is possible. This allows Neo4J to optimize queries.
 
 Here is a code snippet about how to use parameters with Query DSL Expressions.
 ```Java
