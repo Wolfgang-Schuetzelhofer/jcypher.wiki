@@ -2,7 +2,7 @@
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Collection Expressions 2">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Persisting Domain Queries">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Domain Model">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
@@ -89,7 +89,7 @@ Note however, that results from one query to be used as starting point(s) for su
  <tr>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Domain Queries Collection Expressions 2">Previous</a></td>
   <td></td>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Persisting Domain Queries">Next</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Domain Model">Next</a></td>
   <td></td>
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
