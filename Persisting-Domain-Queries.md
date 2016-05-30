@@ -18,7 +18,8 @@ Some sample code:
 First we create a query (the code refers to the [JCypher sample](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki) project's [model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png)).
 ```Java
 // create a domain access
-IDomainAccess domainAccess = DomainAccessFactory.createDomainAccess(dbAccess, domainName);
+IDomainAccess domainAccess = DomainAccessFactory
+   .createDomainAccess(dbAccess, domainName);
 
 /****** Select all Persons with lastName Smith who have Addresses in Europe ****/
 // create a DomainQuery object
@@ -65,7 +66,7 @@ Finally you store the query giving it a unique name within the domain.
 // A domain query must have a unique name within a domain.
 qPersistor.storeAs("Smiths_In_Europe");
 ```
-Note: You can do the same thing using generic domain models and generic domain queries. The only difference is that you start with an `IGenericDomainAccess` instead of an `IDomainAccess`.
+**Note:** You can do the same thing using generic domain models and generic domain queries. The only difference is that you start with an `IGenericDomainAccess` instead of an `IDomainAccess`.
 ```Java
 // create a generic domain access
 IGenericDomainAccess domainAccess = DomainAccessFactory
