@@ -15,7 +15,7 @@ As JCypher also provides a generic domain model and allows to execute generic do
 You can store a domain query after you have created and completely specified the query. You can store the query either before or after you have executed it. To store it you don't need to execute the query at all.
 
 Some sample code:  
-First we create a query (the code refers to the JCypher sample project's [model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png)).
+First we create a query (the code refers to the [JCypher sample](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/wiki) project's [model](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png)).
 ```Java
 /****** Select all Persons with lastName Smith who have Addresses in Europe ****/
 // create a DomainQuery object
