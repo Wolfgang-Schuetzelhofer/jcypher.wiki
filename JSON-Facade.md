@@ -1,6 +1,6 @@
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Domain Model">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Persisting Domain Queries">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Transactions">Next</a></td>
   <td></td>
@@ -58,7 +58,7 @@ The returned string represents a JSON object containing the domain name and a li
 ***
 <table style="width: 100%">
  <tr>
-  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Generic Domain Model">Previous</a></td>
+  <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Persisting Domain Queries">Previous</a></td>
   <td></td>
   <td><a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Transactions">Next</a></td>
   <td></td>
