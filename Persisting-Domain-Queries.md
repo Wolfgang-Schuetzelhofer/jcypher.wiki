@@ -73,7 +73,8 @@ IGenericDomainAccess domainAccess = DomainAccessFactory
    .createGenericDomainAccess(dbAccess, domainName);
 ```
 ### Loading a Persisted Query
-To load a persisted query, you use the `QueryLoader`. Again loading can either result in a `DomainQuery` or in a generic domain query '`GDomainQuery`', depending on you starting with an `IDomainAccess` or an `IGenericDomainAccess`.
+To load a persisted query, you use the `QueryLoader`. Again loading can either result in a `DomainQuery` or in a generic domain query '`GDomainQuery`', depending on you starting with an `IDomainAccess` or an `IGenericDomainAccess`.  
+With the generic domain query execution will result in a generic domain model. You don't need to have the Java classes of the model at hand.
 ```Java
 // create a domain access
 IDomainAccess domainAccess = DomainAccessFactory
@@ -93,7 +94,7 @@ QueryLoader<GDomainQuery> qLoader = domainAccess.createQueryLoader("Smiths_In_Eu
 // load the generic query
 GDomainQuery qloaded = qLoader.load();
 ```
-Execute the query, retrieve the result you are interested in.
+Execute the query, retrieve the result(s) you are interested in.
 ```Java
 // execute the query
 DomainQueryResult result = qloaded.execute();
