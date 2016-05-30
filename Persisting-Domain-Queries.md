@@ -102,12 +102,23 @@ DomainQueryResult result = qloaded.execute();
 // get the DomainObjectMatch you are interested in.
 // See how handy it comes in, that you have given a name
 // to the DomainObjectMatch (you have augmented it).
-DomainObjectMatch<?> smithsInEuropeM = qLoader.getDomainObjectMatch("smithsInEurope");
+DomainObjectMatch<?> smithsInEuropeM = qLoader
+   .getDomainObjectMatch("smithsInEurope");
 // or if you know the type.
-DomainObjectMatch<Person> smithsInEuropeMatch = qLoader.getDomainObjectMatch("smithsInEurope", Person.class);
+DomainObjectMatch<Person> smithsInEuropeMatch = qLoader
+   .getDomainObjectMatch("smithsInEurope", Person.class);
 
 // retrieve the list of matching domain objects
 List<Person> smithInEurope = result.resultOf(smithsInEuropeMatch);
+```
+### Retrieve a List of Persisted Query Names
+You can retrieve a list of names of all persisted queries of a domain.
+```Java
+// create a domain access
+IDomainAccess domainAccess = DomainAccessFactory
+   .createDomainAccess(dbAccess, domainName);
+// get the names of stored queries
+List<String> names = domainAccess .getStoredQueryNames();
 ```
 ***
 <table style="width: 100%">
