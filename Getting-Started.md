@@ -14,7 +14,7 @@
 <dependency>
   <groupId>net.iot-solutions.graphdb</groupId>
    <artifactId>jcypher</artifactId>
-   <version>3.4.0-M01</version>
+   <version>3.4.0</version>
 </dependency>
 ```
 You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [3.4.0-M01](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.0-M01)). Alternatively you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
@@ -23,7 +23,7 @@ There is a distinct samples project which provides samples for JCypher. This is 
 <br/>https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples
 
 **Note:**
-JCypher 3.4.0-M01 was developed and tested with Neo4j 2.3.2 (support for Neo4j 2.2.x started with release 2.6.0). If you want to use Neo4j 2.1.6 or 2.1.7 you have to do the following:
+JCypher 3.4.0 was developed and tested with Neo4j 2.3.2 (support for Neo4j 2.2.x started with release 2.6.0). If you want to use Neo4j 2.1.6 or 2.1.7 you have to do the following:
 * When working with a remote database (using `DBType.REMOTE` when creating an `IDBAccess`), you have to set the static property `DBVersion.Neo4j_Version = "2.1.x"`; (the default is "2.2.x") prior to calling `DBAccessFactory.createDBAccess(...)`.
 <br/>This setting however is valid for your entire application instance (you will not be able to mix 2.2.x and 2.1.x access within one application instance).
 <br/>(If mixed acces should become an important requirement for you, please email me, and I will make appropriate code changes in one of the upcoming releases).
