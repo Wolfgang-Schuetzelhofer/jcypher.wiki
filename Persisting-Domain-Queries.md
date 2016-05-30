@@ -72,6 +72,7 @@ qPersistor.storeAs("Smiths_In_Europe");
 IGenericDomainAccess domainAccess = DomainAccessFactory
    .createGenericDomainAccess(dbAccess, domainName);
 ```
+### Loading a Persisted Query
 ***
 <table style="width: 100%">
  <tr>
