@@ -13,7 +13,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px" valign="top"><i>PRESENT</i></td>
-  <td width="100px" valign="top">Release 3.4.0</td>
+  <td width="100px" valign="top">Release 3.4.1</td>
   <td><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -27,12 +27,11 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Domain Queries Part 3 - Collection Expressions (SELECT, REJECT, COLLECT, UNION, INTERSECTION).
 <br/>- Improved support for multiple domains in a single database.
 <br/>- Domain Query Concatenation.
-<br/>- Supports Neo4j 2.2.2 including basic authentication and authorization.
+<br/>- Basic authentication and authorization.
 <br/>- Transaction API.
 <br/>- Generic Domain Model.
 <br/>- Concurrency support for multi client access to the graph database - optimistic locking.
 <br/>- Concurrency support - thread-safe invocation of 'IDomainAccess' and domain queries.
-<br/>- Support for Neo4j 2.3.1
 <br/>- JSON Facade in preparation to access JCypher features from other, possibly remote, systems.
 <br/>- Store domain queries with the domain.
 <br/>- Use parameters with Query DSL Expressions.
@@ -42,7 +41,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.0">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.1">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -66,6 +65,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>PAST</i></td>
+  <td width="100px">Release 3.4.0</td>
+  <td>Features:
+<br/>- All features of Release 3.4.0-M01 plus Store / retrieve Domain Queries to / from the graph db.
+<br/>- JcQueryParameter to be used with Query DSL expressions. Please see also <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px" valign="top"></td>
   <td width="100px">Release 3.4.0-M01</td>
   <td>Features:
 <br/>- All features of Release 3.3.1 plus extensions to the Query-DSL API. Please see <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
