@@ -13,7 +13,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px" valign="top"><i>PRESENT</i></td>
-  <td width="100px" valign="top">Release 3.4.1</td>
+  <td width="100px" valign="top">Release 3.5.0</td>
   <td><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -35,13 +35,14 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- JSON Facade in preparation to access JCypher features from other, possibly remote, systems.
 <br/>- Store domain queries with the domain.
 <br/>- Use parameters with Query DSL Expressions.
+<br/>- Support for Neo4J 3.0.X including the BOLT protocol.
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.4.1">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.5.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -49,8 +50,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>FUTURE</i></td>
-  <td width="100px">Release 3.5.0</td>
-  <td>- Support for Neo4j 3.0
+  <td width="100px">Release 3.6.0</td>
+  <td>- Support of additional security features
   </td>
 </tr>
 <tr>
@@ -65,6 +66,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>PAST</i></td>
+  <td width="100px">Release 3.4.1</td>
+  <td>Features:
+<br/>- All features of Release 3.4.0 plus fix for JC.coalesce().
+<br/>Please see also <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px" valign="top"></td>
   <td width="100px">Release 3.4.0</td>
   <td>Features:
 <br/>- All features of Release 3.4.0-M01 plus Store / retrieve Domain Queries to / from the graph db.
