@@ -29,6 +29,9 @@ Properties props = new Properties();
 		
 // properties for remote access
 props.setProperty(DBProperties.SERVER_ROOT_URI, "http://localhost:7474");
+// you can alternatively access remote databases using the BOLT protocol
+// since JCypher release 3.5.0
+props.setProperty(DBProperties.SERVER_ROOT_URI, "bolt://localhost:7687");
 
 // properties for embedded access
 props.setProperty(DBProperties.DATABASE_DIR, "C:/NEO4J_DBS/01");
