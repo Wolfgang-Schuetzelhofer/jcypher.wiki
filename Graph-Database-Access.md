@@ -63,6 +63,12 @@ String passWord = ...;
 IDBAccess remote =
    DBAccessFactory.createDBAccess(DBType.REMOTE, props, userId, passWord);
 ```
+Since JCypher release 3.7.0, extended authentication according to Neo4J's Bolt Driver specification is supported. In order to use extended Athentication you must specify Bolt access to the remote database (see above).
+```Java
+AuthToken auth = AuthTokens...;
+IDBAccess remote =
+   DBAccessFactory.createDBAccess(DBType.REMOTE, props, auth);
+```
 ***
 <table style="width: 100%">
  <tr>
