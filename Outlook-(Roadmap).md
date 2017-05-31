@@ -56,6 +56,7 @@ Note: The comments on future releases only contain the added features with respe
   <td width="150px" valign="top"><i>FUTURE</i></td>
   <td width="100px">Release 3.8.0</td>
   <td>- Support of new and extended CYPHER expressions
+<br/>- Support for Neo4j 3.2
   </td>
 </tr>
 <tr>
