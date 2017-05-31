@@ -1,4 +1,4 @@
-<a href="http://wolfgang-schuetzelhofer.github.io/jcypher/">![Logo](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/master/src/test/resources/docs/jcypher_logo_3_long_1.png)</a>
+<a href="http://wolfgang-schuetzelhofer.github.io/jcypher/">![Logo](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/docs/jcypher_logo_3_long_1.png)</a>
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
