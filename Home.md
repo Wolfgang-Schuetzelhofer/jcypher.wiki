@@ -13,7 +13,7 @@
  </tr>
  <tr>
   <td>Upcoming Release, planned: <b><u>July 2017</u></b>
-<br/>The release is delayed, the scope has been extended to also include support for Neo4J 3.2
+<br/>The release is delayed, the scope has been extended to also include support for Neo4j 3.2
 </td>
   <td>3.8.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
