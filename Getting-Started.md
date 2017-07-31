@@ -7,8 +7,10 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Getting Started
+
 <a href="http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22net.iot-solutions.graphdb%22%20AND%20a%3A%22jcypher%22"><b>JCypher binaries and sources are available on maven central</b></a>. You can simply add the dependencies to JCypher to your project's **pom.xml** (in case you build your project with maven).
 
 ```xml
