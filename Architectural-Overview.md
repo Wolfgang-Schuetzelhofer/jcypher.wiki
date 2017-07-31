@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Architectural Overview
 This section provides a high level overview of JCypher's architecture. It presents a diagram showing the core components of JCypher and how they interact, together with a textual description.
