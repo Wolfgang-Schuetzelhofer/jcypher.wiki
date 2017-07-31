@@ -77,6 +77,7 @@ To avoid registering a shutdown hook, do the following:
 IDBAccess remote =
    DBAccessFactory.createDBAccess(DBType.REMOTE, props).removeShutdownHook();
 ```
+With JCypher release 3.8.0 public constructors for `IDBAccess` implementations are provided. This allows for more flexible configurations of specific `IDBAccess` implementations. Although you are highly encouraged to use `DBAccessFactory`, you are no longer forced to do so.
 ***
 <table style="width: 100%">
  <tr>
