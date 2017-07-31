@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Persisting Domain Queries
 JCypher allows to persist **Domain Queries** with your domain. You can later reuse those queries by retrieving them from the db and executing them.  
