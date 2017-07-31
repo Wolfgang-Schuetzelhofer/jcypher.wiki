@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Domain Access using JSON
 To open JCypher's **Domain Mapping** and **Domain Query** features for access from other, possibly remote, systems, [**JSON**](http://www.json.org/) Facades are provided.  
