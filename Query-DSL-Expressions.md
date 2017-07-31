@@ -7,10 +7,12 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Query Expressions
 Expressions of **JCypher-Query-DSL** are logically organized in 4 layers.
 <br/>We will examine the 4 layers bottom up, explaining their role in the context of the query language, underpinned with short examples. The root package for all query related classes is `iot.jcypher.query`.
+
 ### Layer 0 - Value Expressions
 <br/>Values are elements of the 'Property Graph'.
 <br/>There are primitive values like e.g. 'strings' or 'numbers' (they are mostly found as values of properties in nodes and relations), and there are complex values, which are 'Nodes', 'Relations' (aka 'Relationships' in Cypher), and 'Paths'. Operations and Functions performed on these values, thereby yielding other values, are called 'Value Expressions'.
