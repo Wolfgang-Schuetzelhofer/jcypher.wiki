@@ -29,6 +29,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 **JCypher** provides seamlessly integrated Java access to graph databases (Neo4J) at different levels of abstraction.
 <br/>Starting top-down:
 
