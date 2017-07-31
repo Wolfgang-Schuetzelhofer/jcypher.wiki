@@ -14,7 +14,7 @@
  <tr>
   <td>Upcoming Release, planned: <b><u>October 2017</u></b>
 </td>
-  <td>3.8.0</td>
+  <td>3.9.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
  <tr>
