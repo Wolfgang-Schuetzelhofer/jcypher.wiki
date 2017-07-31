@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Concurrency Support
 ### 1. Concurrent Access to the Database
