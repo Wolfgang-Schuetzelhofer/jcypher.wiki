@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Transaction Handling
 By default every database action performed via JCypher, no matter if a **Domain Query** execution, the call of a unit of **DSL Expressions**, or a change of the domain model updating the database via the `IDomainAccess` interface, is performed in a discrete transaction.
