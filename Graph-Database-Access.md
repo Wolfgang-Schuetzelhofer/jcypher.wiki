@@ -69,6 +69,14 @@ AuthToken auth = AuthTokens...;
 IDBAccess remote =
    DBAccessFactory.createDBAccess(DBType.REMOTE, props, auth);
 ```
+For every `IDBAccess` which is instantiated, a shutdown hook is registered automatically. The shutdown hook disposes all DB resources when the VM exits (even if you "Ctrl-C" the running application).
+Since JCypher release 3.8.0, you can avoid shutdown hooks being registered automatically. This comes in handy, if you work in managed environments, where there are explicit start/stop lifecycle events.
+To avoid registering a shutdown hook, do the following:
+```Java
+// create an IDBAccess instance
+IDBAccess remote =
+   DBAccessFactory.createDBAccess(DBType.REMOTE, props).removeShutdownHook();
+```
 ***
 <table style="width: 100%">
  <tr>
