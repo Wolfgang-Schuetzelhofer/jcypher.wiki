@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Outlook (Roadmap)
 Note: The comments on future releases only contain the added features with respect to the previous release (not a complete description of the release contents).
@@ -53,6 +54,7 @@ Note: The comments on future releases only contain the added features with respe
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
+
 ***
 <table style="width: 100%">
 <tr>
@@ -69,6 +71,7 @@ Note: The comments on future releases only contain the added features with respe
 </td>
  </tr>
 </table>
+
 ***
 <table style="width: 100%">
 <tr>
@@ -301,6 +304,7 @@ Note: The comments on future releases only contain the added features with respe
   <td>Initial Contribution: Code to formulate JCypher expressions (incomplete -> not all Cypher expressions implemented yet); Mapper from JCypher to Cypher</td>
  </tr>
 </table>
+
 ***
 <table style="width: 100%">
  <tr>
