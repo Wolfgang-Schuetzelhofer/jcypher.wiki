@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Domain Queries
 ### Collection Expressions
@@ -60,7 +61,8 @@ DomainQueryResult result = q.execute();
 List<Person> onMarketStreet = result.resultOf(onMarketStreetMatch);
 ```
 The traversal expression can be arbitrarily complex.
-<br/>**CONTAINS** and **COUNT** are two operations of predicate expressions which are specifically designed for usage in collection expressions. (In fact their usage is only valid within collection expressions). They serve to specify constraints on derived sets (derived by traversal expression).
+
+**CONTAINS** and **COUNT** are two operations of predicate expressions which are specifically designed for usage in collection expressions. (In fact their usage is only valid within collection expressions). They serve to specify constraints on derived sets (derived by traversal expression).
 
 **Using CONTAINS:**
 <br/>Imagine you want to select all persons with addresses in europe.
