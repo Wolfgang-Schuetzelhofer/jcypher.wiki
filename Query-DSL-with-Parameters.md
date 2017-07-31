@@ -7,6 +7,7 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
 ## Query DSL with Parameters
 You can use parameters (`JcQueryParameter`) with Query DSL expressions. This allows to reuse Query DSL Expressions with different values for the specified parameters.
