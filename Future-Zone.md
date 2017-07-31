@@ -5,8 +5,9 @@
   <td><a href="http://wolfgang-schuetzelhofer.github.io/jcypher/toc.html">Table of Contents</a></td>
  </tr>
 </table>
+
 ***
-##Future Zone
+## Future Zone
 This section has been restructured and moved to [**Future Zone**](http://jcypher.iot-solutions.net/future_zone.html). It is now directly reachable from the [**Project homepage**](http://jcypher.iot-solutions.net/).
 ***
 <table style="width: 100%">
