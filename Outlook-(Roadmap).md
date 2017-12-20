@@ -60,7 +60,8 @@ Note: The comments on future releases only contain the added features with respe
 <tr>
   <td width="150px" valign="top"><i>FUTURE</i></td>
   <td width="100px">Release 3.9.0</td>
-  <td>- Support of new and extended CYPHER expressions
+  <td>- Support of new and extended CYPHER expressions.
+<br/>- Set planner rule globally as well as on a per query basis.
   </td>
 </tr>
 <tr>
