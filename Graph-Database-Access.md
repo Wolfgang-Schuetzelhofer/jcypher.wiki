@@ -79,7 +79,7 @@ IDBAccess remote =
 ```
 With JCypher release 3.8.0 public constructors for `IDBAccess` implementations are provided. This allows for more flexible configurations of specific `IDBAccess` implementations. Although you are highly encouraged to use `DBAccessFactory`, you are no longer forced to do so.
 
-Since JCypher release 3.9.0 you can set the planner strategy either globally or individually on a per query basis.
+Since JCypher release 3.9.0 you can set the **planner strategy** either globally or individually on a per query basis.
 ```Java
 // Globally
 DBAccessFactory.seGlobaltPlannerStrategy(PlannerStrategy.COST);
