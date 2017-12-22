@@ -78,6 +78,16 @@ IDBAccess remote =
    DBAccessFactory.createDBAccess(DBType.REMOTE, props).removeShutdownHook();
 ```
 With JCypher release 3.8.0 public constructors for `IDBAccess` implementations are provided. This allows for more flexible configurations of specific `IDBAccess` implementations. Although you are highly encouraged to use `DBAccessFactory`, you are no longer forced to do so.
+
+Since JCypher release 3.9.0 you can set the planner strategy either globally or individually on a per query basis.
+```Java
+// Globally
+DBAccessFactory.seGlobaltPlannerStrategy(PlannerStrategy.COST);
+
+//Individually (overrides the global setting)
+query = new JcQuery(PlannerStrategy.RULE);
+```
+Currently the planner strategy's default setting is `PlannerStrategy.RULE`. If you set `PlannerStrategy.DEFAULT`, the decision about the planner strategy is delegated to the database engine.
 ***
 <table style="width: 100%">
  <tr>
