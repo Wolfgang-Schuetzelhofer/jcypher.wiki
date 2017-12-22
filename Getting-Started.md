@@ -17,16 +17,17 @@
 <dependency>
   <groupId>net.iot-solutions.graphdb</groupId>
    <artifactId>jcypher</artifactId>
-   <version>3.8.0</version>
+   <version>3.9.0</version>
 </dependency>
 ```
-You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [3.8.0](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.8.0)). Alternatively you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
+You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [3.9.0](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.9.0)). Alternatively you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
 
 There is a distinct samples project which provides samples for JCypher. This is a good starting point to begin working and experimenting with JCypher. Please have a look at:
 <br/>https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples
 
 **Note:**
-JCypher 3.8.0 was developed and tested with Neo4j 3.2.2.
+JCypher 3.9.0 was tested against Neo4j 3.3.1.
+<br/>(JCypher 3.8.0 was developed and tested with Neo4j 3.2.2).
 <br/>(Release 3.7.0 was developed and tested with Neo4j release 3.1.1, JCypher releases 3.5.0 and 3.6.0 with Neo4j release 3.0.3).
 <br/>Release 3.4.1 was developed and tested with Neo4j 2.3.2 (support for Neo4j 2.2.x started with release 2.6.0).
 
