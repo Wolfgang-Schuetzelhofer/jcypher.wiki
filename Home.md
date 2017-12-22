@@ -43,11 +43,12 @@
 
 * Additionally, JCypher provides [**database access in a uniform way**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Graph-Database-Access) to remote as well as to embedded databases (including in-memory databases).
 
-**JCypher 3.8.0** was developed and tested with **Neo4j 3.2.2**.
+**JCypher 3.9.0** was tested against **Neo4j 3.3.1**.
+<br/>(Release 3.8.0 was developed and tested with Neo4j 3.2.2).
 <br/>(Release 3.7.0 was developed and tested with Neo4j release 3.1.1, JCypher releases 3.5.0 and 3.6.0 with Neo4j release 3.0.3).
 <br/>Release 3.4.1 was developed and tested with Neo4j 2.3.2 (support for Neo4j 2.2.x started with release 2.6.0). What you need to consider if you want to access Neo4j databases prior to 2.2.x, you can find in the [Getting Started](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Getting-Started) section of this documentation.
 
-**Release 3.8.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation; Support for Neo4j 2.2.x including basic authentication and authorization; Transaction API; Generic Domain Model; Concurrency Support; JSON Facade; Storing Domain Queries; Parameters with Query DSL Expressions; support for the BOLT protocol; extended Authentication; shutdown hooks made optional; public constructors for IDBAccess implementations allow more customized configurations. You are encouraged but not required to use DBAccessFactory.
+**Release 3.9.0** features: Access to graph databases in a uniform way; JCypher-Query-DSL; a generic graph model; generic mapping of complex business domains; Domain Queries Part 1 - Predicate Expressions; Domain Queries Part 2 - Traversal Expressions; Domain Queries Part 3 - Collection Expressions; Domain Query Concatenation; Support for Neo4j 2.2.x including basic authentication and authorization; Transaction API; Generic Domain Model; Concurrency Support; JSON Facade; Storing Domain Queries; Parameters with Query DSL Expressions; support for the BOLT protocol; extended Authentication; shutdown hooks made optional; public constructors for IDBAccess implementations allow more customized configurations. You are encouraged but not required to use DBAccessFactory; set the planner strategy globally or individually on a per query basis.
 <br/>Please also have a look at [Outlook (Roadmap)](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)).
 
 There is a distinct project which provides [samples for JCypher](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples).
