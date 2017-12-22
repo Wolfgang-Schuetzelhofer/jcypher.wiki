@@ -2,9 +2,9 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>3.8.0</td>
+  <td>3.9.0</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.8.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/3.9.0">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
@@ -12,9 +12,9 @@
   <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned: <b><u>December 2017</u></b>
+  <td>Upcoming Release, planned: <b><u>March 2018</u></b>
 </td>
-  <td>3.9.0</td>
+  <td>4.0.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
  </tr>
  <tr>
