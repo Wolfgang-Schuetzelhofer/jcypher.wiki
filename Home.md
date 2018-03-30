@@ -13,7 +13,7 @@
  </tr>
  <tr>
   <td>Upcoming Release, planned: <b><u>May 2018</u></b>
-  <br/>Sorry for delay of this release.
+  <br/>Sorry for the delay of this release.
   <br/>(It was originally planned for March).
 </td>
   <td>4.0.0</td>
