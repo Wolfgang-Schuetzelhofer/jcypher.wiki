@@ -14,7 +14,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px" valign="top"><i>PRESENT</i></td>
-  <td width="100px" valign="top">Release 3.9.0</td>
+  <td width="100px" valign="top">Release 4.0.0</td>
   <td><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -39,13 +39,11 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Support for Neo4J 3.0.X including the BOLT protocol.
 <br/>- Some improvements like simple construction of literal lists.
 <br/>- Code compatibility with Java 1.7 (JCypher since 3.5.0 however is built for Java 1.8. This is required, so that JCypher- embedded and- in-memory db access works with Neo4J 3.0.x ).
-<br/>- Support for Neo4J 3.1.1
 <br/>- Support for extended Authentication according to Neo4J's Bolt Driver specification.
-<br/>- Support for Neo4J 3.2.2
 <br/>- Registration of shutdown hooks on IDBAccess instances is made optional.
 <br/>- Public constructors for IDBAccess implementations allow more flexible configurations.
-<br/>- Support for Neo4J 3.3.1
 <br/>- Set the planner strategy globally or individually on a per query basis.
+<br/>- Support for Neo4J 3.4.1
 </td>
  </tr>
 </table>
@@ -61,8 +59,8 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>FUTURE</i></td>
-  <td width="100px">Release 4.0.0</td>
-  <td>- Support of new and extended CYPHER expressions.
+  <td width="100px">Release 4.1.0</td>
+  <td>- Support of new Neo4j release(s).
   </td>
 </tr>
 <tr>
@@ -78,6 +76,16 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>PAST</i></td>
+  <td width="100px">Release 3.9.0</td>
+  <td>Features:
+<br/>- All features of Release 3.8.0 plus
+<br/>- Support for Neo4J 3.3.1
+<br/>- Set the planner strategy globally or individually on a per query basis.
+<br/>Please see also <a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">release notes</a>
+</td>
+</tr>
+<tr>
+  <td width="150px" valign="top"></td>
   <td width="100px">Release 3.8.0</td>
   <td>Features:
 <br/>- All features of Release 3.7.0 plus
