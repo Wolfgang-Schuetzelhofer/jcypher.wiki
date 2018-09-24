@@ -45,7 +45,7 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Set the planner strategy globally or individually on a per query basis.
 <br/>- Support for Neo4J 3.4.1
 <br/>- Fix for minHops(0)
-<br/>- Collections in the Query API are now aware of their component type. This allows expressions like: <b>WHERE.valueOf(path.relations().last().type()).EQUALS("Some_Type")</b> or: <b>WHERE.has(path.nodes().head().label("Some_Label"))</b>
+<br/>- Collections in the Query API are aware of their component type. This allows expressions like: <b>WHERE.valueOf(path.relations().last().type()).EQUALS("Some_Type")</b> or: <b>WHERE.has(path.nodes().head().label("Some_Label"))</b>
 </td>
  </tr>
 </table>
