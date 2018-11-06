@@ -2,9 +2,9 @@
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
-  <td>4.1.0</td>
+  <td>4.1.1</td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download<br/>release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.1.0">repository<br/>release tag</a></td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.1.1">repository<br/>release tag</a></td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master<br/>(trunk)</a></td>
  </tr>
  <tr>
@@ -43,7 +43,7 @@
 
 * Additionally, JCypher provides [**database access in a uniform way**](https://github.com/Wolfgang-Schuetzelhofer/jcypher/wiki/Graph-Database-Access) to remote as well as to embedded databases (including in-memory databases).
 
-**JCypher 4.1.0, 4.0.1 and 4.0.0** were tested against **Neo4j 3.4.1**.
+**JCypher 4.1.1, 4.1.0, 4.0.1 and 4.0.0** were tested against **Neo4j 3.4.1**.
 <br/>(Release 3.9.0 was developed and tested with Neo4j 3.3.1).
 <br/>(Release 3.8.0 was developed and tested with Neo4j 3.2.2).
 <br/>(Release 3.7.0 was developed and tested with Neo4j release 3.1.1, JCypher releases 3.5.0 and 3.6.0 with Neo4j release 3.0.3).
