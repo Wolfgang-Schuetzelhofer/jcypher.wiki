@@ -12,7 +12,8 @@
   <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, planned: <b><u>December 2018</u></b>
+  <td>Upcoming Release, planned: <b><u>February 2019</u></b>
+<br/>sorry, the release is delayed,<br/>it was originally planned for December 2018
 </td>
   <td>4.2.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
