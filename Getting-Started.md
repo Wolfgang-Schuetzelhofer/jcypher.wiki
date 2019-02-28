@@ -17,16 +17,17 @@
 <dependency>
   <groupId>net.iot-solutions.graphdb</groupId>
    <artifactId>jcypher</artifactId>
-   <version>4.1.1</version>
+   <version>4.2.0</version>
 </dependency>
 ```
-You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [4.1.1](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.1.1)). Alternatively you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
+You also have two other options to start using JCypher. You can either clone the JCypher Git repository from: https://github.com/Wolfgang-Schuetzelhofer/jcypher.git (this is the master (trunk), which is not guaranteed to be in a stable and consistent state. You are encouraged to switch to a Tag (e.g. [4.2.0](https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.2.0)). Alternatively you can download a JCypher build in form of a .jar file from the releases page: https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases. Sources are also provided at the releases page.
 
 There is a distinct samples project which provides samples for JCypher. This is a good starting point to begin working and experimenting with JCypher. Please have a look at:
 <br/>https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples
 
 **Note:**
-JCypher 4.1.1, 4.1.0, 4.0.1 and 4.0.0 were tested against Neo4j 3.4.1.
+JCypher 4.2.0 was adapted for Neo4j 3.5.x and tested against Neo4j 3.5.2.
+<br/>(JCypher 4.1.1, 4.1.0, 4.0.1 and 4.0.0 were developed and tested with Neo4j 3.4.1).
 <br/>(JCypher 3.9.0 was developed and tested with Neo4j 3.3.1).
 <br/>(JCypher 3.8.0 was developed and tested with Neo4j 3.2.2).
 <br/>(Release 3.7.0 was developed and tested with Neo4j release 3.1.1, JCypher releases 3.5.0 and 3.6.0 with Neo4j release 3.0.3).
