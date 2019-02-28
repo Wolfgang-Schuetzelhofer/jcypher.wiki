@@ -14,7 +14,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
  <tr>
   <td width="150px" valign="top"><i>PRESENT</i></td>
-  <td width="100px" valign="top">Release 4.1.1</td>
+  <td width="100px" valign="top">Release 4.2.0</td>
   <td><b>Features:</b>
 <br/>- Access to Neo4j databases
 <br/>You can access Neo4j databases in a uniform way, no matter if you access a remote database, an embedded database, or an in-memory database, the only difference is in the initialization part.
@@ -46,13 +46,14 @@ Note: The comments on future releases only contain the added features with respe
 <br/>- Support for Neo4J 3.4.1
 <br/>- Fix for minHops(0)
 <br/>- Collections in the Query API are aware of their component type. This allows expressions like: <b>WHERE.valueOf(path.relations().last().type()).EQUALS("Some_Type")</b> or: <b>WHERE.has(path.nodes().head().label("Some_Label"))</b>
+<br/>- Support for Neo4J 3.5.x
 </td>
  </tr>
 </table>
 <table style="width: 100%">
  <tr>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/releases">download release</a></td>
-  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.1.1">repository release tag</a>    </td>
+  <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/tree/4.2.0">repository release tag</a>    </td>
   <td><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher">master (trunk)</a></td>
  </tr>
 </table>
@@ -61,7 +62,7 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>FUTURE</i></td>
-  <td width="100px">Release 4.2.0</td>
+  <td width="100px">Release 4.3.0</td>
   <td>- Support of new Neo4j release(s).
   </td>
 </tr>
@@ -78,6 +79,14 @@ Note: The comments on future releases only contain the added features with respe
 <table style="width: 100%">
 <tr>
   <td width="150px" valign="top"><i>PAST</i></td>
+  <td width="100px">Release 4.1.1</td>
+  <td>Features:
+<br/>- All features of Release 4.1.0 plus
+<br/>- Fix for issue with labels retrieval when using AbstractEmbeddedDBAccess and forcing PlannerStrategy.COST.
+</td>
+</tr>
+<tr>
+  <td width="150px" valign="top"></td>
   <td width="100px">Release 4.1.0</td>
   <td>Features:
 <br/>- All features of Release 4.0.1 plus
