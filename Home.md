@@ -1,4 +1,10 @@
 <a href="http://wolfgang-schuetzelhofer.github.io/jcypher/">![Logo](https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/src/test/resources/docs/jcypher_logo_3_long_1.png)</a>
+
+**Note:**
+Due to heavy workload on customer projects, I am currently not able to do development work on JCypher.
+<br/>However, you are highly wellcome to contribute to the project if you have ideas or the need for extensions.
+<br/>I will continue working on JCypher as soon as my project schedule allows it.
+
 <table style="width: 100%">
  <tr>
   <td>Current Release</td>
@@ -12,7 +18,7 @@
   <td colspan="3"><a href="https://github.com/Wolfgang-Schuetzelhofer/jcypher/blob/master/release_notes.md">Release Notes (since 2.1.0)</a></td>
  </tr>
  <tr>
-  <td>Upcoming Release, delayed (sorry):<br/><b><u>November 2019</u></b>
+  <td>Upcoming Release, delayed (sorry):<br/><b><u>Not yet known</u></b>
 </td>
   <td>4.3.0</td>
   <td colspan="3">please see also: <a href="/Wolfgang-Schuetzelhofer/jcypher/wiki/Outlook (Roadmap)">Outlook (Roadmap)</a></td>
